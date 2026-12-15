@@ -1,0 +1,5581 @@
+Level,Country,Code,Year,Applications
+Country,Afghanistan,AF,1995,0
+Region,Africa,R1,1995,40
+Country,Albania,AL,1995,0
+Country,Algeria,DZ,1995,0
+Country,Andorra,AD,1995,3
+Country,Angola,AO,1995,0
+Country,Antigua and Barbuda,AG,1995,0
+Country,Argentina,AR,1995,0
+Country,Armenia,AM,1995,0
+Region,Asia,R2,1995,82
+Country,Australia,AU,1995,0
+Country,Austria,AT,1995,723
+Country,Azerbaijan,AZ,1995,0
+Country,Bahamas,BS,1995,0
+Country,Bahrain,BH,1995,0
+Country,Bangladesh,BD,1995,0
+Country,Barbados,BB,1995,0
+Country,Belarus,BY,1995,2
+Country,Belgium,BE,1995,828
+Country,Belize,BZ,1995,0
+Country,Benin,BJ,1995,0
+Country,Bhutan,BT,1995,0
+Country,Bolivia (Plurinational State of),BO,1995,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,1995,0
+Country,Bosnia and Herzegovina,BA,1995,0
+Country,Botswana,BW,1995,0
+Country,Brazil,BR,1995,0
+Country,Brunei Darussalam,BN,1995,0
+Country,Bulgaria,BG,1995,40
+Country,Cabo Verde,CV,1995,0
+Country,Cambodia,KH,1995,0
+Country,Cameroon,CM,1995,0
+Country,Canada,CA,1995,5
+Country,Chile,CL,1995,0
+Country,China,CN,1995,65
+Country,"China, Hong Kong SAR",HK,1995,5
+Country,"China, Macao SAR",MO,1995,0
+Country,Colombia,CO,1995,1
+Country,Congo,CG,1995,0
+Country,Cook Islands,CK,1995,0
+Country,Costa Rica,CR,1995,0
+Country,Côte d'Ivoire,CI,1995,0
+Country,Croatia,HR,1995,16
+Country,Cuba,CU,1995,1
+Country,Curaçao,CW,1995,2
+Country,Cyprus,CY,1995,0
+Country,Czech Republic,CZ,1995,272
+Country,Democratic People's Republic of Korea,KP,1995,0
+Country,Democratic Republic of the Congo,CD,1995,0
+Country,Denmark,DK,1995,1
+Country,Dominica,DM,1995,0
+Country,Dominican Republic,DO,1995,0
+Country,Ecuador,EC,1995,0
+Country,Egypt,EG,1995,18
+Country,El Salvador,SV,1995,0
+Country,Equatorial Guinea,GQ,1995,0
+Country,Estonia,EE,1995,0
+Country,Ethiopia,ET,1995,0
+Region,Europe,R3,1995,19415
+Country,Fiji,FJ,1995,0
+Country,Finland,FI,1995,0
+Country,France,FR,1995,3589
+Country,Gabon,GA,1995,0
+Country,Gambia,GM,1995,0
+Country,Georgia,GE,1995,0
+Country,Germany,DE,1995,5003
+Country,Ghana,GH,1995,0
+Country,Greece,GR,1995,0
+Country,Guatemala,GT,1995,0
+Country,Guinea,GN,1995,0
+Country,Guyana,GY,1995,0
+Country,Holy See,VA,1995,0
+Country,Hungary,HU,1995,74
+Country,Iceland,IS,1995,0
+Country,India,IN,1995,0
+Country,Indonesia,ID,1995,0
+Country,Iran (Islamic Republic of),IR,1995,0
+Country,Iraq,IQ,1995,0
+Country,Ireland,IE,1995,2
+Country,Israel,IL,1995,0
+Country,Italy,IT,1995,2093
+Country,Jamaica,JM,1995,0
+Country,Japan,JP,1995,0
+Country,Jordan,JO,1995,0
+Country,Kazakhstan,KZ,1995,2
+Country,Kenya,KE,1995,0
+Country,Kuwait,KW,1995,0
+Country,Kyrgyzstan,KG,1995,0
+Country,Lao People's Democratic Republic,LA,1995,0
+Region,Latin America and the Caribbean,R4,1995,6
+Country,Latvia,LV,1995,3
+Country,Lebanon,LB,1995,0
+Country,Liberia,LR,1995,0
+Country,Libya,LY,1995,0
+Country,Liechtenstein,LI,1995,145
+Country,Lithuania,LT,1995,0
+Country,Luxembourg,LU,1995,92
+Country,Madagascar,MG,1995,0
+Country,Malaysia,MY,1995,0
+Country,Mali,ML,1995,0
+Country,Malta,MT,1995,0
+Country,Marshall Islands,MH,1995,0
+Country,Mauritius,MU,1995,0
+Country,Mexico,MX,1995,0
+Country,Monaco,MC,1995,59
+Country,Mongolia,MN,1995,0
+Country,Montenegro,ME,1995,0
+Country,Morocco,MA,1995,22
+Country,Mozambique,MZ,1995,0
+Country,Myanmar,MM,1995,0
+Country,Namibia,NA,1995,0
+Country,Netherlands (Kingdom of the),NL,1995,1838
+Country,Netherlands Antilles,AN,1995,0
+Country,New Zealand,NZ,1995,0
+Country,Niger,NE,1995,0
+Country,Nigeria,NG,1995,0
+Region,Northern America,R5,1995,17
+Country,North Macedonia,MK,1995,12
+Country,Norway,NO,1995,0
+Region,Oceania,R6,1995,0
+Country,Oman,OM,1995,0
+Country,Pakistan,PK,1995,0
+Country,Panama,PA,1995,1
+Country,Papua New Guinea,PG,1995,0
+Country,Paraguay,PY,1995,0
+Country,Peru,PE,1995,0
+Country,Philippines,PH,1995,3
+Country,Poland,PL,1995,100
+Country,Portugal,PT,1995,51
+Country,Qatar,QA,1995,0
+Country,Republic of Korea,KR,1995,2
+Country,Republic of Moldova,MD,1995,0
+Country,Romania,RO,1995,6
+Country,Russian Federation,RU,1995,37
+Country,Rwanda,RW,1995,0
+Country,Saint Kitts and Nevis,KN,1995,0
+Country,Saint Lucia,LC,1995,0
+Country,Saint Vincent and the Grenadines,VC,1995,0
+Country,Samoa,WS,1995,0
+Country,San Marino,SM,1995,5
+Country,Sao Tome and Principe,ST,1995,0
+Country,Saudi Arabia,SA,1995,0
+Country,Senegal,SN,1995,0
+Country,Serbia,RS,1995,6
+Country,Seychelles,SC,1995,0
+Country,Sierra Leone,SL,1995,0
+Country,Singapore,SG,1995,0
+Country,Sint Maarten (Dutch Part),SX,1995,0
+Country,Slovakia,SK,1995,33
+Country,Slovenia,SI,1995,140
+Country,South Africa,ZA,1995,0
+Country,Spain,ES,1995,1150
+Country,Sri Lanka,LK,1995,1
+Country,Sudan,SD,1995,0
+Country,Suriname,SR,1995,0
+Country,Sweden,SE,1995,0
+Country,Switzerland,CH,1995,3079
+Country,Syrian Arab Republic,SY,1995,0
+Country,Tajikistan,TJ,1995,0
+Country,Thailand,TH,1995,0
+Country,Togo,TG,1995,0
+Total,Total,ZZ,1995,19565
+Country,Trinidad and Tobago,TT,1995,0
+Country,Tunisia,TN,1995,0
+Country,Türkiye,TR,1995,0
+Country,Turkmenistan,TM,1995,0
+Country,Uganda,UG,1995,0
+Country,Ukraine,UA,1995,1
+Country,United Arab Emirates,AE,1995,0
+Country,United Kingdom,GB,1995,11
+Country,United Republic of Tanzania,TZ,1995,0
+Country,United States of America,US,1995,12
+Unknown,Unknown,**,1995,5
+Country,Uruguay,UY,1995,0
+Country,Uzbekistan,UZ,1995,1
+Country,Vanuatu,VU,1995,0
+Country,Venezuela (Bolivarian Republic of),VE,1995,1
+Country,Viet Nam,VN,1995,3
+Country,Zambia,ZM,1995,0
+Country,Zimbabwe,ZW,1995,0
+Country,Afghanistan,AF,1996,0
+Region,Africa,R1,1996,27
+Country,Albania,AL,1996,0
+Country,Algeria,DZ,1996,2
+Country,Andorra,AD,1996,1
+Country,Angola,AO,1996,0
+Country,Antigua and Barbuda,AG,1996,0
+Country,Argentina,AR,1996,0
+Country,Armenia,AM,1996,0
+Region,Asia,R2,1996,161
+Country,Australia,AU,1996,1
+Country,Austria,AT,1996,715
+Country,Azerbaijan,AZ,1996,0
+Country,Bahamas,BS,1996,0
+Country,Bahrain,BH,1996,0
+Country,Bangladesh,BD,1996,0
+Country,Barbados,BB,1996,0
+Country,Belarus,BY,1996,2
+Country,Belgium,BE,1996,658
+Country,Belize,BZ,1996,0
+Country,Benin,BJ,1996,0
+Country,Bhutan,BT,1996,0
+Country,Bolivia (Plurinational State of),BO,1996,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,1996,0
+Country,Bosnia and Herzegovina,BA,1996,0
+Country,Botswana,BW,1996,0
+Country,Brazil,BR,1996,1
+Country,Brunei Darussalam,BN,1996,0
+Country,Bulgaria,BG,1996,93
+Country,Cabo Verde,CV,1996,0
+Country,Cambodia,KH,1996,0
+Country,Cameroon,CM,1996,0
+Country,Canada,CA,1996,1
+Country,Chile,CL,1996,0
+Country,China,CN,1996,127
+Country,"China, Hong Kong SAR",HK,1996,3
+Country,"China, Macao SAR",MO,1996,0
+Country,Colombia,CO,1996,0
+Country,Congo,CG,1996,0
+Country,Cook Islands,CK,1996,0
+Country,Costa Rica,CR,1996,1
+Country,Côte d'Ivoire,CI,1996,0
+Country,Croatia,HR,1996,51
+Country,Cuba,CU,1996,2
+Country,Curaçao,CW,1996,2
+Country,Cyprus,CY,1996,1
+Country,Czech Republic,CZ,1996,241
+Country,Democratic People's Republic of Korea,KP,1996,1
+Country,Democratic Republic of the Congo,CD,1996,0
+Country,Denmark,DK,1996,55
+Country,Dominica,DM,1996,0
+Country,Dominican Republic,DO,1996,1
+Country,Ecuador,EC,1996,0
+Country,Egypt,EG,1996,4
+Country,El Salvador,SV,1996,0
+Country,Equatorial Guinea,GQ,1996,0
+Country,Estonia,EE,1996,0
+Country,Ethiopia,ET,1996,0
+Region,Europe,R3,1996,18292
+Country,Fiji,FJ,1996,0
+Country,Finland,FI,1996,19
+Country,France,FR,1996,3855
+Country,Gabon,GA,1996,0
+Country,Gambia,GM,1996,0
+Country,Georgia,GE,1996,0
+Country,Germany,DE,1996,5179
+Country,Ghana,GH,1996,0
+Country,Greece,GR,1996,0
+Country,Guatemala,GT,1996,0
+Country,Guinea,GN,1996,0
+Country,Guyana,GY,1996,0
+Country,Holy See,VA,1996,0
+Country,Hungary,HU,1996,71
+Country,Iceland,IS,1996,0
+Country,India,IN,1996,0
+Country,Indonesia,ID,1996,0
+Country,Iran (Islamic Republic of),IR,1996,0
+Country,Iraq,IQ,1996,0
+Country,Ireland,IE,1996,0
+Country,Israel,IL,1996,1
+Country,Italy,IT,1996,1737
+Country,Jamaica,JM,1996,0
+Country,Japan,JP,1996,4
+Country,Jordan,JO,1996,0
+Country,Kazakhstan,KZ,1996,14
+Country,Kenya,KE,1996,0
+Country,Kuwait,KW,1996,0
+Country,Kyrgyzstan,KG,1996,0
+Country,Lao People's Democratic Republic,LA,1996,0
+Region,Latin America and the Caribbean,R4,1996,7
+Country,Latvia,LV,1996,17
+Country,Lebanon,LB,1996,1
+Country,Liberia,LR,1996,0
+Country,Libya,LY,1996,0
+Country,Liechtenstein,LI,1996,69
+Country,Lithuania,LT,1996,0
+Country,Luxembourg,LU,1996,70
+Country,Madagascar,MG,1996,0
+Country,Malaysia,MY,1996,0
+Country,Mali,ML,1996,0
+Country,Malta,MT,1996,0
+Country,Marshall Islands,MH,1996,0
+Country,Mauritius,MU,1996,0
+Country,Mexico,MX,1996,0
+Country,Monaco,MC,1996,71
+Country,Mongolia,MN,1996,0
+Country,Montenegro,ME,1996,0
+Country,Morocco,MA,1996,21
+Country,Mozambique,MZ,1996,0
+Country,Myanmar,MM,1996,0
+Country,Namibia,NA,1996,0
+Country,Netherlands (Kingdom of the),NL,1996,1511
+Country,Netherlands Antilles,AN,1996,0
+Country,New Zealand,NZ,1996,0
+Country,Niger,NE,1996,0
+Country,Nigeria,NG,1996,0
+Region,Northern America,R5,1996,18
+Country,North Macedonia,MK,1996,8
+Country,Norway,NO,1996,31
+Region,Oceania,R6,1996,1
+Country,Oman,OM,1996,0
+Country,Pakistan,PK,1996,0
+Country,Panama,PA,1996,0
+Country,Papua New Guinea,PG,1996,0
+Country,Paraguay,PY,1996,0
+Country,Peru,PE,1996,0
+Country,Philippines,PH,1996,0
+Country,Poland,PL,1996,76
+Country,Portugal,PT,1996,162
+Country,Qatar,QA,1996,0
+Country,Republic of Korea,KR,1996,5
+Country,Republic of Moldova,MD,1996,0
+Country,Romania,RO,1996,7
+Country,Russian Federation,RU,1996,41
+Country,Rwanda,RW,1996,0
+Country,Saint Kitts and Nevis,KN,1996,0
+Country,Saint Lucia,LC,1996,0
+Country,Saint Vincent and the Grenadines,VC,1996,0
+Country,Samoa,WS,1996,0
+Country,San Marino,SM,1996,12
+Country,Sao Tome and Principe,ST,1996,0
+Country,Saudi Arabia,SA,1996,0
+Country,Senegal,SN,1996,0
+Country,Serbia,RS,1996,30
+Country,Seychelles,SC,1996,0
+Country,Sierra Leone,SL,1996,0
+Country,Singapore,SG,1996,0
+Country,Sint Maarten (Dutch Part),SX,1996,0
+Country,Slovakia,SK,1996,68
+Country,Slovenia,SI,1996,77
+Country,South Africa,ZA,1996,0
+Country,Spain,ES,1996,1003
+Country,Sri Lanka,LK,1996,0
+Country,Sudan,SD,1996,0
+Country,Suriname,SR,1996,0
+Country,Sweden,SE,1996,86
+Country,Switzerland,CH,1996,2225
+Country,Syrian Arab Republic,SY,1996,0
+Country,Tajikistan,TJ,1996,0
+Country,Thailand,TH,1996,1
+Country,Togo,TG,1996,0
+Total,Total,ZZ,1996,18566
+Country,Trinidad and Tobago,TT,1996,0
+Country,Tunisia,TN,1996,0
+Country,Türkiye,TR,1996,0
+Country,Turkmenistan,TM,1996,0
+Country,Uganda,UG,1996,0
+Country,Ukraine,UA,1996,6
+Country,United Arab Emirates,AE,1996,0
+Country,United Kingdom,GB,1996,45
+Country,United Republic of Tanzania,TZ,1996,0
+Country,United States of America,US,1996,17
+Unknown,Unknown,**,1996,60
+Country,Uruguay,UY,1996,0
+Country,Uzbekistan,UZ,1996,2
+Country,Vanuatu,VU,1996,0
+Country,Venezuela (Bolivarian Republic of),VE,1996,0
+Country,Viet Nam,VN,1996,1
+Country,Zambia,ZM,1996,0
+Country,Zimbabwe,ZW,1996,0
+Country,Afghanistan,AF,1997,0
+Region,Africa,R1,1997,56
+Country,Albania,AL,1997,0
+Country,Algeria,DZ,1997,4
+Country,Andorra,AD,1997,0
+Country,Angola,AO,1997,0
+Country,Antigua and Barbuda,AG,1997,0
+Country,Argentina,AR,1997,0
+Country,Armenia,AM,1997,0
+Region,Asia,R2,1997,228
+Country,Australia,AU,1997,0
+Country,Austria,AT,1997,764
+Country,Azerbaijan,AZ,1997,0
+Country,Bahamas,BS,1997,0
+Country,Bahrain,BH,1997,0
+Country,Bangladesh,BD,1997,0
+Country,Barbados,BB,1997,0
+Country,Belarus,BY,1997,3
+Country,Belgium,BE,1997,713
+Country,Belize,BZ,1997,0
+Country,Benin,BJ,1997,0
+Country,Bhutan,BT,1997,0
+Country,Bolivia (Plurinational State of),BO,1997,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,1997,0
+Country,Bosnia and Herzegovina,BA,1997,4
+Country,Botswana,BW,1997,0
+Country,Brazil,BR,1997,0
+Country,Brunei Darussalam,BN,1997,0
+Country,Bulgaria,BG,1997,59
+Country,Cabo Verde,CV,1997,0
+Country,Cambodia,KH,1997,0
+Country,Cameroon,CM,1997,0
+Country,Canada,CA,1997,2
+Country,Chile,CL,1997,0
+Country,China,CN,1997,202
+Country,"China, Hong Kong SAR",HK,1997,0
+Country,"China, Macao SAR",MO,1997,0
+Country,Colombia,CO,1997,0
+Country,Congo,CG,1997,0
+Country,Cook Islands,CK,1997,0
+Country,Costa Rica,CR,1997,0
+Country,Côte d'Ivoire,CI,1997,0
+Country,Croatia,HR,1997,76
+Country,Cuba,CU,1997,10
+Country,Curaçao,CW,1997,8
+Country,Cyprus,CY,1997,0
+Country,Czech Republic,CZ,1997,261
+Country,Democratic People's Republic of Korea,KP,1997,0
+Country,Democratic Republic of the Congo,CD,1997,0
+Country,Denmark,DK,1997,132
+Country,Dominica,DM,1997,0
+Country,Dominican Republic,DO,1997,0
+Country,Ecuador,EC,1997,0
+Country,Egypt,EG,1997,27
+Country,El Salvador,SV,1997,0
+Country,Equatorial Guinea,GQ,1997,0
+Country,Estonia,EE,1997,0
+Country,Ethiopia,ET,1997,0
+Region,Europe,R3,1997,18656
+Country,Fiji,FJ,1997,0
+Country,Finland,FI,1997,81
+Country,France,FR,1997,3645
+Country,Gabon,GA,1997,0
+Country,Gambia,GM,1997,0
+Country,Georgia,GE,1997,0
+Country,Germany,DE,1997,5483
+Country,Ghana,GH,1997,0
+Country,Greece,GR,1997,1
+Country,Guatemala,GT,1997,0
+Country,Guinea,GN,1997,0
+Country,Guyana,GY,1997,0
+Country,Holy See,VA,1997,0
+Country,Hungary,HU,1997,139
+Country,Iceland,IS,1997,2
+Country,India,IN,1997,0
+Country,Indonesia,ID,1997,0
+Country,Iran (Islamic Republic of),IR,1997,0
+Country,Iraq,IQ,1997,0
+Country,Ireland,IE,1997,2
+Country,Israel,IL,1997,0
+Country,Italy,IT,1997,1569
+Country,Jamaica,JM,1997,0
+Country,Japan,JP,1997,3
+Country,Jordan,JO,1997,0
+Country,Kazakhstan,KZ,1997,9
+Country,Kenya,KE,1997,0
+Country,Kuwait,KW,1997,0
+Country,Kyrgyzstan,KG,1997,0
+Country,Lao People's Democratic Republic,LA,1997,0
+Region,Latin America and the Caribbean,R4,1997,18
+Country,Latvia,LV,1997,30
+Country,Lebanon,LB,1997,0
+Country,Liberia,LR,1997,0
+Country,Libya,LY,1997,0
+Country,Liechtenstein,LI,1997,123
+Country,Lithuania,LT,1997,2
+Country,Luxembourg,LU,1997,79
+Country,Madagascar,MG,1997,0
+Country,Malaysia,MY,1997,0
+Country,Mali,ML,1997,0
+Country,Malta,MT,1997,0
+Country,Marshall Islands,MH,1997,0
+Country,Mauritius,MU,1997,0
+Country,Mexico,MX,1997,0
+Country,Monaco,MC,1997,55
+Country,Mongolia,MN,1997,0
+Country,Montenegro,ME,1997,0
+Country,Morocco,MA,1997,25
+Country,Mozambique,MZ,1997,0
+Country,Myanmar,MM,1997,0
+Country,Namibia,NA,1997,0
+Country,Netherlands (Kingdom of the),NL,1997,1536
+Country,Netherlands Antilles,AN,1997,0
+Country,New Zealand,NZ,1997,0
+Country,Niger,NE,1997,0
+Country,Nigeria,NG,1997,0
+Region,Northern America,R5,1997,19
+Country,North Macedonia,MK,1997,2
+Country,Norway,NO,1997,49
+Region,Oceania,R6,1997,0
+Country,Oman,OM,1997,0
+Country,Pakistan,PK,1997,0
+Country,Panama,PA,1997,0
+Country,Papua New Guinea,PG,1997,0
+Country,Paraguay,PY,1997,0
+Country,Peru,PE,1997,0
+Country,Philippines,PH,1997,0
+Country,Poland,PL,1997,160
+Country,Portugal,PT,1997,122
+Country,Qatar,QA,1997,0
+Country,Republic of Korea,KR,1997,2
+Country,Republic of Moldova,MD,1997,2
+Country,Romania,RO,1997,6
+Country,Russian Federation,RU,1997,85
+Country,Rwanda,RW,1997,0
+Country,Saint Kitts and Nevis,KN,1997,0
+Country,Saint Lucia,LC,1997,0
+Country,Saint Vincent and the Grenadines,VC,1997,0
+Country,Samoa,WS,1997,0
+Country,San Marino,SM,1997,6
+Country,Sao Tome and Principe,ST,1997,0
+Country,Saudi Arabia,SA,1997,6
+Country,Senegal,SN,1997,0
+Country,Serbia,RS,1997,28
+Country,Seychelles,SC,1997,0
+Country,Sierra Leone,SL,1997,0
+Country,Singapore,SG,1997,0
+Country,Sint Maarten (Dutch Part),SX,1997,0
+Country,Slovakia,SK,1997,55
+Country,Slovenia,SI,1997,75
+Country,South Africa,ZA,1997,0
+Country,Spain,ES,1997,959
+Country,Sri Lanka,LK,1997,0
+Country,Sudan,SD,1997,0
+Country,Suriname,SR,1997,0
+Country,Sweden,SE,1997,201
+Country,Switzerland,CH,1997,1995
+Country,Syrian Arab Republic,SY,1997,0
+Country,Tajikistan,TJ,1997,0
+Country,Thailand,TH,1997,0
+Country,Togo,TG,1997,0
+Total,Total,ZZ,1997,18985
+Country,Trinidad and Tobago,TT,1997,0
+Country,Tunisia,TN,1997,0
+Country,Türkiye,TR,1997,1
+Country,Turkmenistan,TM,1997,0
+Country,Uganda,UG,1997,0
+Country,Ukraine,UA,1997,2
+Country,United Arab Emirates,AE,1997,0
+Country,United Kingdom,GB,1997,149
+Country,United Republic of Tanzania,TZ,1997,0
+Country,United States of America,US,1997,17
+Unknown,Unknown,**,1997,8
+Country,Uruguay,UY,1997,0
+Country,Uzbekistan,UZ,1997,0
+Country,Vanuatu,VU,1997,0
+Country,Venezuela (Bolivarian Republic of),VE,1997,0
+Country,Viet Nam,VN,1997,5
+Country,Zambia,ZM,1997,0
+Country,Zimbabwe,ZW,1997,0
+Country,Afghanistan,AF,1998,0
+Region,Africa,R1,1998,89
+Country,Albania,AL,1998,0
+Country,Algeria,DZ,1998,2
+Country,Andorra,AD,1998,0
+Country,Angola,AO,1998,0
+Country,Antigua and Barbuda,AG,1998,0
+Country,Argentina,AR,1998,0
+Country,Armenia,AM,1998,0
+Region,Asia,R2,1998,187
+Country,Australia,AU,1998,0
+Country,Austria,AT,1998,843
+Country,Azerbaijan,AZ,1998,0
+Country,Bahamas,BS,1998,0
+Country,Bahrain,BH,1998,0
+Country,Bangladesh,BD,1998,0
+Country,Barbados,BB,1998,0
+Country,Belarus,BY,1998,7
+Country,Belgium,BE,1998,699
+Country,Belize,BZ,1998,0
+Country,Benin,BJ,1998,0
+Country,Bhutan,BT,1998,0
+Country,Bolivia (Plurinational State of),BO,1998,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,1998,0
+Country,Bosnia and Herzegovina,BA,1998,9
+Country,Botswana,BW,1998,0
+Country,Brazil,BR,1998,0
+Country,Brunei Darussalam,BN,1998,0
+Country,Bulgaria,BG,1998,38
+Country,Cabo Verde,CV,1998,0
+Country,Cambodia,KH,1998,0
+Country,Cameroon,CM,1998,0
+Country,Canada,CA,1998,0
+Country,Chile,CL,1998,0
+Country,China,CN,1998,165
+Country,"China, Hong Kong SAR",HK,1998,2
+Country,"China, Macao SAR",MO,1998,0
+Country,Colombia,CO,1998,1
+Country,Congo,CG,1998,0
+Country,Cook Islands,CK,1998,0
+Country,Costa Rica,CR,1998,0
+Country,Côte d'Ivoire,CI,1998,0
+Country,Croatia,HR,1998,18
+Country,Cuba,CU,1998,8
+Country,Curaçao,CW,1998,11
+Country,Cyprus,CY,1998,1
+Country,Czech Republic,CZ,1998,269
+Country,Democratic People's Republic of Korea,KP,1998,2
+Country,Democratic Republic of the Congo,CD,1998,0
+Country,Denmark,DK,1998,201
+Country,Dominica,DM,1998,0
+Country,Dominican Republic,DO,1998,0
+Country,Ecuador,EC,1998,0
+Country,Egypt,EG,1998,41
+Country,El Salvador,SV,1998,0
+Country,Equatorial Guinea,GQ,1998,0
+Country,Estonia,EE,1998,0
+Country,Ethiopia,ET,1998,0
+Region,Europe,R3,1998,20053
+Country,Fiji,FJ,1998,0
+Country,Finland,FI,1998,152
+Country,France,FR,1998,3689
+Country,Gabon,GA,1998,0
+Country,Gambia,GM,1998,0
+Country,Georgia,GE,1998,0
+Country,Germany,DE,1998,5625
+Country,Ghana,GH,1998,0
+Country,Greece,GR,1998,0
+Country,Guatemala,GT,1998,0
+Country,Guinea,GN,1998,0
+Country,Guyana,GY,1998,0
+Country,Holy See,VA,1998,0
+Country,Hungary,HU,1998,106
+Country,Iceland,IS,1998,12
+Country,India,IN,1998,1
+Country,Indonesia,ID,1998,0
+Country,Iran (Islamic Republic of),IR,1998,0
+Country,Iraq,IQ,1998,0
+Country,Ireland,IE,1998,1
+Country,Israel,IL,1998,0
+Country,Italy,IT,1998,1410
+Country,Jamaica,JM,1998,0
+Country,Japan,JP,1998,0
+Country,Jordan,JO,1998,0
+Country,Kazakhstan,KZ,1998,3
+Country,Kenya,KE,1998,0
+Country,Kuwait,KW,1998,0
+Country,Kyrgyzstan,KG,1998,1
+Country,Lao People's Democratic Republic,LA,1998,0
+Region,Latin America and the Caribbean,R4,1998,20
+Country,Latvia,LV,1998,25
+Country,Lebanon,LB,1998,0
+Country,Liberia,LR,1998,0
+Country,Libya,LY,1998,0
+Country,Liechtenstein,LI,1998,96
+Country,Lithuania,LT,1998,15
+Country,Luxembourg,LU,1998,83
+Country,Madagascar,MG,1998,0
+Country,Malaysia,MY,1998,0
+Country,Mali,ML,1998,0
+Country,Malta,MT,1998,0
+Country,Marshall Islands,MH,1998,0
+Country,Mauritius,MU,1998,0
+Country,Mexico,MX,1998,0
+Country,Monaco,MC,1998,52
+Country,Mongolia,MN,1998,0
+Country,Montenegro,ME,1998,2
+Country,Morocco,MA,1998,46
+Country,Mozambique,MZ,1998,0
+Country,Myanmar,MM,1998,0
+Country,Namibia,NA,1998,0
+Country,Netherlands (Kingdom of the),NL,1998,1724
+Country,Netherlands Antilles,AN,1998,0
+Country,New Zealand,NZ,1998,0
+Country,Niger,NE,1998,0
+Country,Nigeria,NG,1998,0
+Region,Northern America,R5,1998,29
+Country,North Macedonia,MK,1998,5
+Country,Norway,NO,1998,134
+Region,Oceania,R6,1998,0
+Country,Oman,OM,1998,0
+Country,Pakistan,PK,1998,0
+Country,Panama,PA,1998,0
+Country,Papua New Guinea,PG,1998,0
+Country,Paraguay,PY,1998,0
+Country,Peru,PE,1998,0
+Country,Philippines,PH,1998,0
+Country,Poland,PL,1998,214
+Country,Portugal,PT,1998,182
+Country,Qatar,QA,1998,0
+Country,Republic of Korea,KR,1998,1
+Country,Republic of Moldova,MD,1998,7
+Country,Romania,RO,1998,6
+Country,Russian Federation,RU,1998,164
+Country,Rwanda,RW,1998,0
+Country,Saint Kitts and Nevis,KN,1998,0
+Country,Saint Lucia,LC,1998,0
+Country,Saint Vincent and the Grenadines,VC,1998,0
+Country,Samoa,WS,1998,0
+Country,San Marino,SM,1998,5
+Country,Sao Tome and Principe,ST,1998,0
+Country,Saudi Arabia,SA,1998,0
+Country,Senegal,SN,1998,0
+Country,Serbia,RS,1998,18
+Country,Seychelles,SC,1998,0
+Country,Sierra Leone,SL,1998,0
+Country,Singapore,SG,1998,0
+Country,Sint Maarten (Dutch Part),SX,1998,0
+Country,Slovakia,SK,1998,86
+Country,Slovenia,SI,1998,69
+Country,South Africa,ZA,1998,0
+Country,Spain,ES,1998,1036
+Country,Sri Lanka,LK,1998,0
+Country,Sudan,SD,1998,0
+Country,Suriname,SR,1998,0
+Country,Sweden,SE,1998,287
+Country,Switzerland,CH,1998,2475
+Country,Syrian Arab Republic,SY,1998,0
+Country,Tajikistan,TJ,1998,0
+Country,Thailand,TH,1998,1
+Country,Togo,TG,1998,0
+Total,Total,ZZ,1998,20386
+Country,Trinidad and Tobago,TT,1998,0
+Country,Tunisia,TN,1998,0
+Country,Türkiye,TR,1998,0
+Country,Turkmenistan,TM,1998,0
+Country,Uganda,UG,1998,0
+Country,Ukraine,UA,1998,3
+Country,United Arab Emirates,AE,1998,0
+Country,United Kingdom,GB,1998,286
+Country,United Republic of Tanzania,TZ,1998,0
+Country,United States of America,US,1998,29
+Unknown,Unknown,**,1998,8
+Country,Uruguay,UY,1998,0
+Country,Uzbekistan,UZ,1998,4
+Country,Vanuatu,VU,1998,0
+Country,Venezuela (Bolivarian Republic of),VE,1998,0
+Country,Viet Nam,VN,1998,6
+Country,Zambia,ZM,1998,0
+Country,Zimbabwe,ZW,1998,0
+Country,Afghanistan,AF,1999,0
+Region,Africa,R1,1999,61
+Country,Albania,AL,1999,0
+Country,Algeria,DZ,1999,1
+Country,Andorra,AD,1999,0
+Country,Angola,AO,1999,0
+Country,Antigua and Barbuda,AG,1999,0
+Country,Argentina,AR,1999,0
+Country,Armenia,AM,1999,11
+Region,Asia,R2,1999,258
+Country,Australia,AU,1999,1
+Country,Austria,AT,1999,819
+Country,Azerbaijan,AZ,1999,0
+Country,Bahamas,BS,1999,0
+Country,Bahrain,BH,1999,0
+Country,Bangladesh,BD,1999,0
+Country,Barbados,BB,1999,0
+Country,Belarus,BY,1999,4
+Country,Belgium,BE,1999,757
+Country,Belize,BZ,1999,0
+Country,Benin,BJ,1999,0
+Country,Bhutan,BT,1999,0
+Country,Bolivia (Plurinational State of),BO,1999,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,1999,0
+Country,Bosnia and Herzegovina,BA,1999,4
+Country,Botswana,BW,1999,0
+Country,Brazil,BR,1999,1
+Country,Brunei Darussalam,BN,1999,0
+Country,Bulgaria,BG,1999,41
+Country,Cabo Verde,CV,1999,0
+Country,Cambodia,KH,1999,0
+Country,Cameroon,CM,1999,0
+Country,Canada,CA,1999,1
+Country,Chile,CL,1999,0
+Country,China,CN,1999,152
+Country,"China, Hong Kong SAR",HK,1999,0
+Country,"China, Macao SAR",MO,1999,0
+Country,Colombia,CO,1999,0
+Country,Congo,CG,1999,0
+Country,Cook Islands,CK,1999,0
+Country,Costa Rica,CR,1999,0
+Country,Côte d'Ivoire,CI,1999,0
+Country,Croatia,HR,1999,62
+Country,Cuba,CU,1999,13
+Country,Curaçao,CW,1999,11
+Country,Cyprus,CY,1999,0
+Country,Czech Republic,CZ,1999,285
+Country,Democratic People's Republic of Korea,KP,1999,0
+Country,Democratic Republic of the Congo,CD,1999,0
+Country,Denmark,DK,1999,219
+Country,Dominica,DM,1999,0
+Country,Dominican Republic,DO,1999,0
+Country,Ecuador,EC,1999,0
+Country,Egypt,EG,1999,21
+Country,El Salvador,SV,1999,0
+Country,Equatorial Guinea,GQ,1999,0
+Country,Estonia,EE,1999,4
+Country,Ethiopia,ET,1999,0
+Region,Europe,R3,1999,20100
+Country,Fiji,FJ,1999,0
+Country,Finland,FI,1999,200
+Country,France,FR,1999,3735
+Country,Gabon,GA,1999,0
+Country,Gambia,GM,1999,0
+Country,Georgia,GE,1999,0
+Country,Germany,DE,1999,5861
+Country,Ghana,GH,1999,0
+Country,Greece,GR,1999,0
+Country,Guatemala,GT,1999,0
+Country,Guinea,GN,1999,0
+Country,Guyana,GY,1999,0
+Country,Holy See,VA,1999,0
+Country,Hungary,HU,1999,124
+Country,Iceland,IS,1999,21
+Country,India,IN,1999,2
+Country,Indonesia,ID,1999,2
+Country,Iran (Islamic Republic of),IR,1999,0
+Country,Iraq,IQ,1999,0
+Country,Ireland,IE,1999,1
+Country,Israel,IL,1999,0
+Country,Italy,IT,1999,1156
+Country,Jamaica,JM,1999,0
+Country,Japan,JP,1999,4
+Country,Jordan,JO,1999,0
+Country,Kazakhstan,KZ,1999,7
+Country,Kenya,KE,1999,0
+Country,Kuwait,KW,1999,1
+Country,Kyrgyzstan,KG,1999,0
+Country,Lao People's Democratic Republic,LA,1999,0
+Region,Latin America and the Caribbean,R4,1999,26
+Country,Latvia,LV,1999,24
+Country,Lebanon,LB,1999,0
+Country,Liberia,LR,1999,0
+Country,Libya,LY,1999,0
+Country,Liechtenstein,LI,1999,84
+Country,Lithuania,LT,1999,7
+Country,Luxembourg,LU,1999,77
+Country,Madagascar,MG,1999,0
+Country,Malaysia,MY,1999,0
+Country,Mali,ML,1999,0
+Country,Malta,MT,1999,0
+Country,Marshall Islands,MH,1999,0
+Country,Mauritius,MU,1999,0
+Country,Mexico,MX,1999,0
+Country,Monaco,MC,1999,59
+Country,Mongolia,MN,1999,0
+Country,Montenegro,ME,1999,0
+Country,Morocco,MA,1999,39
+Country,Mozambique,MZ,1999,0
+Country,Myanmar,MM,1999,0
+Country,Namibia,NA,1999,0
+Country,Netherlands (Kingdom of the),NL,1999,1600
+Country,Netherlands Antilles,AN,1999,0
+Country,New Zealand,NZ,1999,0
+Country,Niger,NE,1999,0
+Country,Nigeria,NG,1999,0
+Region,Northern America,R5,1999,29
+Country,North Macedonia,MK,1999,26
+Country,Norway,NO,1999,124
+Region,Oceania,R6,1999,1
+Country,Oman,OM,1999,0
+Country,Pakistan,PK,1999,0
+Country,Panama,PA,1999,1
+Country,Papua New Guinea,PG,1999,0
+Country,Paraguay,PY,1999,0
+Country,Peru,PE,1999,0
+Country,Philippines,PH,1999,0
+Country,Poland,PL,1999,210
+Country,Portugal,PT,1999,236
+Country,Qatar,QA,1999,0
+Country,Republic of Korea,KR,1999,0
+Country,Republic of Moldova,MD,1999,13
+Country,Romania,RO,1999,7
+Country,Russian Federation,RU,1999,82
+Country,Rwanda,RW,1999,0
+Country,Saint Kitts and Nevis,KN,1999,0
+Country,Saint Lucia,LC,1999,0
+Country,Saint Vincent and the Grenadines,VC,1999,0
+Country,Samoa,WS,1999,0
+Country,San Marino,SM,1999,6
+Country,Sao Tome and Principe,ST,1999,0
+Country,Saudi Arabia,SA,1999,0
+Country,Senegal,SN,1999,0
+Country,Serbia,RS,1999,9
+Country,Seychelles,SC,1999,0
+Country,Sierra Leone,SL,1999,0
+Country,Singapore,SG,1999,1
+Country,Sint Maarten (Dutch Part),SX,1999,0
+Country,Slovakia,SK,1999,149
+Country,Slovenia,SI,1999,67
+Country,South Africa,ZA,1999,0
+Country,Spain,ES,1999,914
+Country,Sri Lanka,LK,1999,0
+Country,Sudan,SD,1999,0
+Country,Suriname,SR,1999,0
+Country,Sweden,SE,1999,294
+Country,Switzerland,CH,1999,2508
+Country,Syrian Arab Republic,SY,1999,0
+Country,Tajikistan,TJ,1999,0
+Country,Thailand,TH,1999,0
+Country,Togo,TG,1999,0
+Total,Total,ZZ,1999,20483
+Country,Trinidad and Tobago,TT,1999,0
+Country,Tunisia,TN,1999,0
+Country,Türkiye,TR,1999,76
+Country,Turkmenistan,TM,1999,0
+Country,Uganda,UG,1999,0
+Country,Ukraine,UA,1999,8
+Country,United Arab Emirates,AE,1999,0
+Country,United Kingdom,GB,1999,303
+Country,United Republic of Tanzania,TZ,1999,0
+Country,United States of America,US,1999,28
+Unknown,Unknown,**,1999,8
+Country,Uruguay,UY,1999,0
+Country,Uzbekistan,UZ,1999,1
+Country,Vanuatu,VU,1999,0
+Country,Venezuela (Bolivarian Republic of),VE,1999,0
+Country,Viet Nam,VN,1999,1
+Country,Zambia,ZM,1999,0
+Country,Zimbabwe,ZW,1999,0
+Country,Afghanistan,AF,2000,0
+Region,Africa,R1,2000,58
+Country,Albania,AL,2000,2
+Country,Algeria,DZ,2000,14
+Country,Andorra,AD,2000,1
+Country,Angola,AO,2000,0
+Country,Antigua and Barbuda,AG,2000,0
+Country,Argentina,AR,2000,0
+Country,Armenia,AM,2000,2
+Region,Asia,R2,2000,594
+Country,Australia,AU,2000,0
+Country,Austria,AT,2000,1128
+Country,Azerbaijan,AZ,2000,0
+Country,Bahamas,BS,2000,0
+Country,Bahrain,BH,2000,0
+Country,Bangladesh,BD,2000,0
+Country,Barbados,BB,2000,0
+Country,Belarus,BY,2000,10
+Country,Belgium,BE,2000,757
+Country,Belize,BZ,2000,0
+Country,Benin,BJ,2000,0
+Country,Bhutan,BT,2000,0
+Country,Bolivia (Plurinational State of),BO,2000,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2000,0
+Country,Bosnia and Herzegovina,BA,2000,3
+Country,Botswana,BW,2000,0
+Country,Brazil,BR,2000,0
+Country,Brunei Darussalam,BN,2000,0
+Country,Bulgaria,BG,2000,104
+Country,Cabo Verde,CV,2000,0
+Country,Cambodia,KH,2000,0
+Country,Cameroon,CM,2000,0
+Country,Canada,CA,2000,1
+Country,Chile,CL,2000,0
+Country,China,CN,2000,223
+Country,"China, Hong Kong SAR",HK,2000,0
+Country,"China, Macao SAR",MO,2000,0
+Country,Colombia,CO,2000,0
+Country,Congo,CG,2000,0
+Country,Cook Islands,CK,2000,0
+Country,Costa Rica,CR,2000,0
+Country,Côte d'Ivoire,CI,2000,0
+Country,Croatia,HR,2000,91
+Country,Cuba,CU,2000,2
+Country,Curaçao,CW,2000,18
+Country,Cyprus,CY,2000,2
+Country,Czech Republic,CZ,2000,450
+Country,Democratic People's Republic of Korea,KP,2000,0
+Country,Democratic Republic of the Congo,CD,2000,0
+Country,Denmark,DK,2000,380
+Country,Dominica,DM,2000,0
+Country,Dominican Republic,DO,2000,0
+Country,Ecuador,EC,2000,0
+Country,Egypt,EG,2000,19
+Country,El Salvador,SV,2000,0
+Country,Equatorial Guinea,GQ,2000,0
+Country,Estonia,EE,2000,25
+Country,Ethiopia,ET,2000,0
+Region,Europe,R3,2000,23683
+Country,Fiji,FJ,2000,0
+Country,Finland,FI,2000,258
+Country,France,FR,2000,4125
+Country,Gabon,GA,2000,0
+Country,Gambia,GM,2000,0
+Country,Georgia,GE,2000,6
+Country,Germany,DE,2000,6266
+Country,Ghana,GH,2000,0
+Country,Greece,GR,2000,0
+Country,Guatemala,GT,2000,0
+Country,Guinea,GN,2000,0
+Country,Guyana,GY,2000,0
+Country,Holy See,VA,2000,0
+Country,Hungary,HU,2000,156
+Country,Iceland,IS,2000,30
+Country,India,IN,2000,0
+Country,Indonesia,ID,2000,3
+Country,Iran (Islamic Republic of),IR,2000,0
+Country,Iraq,IQ,2000,0
+Country,Ireland,IE,2000,3
+Country,Israel,IL,2000,1
+Country,Italy,IT,2000,1624
+Country,Jamaica,JM,2000,0
+Country,Japan,JP,2000,177
+Country,Jordan,JO,2000,0
+Country,Kazakhstan,KZ,2000,6
+Country,Kenya,KE,2000,0
+Country,Kuwait,KW,2000,1
+Country,Kyrgyzstan,KG,2000,0
+Country,Lao People's Democratic Republic,LA,2000,0
+Region,Latin America and the Caribbean,R4,2000,21
+Country,Latvia,LV,2000,50
+Country,Lebanon,LB,2000,0
+Country,Liberia,LR,2000,0
+Country,Libya,LY,2000,0
+Country,Liechtenstein,LI,2000,110
+Country,Lithuania,LT,2000,14
+Country,Luxembourg,LU,2000,95
+Country,Madagascar,MG,2000,0
+Country,Malaysia,MY,2000,0
+Country,Mali,ML,2000,0
+Country,Malta,MT,2000,0
+Country,Marshall Islands,MH,2000,0
+Country,Mauritius,MU,2000,0
+Country,Mexico,MX,2000,1
+Country,Monaco,MC,2000,41
+Country,Mongolia,MN,2000,0
+Country,Montenegro,ME,2000,1
+Country,Morocco,MA,2000,25
+Country,Mozambique,MZ,2000,0
+Country,Myanmar,MM,2000,0
+Country,Namibia,NA,2000,0
+Country,Netherlands (Kingdom of the),NL,2000,2096
+Country,Netherlands Antilles,AN,2000,0
+Country,New Zealand,NZ,2000,0
+Country,Niger,NE,2000,0
+Country,Nigeria,NG,2000,0
+Region,Northern America,R5,2000,46
+Country,North Macedonia,MK,2000,8
+Country,Norway,NO,2000,190
+Region,Oceania,R6,2000,0
+Country,Oman,OM,2000,0
+Country,Pakistan,PK,2000,0
+Country,Panama,PA,2000,0
+Country,Papua New Guinea,PG,2000,0
+Country,Paraguay,PY,2000,0
+Country,Peru,PE,2000,0
+Country,Philippines,PH,2000,0
+Country,Poland,PL,2000,188
+Country,Portugal,PT,2000,276
+Country,Qatar,QA,2000,0
+Country,Republic of Korea,KR,2000,0
+Country,Republic of Moldova,MD,2000,8
+Country,Romania,RO,2000,30
+Country,Russian Federation,RU,2000,136
+Country,Rwanda,RW,2000,0
+Country,Saint Kitts and Nevis,KN,2000,0
+Country,Saint Lucia,LC,2000,0
+Country,Saint Vincent and the Grenadines,VC,2000,0
+Country,Samoa,WS,2000,0
+Country,San Marino,SM,2000,0
+Country,Sao Tome and Principe,ST,2000,0
+Country,Saudi Arabia,SA,2000,0
+Country,Senegal,SN,2000,0
+Country,Serbia,RS,2000,10
+Country,Seychelles,SC,2000,0
+Country,Sierra Leone,SL,2000,0
+Country,Singapore,SG,2000,4
+Country,Sint Maarten (Dutch Part),SX,2000,0
+Country,Slovakia,SK,2000,131
+Country,Slovenia,SI,2000,96
+Country,South Africa,ZA,2000,0
+Country,Spain,ES,2000,870
+Country,Sri Lanka,LK,2000,0
+Country,Sudan,SD,2000,0
+Country,Suriname,SR,2000,0
+Country,Sweden,SE,2000,509
+Country,Switzerland,CH,2000,2878
+Country,Syrian Arab Republic,SY,2000,0
+Country,Tajikistan,TJ,2000,0
+Country,Thailand,TH,2000,0
+Country,Togo,TG,2000,0
+Total,Total,ZZ,2000,24414
+Country,Trinidad and Tobago,TT,2000,0
+Country,Tunisia,TN,2000,0
+Country,Türkiye,TR,2000,165
+Country,Turkmenistan,TM,2000,0
+Country,Uganda,UG,2000,0
+Country,Ukraine,UA,2000,6
+Country,United Arab Emirates,AE,2000,1
+Country,United Kingdom,GB,2000,527
+Country,United Republic of Tanzania,TZ,2000,0
+Country,United States of America,US,2000,45
+Unknown,Unknown,**,2000,12
+Country,Uruguay,UY,2000,0
+Country,Uzbekistan,UZ,2000,0
+Country,Vanuatu,VU,2000,0
+Country,Venezuela (Bolivarian Republic of),VE,2000,0
+Country,Viet Nam,VN,2000,3
+Country,Zambia,ZM,2000,0
+Country,Zimbabwe,ZW,2000,0
+Country,Afghanistan,AF,2001,0
+Region,Africa,R1,2001,57
+Country,Albania,AL,2001,0
+Country,Algeria,DZ,2001,3
+Country,Andorra,AD,2001,1
+Country,Angola,AO,2001,0
+Country,Antigua and Barbuda,AG,2001,0
+Country,Argentina,AR,2001,1
+Country,Armenia,AM,2001,0
+Region,Asia,R2,2001,944
+Country,Australia,AU,2001,61
+Country,Austria,AT,2001,1103
+Country,Azerbaijan,AZ,2001,0
+Country,Bahamas,BS,2001,0
+Country,Bahrain,BH,2001,0
+Country,Bangladesh,BD,2001,0
+Country,Barbados,BB,2001,0
+Country,Belarus,BY,2001,10
+Country,Belgium,BE,2001,1008
+Country,Belize,BZ,2001,0
+Country,Benin,BJ,2001,0
+Country,Bhutan,BT,2001,0
+Country,Bolivia (Plurinational State of),BO,2001,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2001,0
+Country,Bosnia and Herzegovina,BA,2001,12
+Country,Botswana,BW,2001,0
+Country,Brazil,BR,2001,1
+Country,Brunei Darussalam,BN,2001,0
+Country,Bulgaria,BG,2001,77
+Country,Cabo Verde,CV,2001,0
+Country,Cambodia,KH,2001,0
+Country,Cameroon,CM,2001,0
+Country,Canada,CA,2001,1
+Country,Chile,CL,2001,0
+Country,China,CN,2001,356
+Country,"China, Hong Kong SAR",HK,2001,0
+Country,"China, Macao SAR",MO,2001,0
+Country,Colombia,CO,2001,0
+Country,Congo,CG,2001,0
+Country,Cook Islands,CK,2001,0
+Country,Costa Rica,CR,2001,0
+Country,Côte d'Ivoire,CI,2001,0
+Country,Croatia,HR,2001,105
+Country,Cuba,CU,2001,10
+Country,Curaçao,CW,2001,8
+Country,Cyprus,CY,2001,5
+Country,Czech Republic,CZ,2001,452
+Country,Democratic People's Republic of Korea,KP,2001,14
+Country,Democratic Republic of the Congo,CD,2001,0
+Country,Denmark,DK,2001,388
+Country,Dominica,DM,2001,0
+Country,Dominican Republic,DO,2001,0
+Country,Ecuador,EC,2001,0
+Country,Egypt,EG,2001,13
+Country,El Salvador,SV,2001,0
+Country,Equatorial Guinea,GQ,2001,0
+Country,Estonia,EE,2001,47
+Country,Ethiopia,ET,2001,0
+Region,Europe,R3,2001,23177
+Country,Fiji,FJ,2001,0
+Country,Finland,FI,2001,256
+Country,France,FR,2001,3586
+Country,Gabon,GA,2001,0
+Country,Gambia,GM,2001,0
+Country,Georgia,GE,2001,12
+Country,Germany,DE,2001,5763
+Country,Ghana,GH,2001,0
+Country,Greece,GR,2001,11
+Country,Guatemala,GT,2001,0
+Country,Guinea,GN,2001,0
+Country,Guyana,GY,2001,0
+Country,Holy See,VA,2001,0
+Country,Hungary,HU,2001,267
+Country,Iceland,IS,2001,5
+Country,India,IN,2001,2
+Country,Indonesia,ID,2001,0
+Country,Iran (Islamic Republic of),IR,2001,0
+Country,Iraq,IQ,2001,0
+Country,Ireland,IE,2001,5
+Country,Israel,IL,2001,3
+Country,Italy,IT,2001,1790
+Country,Jamaica,JM,2001,0
+Country,Japan,JP,2001,279
+Country,Jordan,JO,2001,0
+Country,Kazakhstan,KZ,2001,5
+Country,Kenya,KE,2001,1
+Country,Kuwait,KW,2001,0
+Country,Kyrgyzstan,KG,2001,0
+Country,Lao People's Democratic Republic,LA,2001,0
+Region,Latin America and the Caribbean,R4,2001,23
+Country,Latvia,LV,2001,46
+Country,Lebanon,LB,2001,1
+Country,Liberia,LR,2001,0
+Country,Libya,LY,2001,0
+Country,Liechtenstein,LI,2001,111
+Country,Lithuania,LT,2001,39
+Country,Luxembourg,LU,2001,122
+Country,Madagascar,MG,2001,0
+Country,Malaysia,MY,2001,0
+Country,Mali,ML,2001,0
+Country,Malta,MT,2001,3
+Country,Marshall Islands,MH,2001,0
+Country,Mauritius,MU,2001,0
+Country,Mexico,MX,2001,0
+Country,Monaco,MC,2001,74
+Country,Mongolia,MN,2001,0
+Country,Montenegro,ME,2001,3
+Country,Morocco,MA,2001,39
+Country,Mozambique,MZ,2001,0
+Country,Myanmar,MM,2001,0
+Country,Namibia,NA,2001,0
+Country,Netherlands (Kingdom of the),NL,2001,1770
+Country,Netherlands Antilles,AN,2001,0
+Country,New Zealand,NZ,2001,1
+Country,Niger,NE,2001,0
+Country,Nigeria,NG,2001,0
+Region,Northern America,R5,2001,50
+Country,North Macedonia,MK,2001,6
+Country,Norway,NO,2001,206
+Region,Oceania,R6,2001,62
+Country,Oman,OM,2001,0
+Country,Pakistan,PK,2001,0
+Country,Panama,PA,2001,0
+Country,Papua New Guinea,PG,2001,0
+Country,Paraguay,PY,2001,2
+Country,Peru,PE,2001,0
+Country,Philippines,PH,2001,0
+Country,Poland,PL,2001,282
+Country,Portugal,PT,2001,225
+Country,Qatar,QA,2001,0
+Country,Republic of Korea,KR,2001,0
+Country,Republic of Moldova,MD,2001,4
+Country,Romania,RO,2001,10
+Country,Russian Federation,RU,2001,161
+Country,Rwanda,RW,2001,0
+Country,Saint Kitts and Nevis,KN,2001,0
+Country,Saint Lucia,LC,2001,0
+Country,Saint Vincent and the Grenadines,VC,2001,0
+Country,Samoa,WS,2001,0
+Country,San Marino,SM,2001,2
+Country,Sao Tome and Principe,ST,2001,0
+Country,Saudi Arabia,SA,2001,0
+Country,Senegal,SN,2001,0
+Country,Serbia,RS,2001,47
+Country,Seychelles,SC,2001,0
+Country,Sierra Leone,SL,2001,0
+Country,Singapore,SG,2001,55
+Country,Sint Maarten (Dutch Part),SX,2001,1
+Country,Slovakia,SK,2001,147
+Country,Slovenia,SI,2001,79
+Country,South Africa,ZA,2001,0
+Country,Spain,ES,2001,951
+Country,Sri Lanka,LK,2001,0
+Country,Sudan,SD,2001,1
+Country,Suriname,SR,2001,0
+Country,Sweden,SE,2001,435
+Country,Switzerland,CH,2001,3038
+Country,Syrian Arab Republic,SY,2001,0
+Country,Tajikistan,TJ,2001,0
+Country,Thailand,TH,2001,0
+Country,Togo,TG,2001,0
+Total,Total,ZZ,2001,24326
+Country,Trinidad and Tobago,TT,2001,0
+Country,Tunisia,TN,2001,0
+Country,Türkiye,TR,2001,203
+Country,Turkmenistan,TM,2001,0
+Country,Uganda,UG,2001,0
+Country,Ukraine,UA,2001,23
+Country,United Arab Emirates,AE,2001,1
+Country,United Kingdom,GB,2001,507
+Country,United Republic of Tanzania,TZ,2001,0
+Country,United States of America,US,2001,49
+Unknown,Unknown,**,2001,13
+Country,Uruguay,UY,2001,0
+Country,Uzbekistan,UZ,2001,0
+Country,Vanuatu,VU,2001,0
+Country,Venezuela (Bolivarian Republic of),VE,2001,0
+Country,Viet Nam,VN,2001,8
+Country,Zambia,ZM,2001,0
+Country,Zimbabwe,ZW,2001,0
+Country,Afghanistan,AF,2002,0
+Region,Africa,R1,2002,47
+Country,Albania,AL,2002,0
+Country,Algeria,DZ,2002,4
+Country,Andorra,AD,2002,0
+Country,Angola,AO,2002,0
+Country,Antigua and Barbuda,AG,2002,0
+Country,Argentina,AR,2002,0
+Country,Armenia,AM,2002,1
+Region,Asia,R2,2002,1070
+Country,Australia,AU,2002,221
+Country,Austria,AT,2002,977
+Country,Azerbaijan,AZ,2002,0
+Country,Bahamas,BS,2002,1
+Country,Bahrain,BH,2002,0
+Country,Bangladesh,BD,2002,0
+Country,Barbados,BB,2002,0
+Country,Belarus,BY,2002,5
+Country,Belgium,BE,2002,758
+Country,Belize,BZ,2002,0
+Country,Benin,BJ,2002,0
+Country,Bhutan,BT,2002,0
+Country,Bolivia (Plurinational State of),BO,2002,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2002,0
+Country,Bosnia and Herzegovina,BA,2002,10
+Country,Botswana,BW,2002,0
+Country,Brazil,BR,2002,0
+Country,Brunei Darussalam,BN,2002,0
+Country,Bulgaria,BG,2002,87
+Country,Cabo Verde,CV,2002,0
+Country,Cambodia,KH,2002,0
+Country,Cameroon,CM,2002,0
+Country,Canada,CA,2002,0
+Country,Chile,CL,2002,0
+Country,China,CN,2002,252
+Country,"China, Hong Kong SAR",HK,2002,2
+Country,"China, Macao SAR",MO,2002,0
+Country,Colombia,CO,2002,1
+Country,Congo,CG,2002,0
+Country,Cook Islands,CK,2002,0
+Country,Costa Rica,CR,2002,0
+Country,Côte d'Ivoire,CI,2002,0
+Country,Croatia,HR,2002,210
+Country,Cuba,CU,2002,3
+Country,Curaçao,CW,2002,16
+Country,Cyprus,CY,2002,6
+Country,Czech Republic,CZ,2002,519
+Country,Democratic People's Republic of Korea,KP,2002,4
+Country,Democratic Republic of the Congo,CD,2002,0
+Country,Denmark,DK,2002,389
+Country,Dominica,DM,2002,0
+Country,Dominican Republic,DO,2002,0
+Country,Ecuador,EC,2002,0
+Country,Egypt,EG,2002,10
+Country,El Salvador,SV,2002,0
+Country,Equatorial Guinea,GQ,2002,0
+Country,Estonia,EE,2002,41
+Country,Ethiopia,ET,2002,0
+Region,Europe,R3,2002,21723
+Country,Fiji,FJ,2002,0
+Country,Finland,FI,2002,264
+Country,France,FR,2002,3586
+Country,Gabon,GA,2002,0
+Country,Gambia,GM,2002,0
+Country,Georgia,GE,2002,4
+Country,Germany,DE,2002,5063
+Country,Ghana,GH,2002,0
+Country,Greece,GR,2002,17
+Country,Guatemala,GT,2002,0
+Country,Guinea,GN,2002,0
+Country,Guyana,GY,2002,0
+Country,Holy See,VA,2002,0
+Country,Hungary,HU,2002,168
+Country,Iceland,IS,2002,4
+Country,India,IN,2002,1
+Country,Indonesia,ID,2002,0
+Country,Iran (Islamic Republic of),IR,2002,0
+Country,Iraq,IQ,2002,0
+Country,Ireland,IE,2002,26
+Country,Israel,IL,2002,1
+Country,Italy,IT,2002,1799
+Country,Jamaica,JM,2002,0
+Country,Japan,JP,2002,267
+Country,Jordan,JO,2002,0
+Country,Kazakhstan,KZ,2002,9
+Country,Kenya,KE,2002,0
+Country,Kuwait,KW,2002,0
+Country,Kyrgyzstan,KG,2002,0
+Country,Lao People's Democratic Republic,LA,2002,0
+Region,Latin America and the Caribbean,R4,2002,21
+Country,Latvia,LV,2002,42
+Country,Lebanon,LB,2002,0
+Country,Liberia,LR,2002,0
+Country,Libya,LY,2002,0
+Country,Liechtenstein,LI,2002,128
+Country,Lithuania,LT,2002,58
+Country,Luxembourg,LU,2002,88
+Country,Madagascar,MG,2002,0
+Country,Malaysia,MY,2002,0
+Country,Mali,ML,2002,0
+Country,Malta,MT,2002,0
+Country,Marshall Islands,MH,2002,0
+Country,Mauritius,MU,2002,0
+Country,Mexico,MX,2002,0
+Country,Monaco,MC,2002,51
+Country,Mongolia,MN,2002,0
+Country,Montenegro,ME,2002,0
+Country,Morocco,MA,2002,31
+Country,Mozambique,MZ,2002,0
+Country,Myanmar,MM,2002,0
+Country,Namibia,NA,2002,0
+Country,Netherlands (Kingdom of the),NL,2002,1566
+Country,Netherlands Antilles,AN,2002,0
+Country,New Zealand,NZ,2002,0
+Country,Niger,NE,2002,0
+Country,Nigeria,NG,2002,0
+Region,Northern America,R5,2002,64
+Country,North Macedonia,MK,2002,10
+Country,Norway,NO,2002,189
+Region,Oceania,R6,2002,221
+Country,Oman,OM,2002,0
+Country,Pakistan,PK,2002,0
+Country,Panama,PA,2002,0
+Country,Papua New Guinea,PG,2002,0
+Country,Paraguay,PY,2002,0
+Country,Peru,PE,2002,0
+Country,Philippines,PH,2002,0
+Country,Poland,PL,2002,238
+Country,Portugal,PT,2002,212
+Country,Qatar,QA,2002,0
+Country,Republic of Korea,KR,2002,1
+Country,Republic of Moldova,MD,2002,29
+Country,Romania,RO,2002,67
+Country,Russian Federation,RU,2002,264
+Country,Rwanda,RW,2002,0
+Country,Saint Kitts and Nevis,KN,2002,0
+Country,Saint Lucia,LC,2002,0
+Country,Saint Vincent and the Grenadines,VC,2002,0
+Country,Samoa,WS,2002,0
+Country,San Marino,SM,2002,4
+Country,Sao Tome and Principe,ST,2002,0
+Country,Saudi Arabia,SA,2002,0
+Country,Senegal,SN,2002,0
+Country,Serbia,RS,2002,84
+Country,Seychelles,SC,2002,0
+Country,Sierra Leone,SL,2002,0
+Country,Singapore,SG,2002,41
+Country,Sint Maarten (Dutch Part),SX,2002,0
+Country,Slovakia,SK,2002,164
+Country,Slovenia,SI,2002,154
+Country,South Africa,ZA,2002,0
+Country,Spain,ES,2002,850
+Country,Sri Lanka,LK,2002,0
+Country,Sudan,SD,2002,2
+Country,Suriname,SR,2002,0
+Country,Sweden,SE,2002,364
+Country,Switzerland,CH,2002,2521
+Country,Syrian Arab Republic,SY,2002,0
+Country,Tajikistan,TJ,2002,0
+Country,Thailand,TH,2002,1
+Country,Togo,TG,2002,0
+Total,Total,ZZ,2002,23151
+Country,Trinidad and Tobago,TT,2002,0
+Country,Tunisia,TN,2002,0
+Country,Türkiye,TR,2002,459
+Country,Turkmenistan,TM,2002,0
+Country,Uganda,UG,2002,0
+Country,Ukraine,UA,2002,29
+Country,United Arab Emirates,AE,2002,0
+Country,United Kingdom,GB,2002,687
+Country,United Republic of Tanzania,TZ,2002,0
+Country,United States of America,US,2002,64
+Unknown,Unknown,**,2002,5
+Country,Uruguay,UY,2002,0
+Country,Uzbekistan,UZ,2002,0
+Country,Vanuatu,VU,2002,0
+Country,Venezuela (Bolivarian Republic of),VE,2002,0
+Country,Viet Nam,VN,2002,21
+Country,Zambia,ZM,2002,0
+Country,Zimbabwe,ZW,2002,0
+Country,Afghanistan,AF,2003,0
+Region,Africa,R1,2003,62
+Country,Albania,AL,2003,1
+Country,Algeria,DZ,2003,2
+Country,Andorra,AD,2003,1
+Country,Angola,AO,2003,0
+Country,Antigua and Barbuda,AG,2003,0
+Country,Argentina,AR,2003,2
+Country,Armenia,AM,2003,4
+Region,Asia,R2,2003,1593
+Country,Australia,AU,2003,329
+Country,Austria,AT,2003,875
+Country,Azerbaijan,AZ,2003,1
+Country,Bahamas,BS,2003,0
+Country,Bahrain,BH,2003,1
+Country,Bangladesh,BD,2003,0
+Country,Barbados,BB,2003,0
+Country,Belarus,BY,2003,23
+Country,Belgium,BE,2003,715
+Country,Belize,BZ,2003,0
+Country,Benin,BJ,2003,0
+Country,Bhutan,BT,2003,0
+Country,Bolivia (Plurinational State of),BO,2003,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2003,0
+Country,Bosnia and Herzegovina,BA,2003,14
+Country,Botswana,BW,2003,0
+Country,Brazil,BR,2003,0
+Country,Brunei Darussalam,BN,2003,0
+Country,Bulgaria,BG,2003,183
+Country,Cabo Verde,CV,2003,0
+Country,Cambodia,KH,2003,0
+Country,Cameroon,CM,2003,0
+Country,Canada,CA,2003,3
+Country,Chile,CL,2003,1
+Country,China,CN,2003,481
+Country,"China, Hong Kong SAR",HK,2003,1
+Country,"China, Macao SAR",MO,2003,0
+Country,Colombia,CO,2003,0
+Country,Congo,CG,2003,0
+Country,Cook Islands,CK,2003,0
+Country,Costa Rica,CR,2003,0
+Country,Côte d'Ivoire,CI,2003,0
+Country,Croatia,HR,2003,119
+Country,Cuba,CU,2003,8
+Country,Curaçao,CW,2003,7
+Country,Cyprus,CY,2003,8
+Country,Czech Republic,CZ,2003,487
+Country,Democratic People's Republic of Korea,KP,2003,9
+Country,Democratic Republic of the Congo,CD,2003,0
+Country,Denmark,DK,2003,383
+Country,Dominica,DM,2003,0
+Country,Dominican Republic,DO,2003,0
+Country,Ecuador,EC,2003,0
+Country,Egypt,EG,2003,9
+Country,El Salvador,SV,2003,0
+Country,Equatorial Guinea,GQ,2003,0
+Country,Estonia,EE,2003,71
+Country,Ethiopia,ET,2003,0
+Region,Europe,R3,2003,21659
+Country,Fiji,FJ,2003,0
+Country,Finland,FI,2003,227
+Country,France,FR,2003,3307
+Country,Gabon,GA,2003,0
+Country,Gambia,GM,2003,0
+Country,Georgia,GE,2003,5
+Country,Germany,DE,2003,5503
+Country,Ghana,GH,2003,0
+Country,Greece,GR,2003,44
+Country,Guatemala,GT,2003,0
+Country,Guinea,GN,2003,0
+Country,Guyana,GY,2003,0
+Country,Holy See,VA,2003,0
+Country,Hungary,HU,2003,154
+Country,Iceland,IS,2003,7
+Country,India,IN,2003,1
+Country,Indonesia,ID,2003,0
+Country,Iran (Islamic Republic of),IR,2003,0
+Country,Iraq,IQ,2003,0
+Country,Ireland,IE,2003,13
+Country,Israel,IL,2003,0
+Country,Italy,IT,2003,1910
+Country,Jamaica,JM,2003,0
+Country,Japan,JP,2003,424
+Country,Jordan,JO,2003,1
+Country,Kazakhstan,KZ,2003,40
+Country,Kenya,KE,2003,0
+Country,Kuwait,KW,2003,0
+Country,Kyrgyzstan,KG,2003,0
+Country,Lao People's Democratic Republic,LA,2003,0
+Region,Latin America and the Caribbean,R4,2003,18
+Country,Latvia,LV,2003,65
+Country,Lebanon,LB,2003,0
+Country,Liberia,LR,2003,1
+Country,Libya,LY,2003,0
+Country,Liechtenstein,LI,2003,90
+Country,Lithuania,LT,2003,80
+Country,Luxembourg,LU,2003,106
+Country,Madagascar,MG,2003,0
+Country,Malaysia,MY,2003,0
+Country,Mali,ML,2003,0
+Country,Malta,MT,2003,0
+Country,Marshall Islands,MH,2003,0
+Country,Mauritius,MU,2003,0
+Country,Mexico,MX,2003,0
+Country,Monaco,MC,2003,47
+Country,Mongolia,MN,2003,0
+Country,Montenegro,ME,2003,3
+Country,Morocco,MA,2003,49
+Country,Mozambique,MZ,2003,0
+Country,Myanmar,MM,2003,0
+Country,Namibia,NA,2003,0
+Country,Netherlands (Kingdom of the),NL,2003,1355
+Country,Netherlands Antilles,AN,2003,0
+Country,New Zealand,NZ,2003,0
+Country,Niger,NE,2003,0
+Country,Nigeria,NG,2003,0
+Region,Northern America,R5,2003,210
+Country,North Macedonia,MK,2003,9
+Country,Norway,NO,2003,168
+Region,Oceania,R6,2003,329
+Country,Oman,OM,2003,0
+Country,Pakistan,PK,2003,0
+Country,Panama,PA,2003,0
+Country,Papua New Guinea,PG,2003,0
+Country,Paraguay,PY,2003,0
+Country,Peru,PE,2003,0
+Country,Philippines,PH,2003,1
+Country,Poland,PL,2003,314
+Country,Portugal,PT,2003,157
+Country,Qatar,QA,2003,0
+Country,Republic of Korea,KR,2003,74
+Country,Republic of Moldova,MD,2003,53
+Country,Romania,RO,2003,42
+Country,Russian Federation,RU,2003,480
+Country,Rwanda,RW,2003,0
+Country,Saint Kitts and Nevis,KN,2003,0
+Country,Saint Lucia,LC,2003,0
+Country,Saint Vincent and the Grenadines,VC,2003,0
+Country,Samoa,WS,2003,0
+Country,San Marino,SM,2003,8
+Country,Sao Tome and Principe,ST,2003,0
+Country,Saudi Arabia,SA,2003,0
+Country,Senegal,SN,2003,0
+Country,Serbia,RS,2003,94
+Country,Seychelles,SC,2003,0
+Country,Sierra Leone,SL,2003,0
+Country,Singapore,SG,2003,70
+Country,Sint Maarten (Dutch Part),SX,2003,0
+Country,Slovakia,SK,2003,195
+Country,Slovenia,SI,2003,122
+Country,South Africa,ZA,2003,1
+Country,Spain,ES,2003,964
+Country,Sri Lanka,LK,2003,2
+Country,Sudan,SD,2003,0
+Country,Suriname,SR,2003,0
+Country,Sweden,SE,2003,366
+Country,Switzerland,CH,2003,2180
+Country,Syrian Arab Republic,SY,2003,0
+Country,Tajikistan,TJ,2003,1
+Country,Thailand,TH,2003,0
+Country,Togo,TG,2003,0
+Total,Total,ZZ,2003,23879
+Country,Trinidad and Tobago,TT,2003,0
+Country,Tunisia,TN,2003,0
+Country,Türkiye,TR,2003,442
+Country,Turkmenistan,TM,2003,0
+Country,Uganda,UG,2003,0
+Country,Ukraine,UA,2003,51
+Country,United Arab Emirates,AE,2003,2
+Country,United Kingdom,GB,2003,673
+Country,United Republic of Tanzania,TZ,2003,0
+Country,United States of America,US,2003,207
+Unknown,Unknown,**,2003,8
+Country,Uruguay,UY,2003,0
+Country,Uzbekistan,UZ,2003,1
+Country,Vanuatu,VU,2003,0
+Country,Venezuela (Bolivarian Republic of),VE,2003,0
+Country,Viet Nam,VN,2003,24
+Country,Zambia,ZM,2003,0
+Country,Zimbabwe,ZW,2003,0
+Country,Afghanistan,AF,2004,0
+Region,Africa,R1,2004,88
+Country,Albania,AL,2004,1
+Country,Algeria,DZ,2004,17
+Country,Andorra,AD,2004,4
+Country,Angola,AO,2004,0
+Country,Antigua and Barbuda,AG,2004,0
+Country,Argentina,AR,2004,1
+Country,Armenia,AM,2004,8
+Region,Asia,R2,2004,2653
+Country,Australia,AU,2004,666
+Country,Austria,AT,2004,1198
+Country,Azerbaijan,AZ,2004,1
+Country,Bahamas,BS,2004,3
+Country,Bahrain,BH,2004,0
+Country,Bangladesh,BD,2004,0
+Country,Barbados,BB,2004,0
+Country,Belarus,BY,2004,29
+Country,Belgium,BE,2004,739
+Country,Belize,BZ,2004,1
+Country,Benin,BJ,2004,0
+Country,Bhutan,BT,2004,0
+Country,Bolivia (Plurinational State of),BO,2004,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2004,0
+Country,Bosnia and Herzegovina,BA,2004,26
+Country,Botswana,BW,2004,0
+Country,Brazil,BR,2004,0
+Country,Brunei Darussalam,BN,2004,0
+Country,Bulgaria,BG,2004,331
+Country,Cabo Verde,CV,2004,0
+Country,Cambodia,KH,2004,0
+Country,Cameroon,CM,2004,0
+Country,Canada,CA,2004,11
+Country,Chile,CL,2004,0
+Country,China,CN,2004,1029
+Country,"China, Hong Kong SAR",HK,2004,4
+Country,"China, Macao SAR",MO,2004,0
+Country,Colombia,CO,2004,0
+Country,Congo,CG,2004,0
+Country,Cook Islands,CK,2004,0
+Country,Costa Rica,CR,2004,0
+Country,Côte d'Ivoire,CI,2004,0
+Country,Croatia,HR,2004,136
+Country,Cuba,CU,2004,15
+Country,Curaçao,CW,2004,9
+Country,Cyprus,CY,2004,15
+Country,Czech Republic,CZ,2004,631
+Country,Democratic People's Republic of Korea,KP,2004,0
+Country,Democratic Republic of the Congo,CD,2004,0
+Country,Denmark,DK,2004,445
+Country,Dominica,DM,2004,0
+Country,Dominican Republic,DO,2004,0
+Country,Ecuador,EC,2004,0
+Country,Egypt,EG,2004,11
+Country,El Salvador,SV,2004,0
+Country,Equatorial Guinea,GQ,2004,0
+Country,Estonia,EE,2004,74
+Country,Ethiopia,ET,2004,0
+Region,Europe,R3,2004,24200
+Country,Fiji,FJ,2004,0
+Country,Finland,FI,2004,206
+Country,France,FR,2004,3531
+Country,Gabon,GA,2004,0
+Country,Gambia,GM,2004,0
+Country,Georgia,GE,2004,2
+Country,Germany,DE,2004,5409
+Country,Ghana,GH,2004,0
+Country,Greece,GR,2004,55
+Country,Guatemala,GT,2004,0
+Country,Guinea,GN,2004,0
+Country,Guyana,GY,2004,0
+Country,Holy See,VA,2004,0
+Country,Hungary,HU,2004,228
+Country,Iceland,IS,2004,37
+Country,India,IN,2004,5
+Country,Indonesia,ID,2004,1
+Country,Iran (Islamic Republic of),IR,2004,9
+Country,Iraq,IQ,2004,0
+Country,Ireland,IE,2004,55
+Country,Israel,IL,2004,6
+Country,Italy,IT,2004,2508
+Country,Jamaica,JM,2004,0
+Country,Japan,JP,2004,720
+Country,Jordan,JO,2004,0
+Country,Kazakhstan,KZ,2004,14
+Country,Kenya,KE,2004,2
+Country,Kuwait,KW,2004,0
+Country,Kyrgyzstan,KG,2004,1
+Country,Lao People's Democratic Republic,LA,2004,0
+Region,Latin America and the Caribbean,R4,2004,29
+Country,Latvia,LV,2004,105
+Country,Lebanon,LB,2004,2
+Country,Liberia,LR,2004,0
+Country,Libya,LY,2004,0
+Country,Liechtenstein,LI,2004,92
+Country,Lithuania,LT,2004,63
+Country,Luxembourg,LU,2004,140
+Country,Madagascar,MG,2004,0
+Country,Malaysia,MY,2004,0
+Country,Mali,ML,2004,0
+Country,Malta,MT,2004,2
+Country,Marshall Islands,MH,2004,0
+Country,Mauritius,MU,2004,0
+Country,Mexico,MX,2004,0
+Country,Monaco,MC,2004,45
+Country,Mongolia,MN,2004,4
+Country,Montenegro,ME,2004,0
+Country,Morocco,MA,2004,58
+Country,Mozambique,MZ,2004,0
+Country,Myanmar,MM,2004,0
+Country,Namibia,NA,2004,0
+Country,Netherlands (Kingdom of the),NL,2004,1611
+Country,Netherlands Antilles,AN,2004,0
+Country,New Zealand,NZ,2004,2
+Country,Niger,NE,2004,0
+Country,Nigeria,NG,2004,0
+Region,Northern America,R5,2004,1830
+Country,North Macedonia,MK,2004,14
+Country,Norway,NO,2004,213
+Region,Oceania,R6,2004,668
+Country,Oman,OM,2004,0
+Country,Pakistan,PK,2004,0
+Country,Panama,PA,2004,0
+Country,Papua New Guinea,PG,2004,0
+Country,Paraguay,PY,2004,0
+Country,Peru,PE,2004,0
+Country,Philippines,PH,2004,0
+Country,Poland,PL,2004,344
+Country,Portugal,PT,2004,184
+Country,Qatar,QA,2004,0
+Country,Republic of Korea,KR,2004,131
+Country,Republic of Moldova,MD,2004,46
+Country,Romania,RO,2004,57
+Country,Russian Federation,RU,2004,561
+Country,Rwanda,RW,2004,0
+Country,Saint Kitts and Nevis,KN,2004,0
+Country,Saint Lucia,LC,2004,0
+Country,Saint Vincent and the Grenadines,VC,2004,0
+Country,Samoa,WS,2004,0
+Country,San Marino,SM,2004,2
+Country,Sao Tome and Principe,ST,2004,0
+Country,Saudi Arabia,SA,2004,2
+Country,Senegal,SN,2004,0
+Country,Serbia,RS,2004,84
+Country,Seychelles,SC,2004,0
+Country,Sierra Leone,SL,2004,0
+Country,Singapore,SG,2004,88
+Country,Sint Maarten (Dutch Part),SX,2004,0
+Country,Slovakia,SK,2004,235
+Country,Slovenia,SI,2004,201
+Country,South Africa,ZA,2004,0
+Country,Spain,ES,2004,903
+Country,Sri Lanka,LK,2004,2
+Country,Sudan,SD,2004,0
+Country,Suriname,SR,2004,0
+Country,Sweden,SE,2004,483
+Country,Switzerland,CH,2004,2146
+Country,Syrian Arab Republic,SY,2004,0
+Country,Tajikistan,TJ,2004,0
+Country,Thailand,TH,2004,1
+Country,Togo,TG,2004,0
+Total,Total,ZZ,2004,29473
+Country,Trinidad and Tobago,TT,2004,0
+Country,Tunisia,TN,2004,0
+Country,Türkiye,TR,2004,594
+Country,Turkmenistan,TM,2004,0
+Country,Uganda,UG,2004,0
+Country,Ukraine,UA,2004,69
+Country,United Arab Emirates,AE,2004,1
+Country,United Kingdom,GB,2004,956
+Country,United Republic of Tanzania,TZ,2004,0
+Country,United States of America,US,2004,1819
+Unknown,Unknown,**,2004,5
+Country,Uruguay,UY,2004,0
+Country,Uzbekistan,UZ,2004,0
+Country,Vanuatu,VU,2004,0
+Country,Venezuela (Bolivarian Republic of),VE,2004,0
+Country,Viet Nam,VN,2004,13
+Country,Zambia,ZM,2004,0
+Country,Zimbabwe,ZW,2004,0
+Country,Afghanistan,AF,2005,0
+Region,Africa,R1,2005,91
+Country,Albania,AL,2005,8
+Country,Algeria,DZ,2005,2
+Country,Andorra,AD,2005,1
+Country,Angola,AO,2005,0
+Country,Antigua and Barbuda,AG,2005,0
+Country,Argentina,AR,2005,6
+Country,Armenia,AM,2005,27
+Region,Asia,R2,2005,3532
+Country,Australia,AU,2005,826
+Country,Austria,AT,2005,1249
+Country,Azerbaijan,AZ,2005,2
+Country,Bahamas,BS,2005,3
+Country,Bahrain,BH,2005,0
+Country,Bangladesh,BD,2005,0
+Country,Barbados,BB,2005,3
+Country,Belarus,BY,2005,25
+Country,Belgium,BE,2005,789
+Country,Belize,BZ,2005,0
+Country,Benin,BJ,2005,0
+Country,Bhutan,BT,2005,0
+Country,Bolivia (Plurinational State of),BO,2005,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2005,0
+Country,Bosnia and Herzegovina,BA,2005,12
+Country,Botswana,BW,2005,0
+Country,Brazil,BR,2005,2
+Country,Brunei Darussalam,BN,2005,0
+Country,Bulgaria,BG,2005,386
+Country,Cabo Verde,CV,2005,0
+Country,Cambodia,KH,2005,0
+Country,Cameroon,CM,2005,0
+Country,Canada,CA,2005,17
+Country,Chile,CL,2005,0
+Country,China,CN,2005,1354
+Country,"China, Hong Kong SAR",HK,2005,3
+Country,"China, Macao SAR",MO,2005,0
+Country,Colombia,CO,2005,0
+Country,Congo,CG,2005,0
+Country,Cook Islands,CK,2005,0
+Country,Costa Rica,CR,2005,0
+Country,Côte d'Ivoire,CI,2005,0
+Country,Croatia,HR,2005,79
+Country,Cuba,CU,2005,5
+Country,Curaçao,CW,2005,9
+Country,Cyprus,CY,2005,19
+Country,Czech Republic,CZ,2005,552
+Country,Democratic People's Republic of Korea,KP,2005,0
+Country,Democratic Republic of the Congo,CD,2005,0
+Country,Denmark,DK,2005,534
+Country,Dominica,DM,2005,0
+Country,Dominican Republic,DO,2005,0
+Country,Ecuador,EC,2005,0
+Country,Egypt,EG,2005,18
+Country,El Salvador,SV,2005,0
+Country,Equatorial Guinea,GQ,2005,0
+Country,Estonia,EE,2005,71
+Country,Ethiopia,ET,2005,0
+Region,Europe,R3,2005,26158
+Country,Fiji,FJ,2005,1
+Country,Finland,FI,2005,228
+Country,France,FR,2005,3633
+Country,Gabon,GA,2005,0
+Country,Gambia,GM,2005,0
+Country,Georgia,GE,2005,9
+Country,Germany,DE,2005,6399
+Country,Ghana,GH,2005,0
+Country,Greece,GR,2005,77
+Country,Guatemala,GT,2005,0
+Country,Guinea,GN,2005,0
+Country,Guyana,GY,2005,0
+Country,Holy See,VA,2005,0
+Country,Hungary,HU,2005,163
+Country,Iceland,IS,2005,39
+Country,India,IN,2005,0
+Country,Indonesia,ID,2005,2
+Country,Iran (Islamic Republic of),IR,2005,32
+Country,Iraq,IQ,2005,0
+Country,Ireland,IE,2005,74
+Country,Israel,IL,2005,12
+Country,Italy,IT,2005,2451
+Country,Jamaica,JM,2005,0
+Country,Japan,JP,2005,922
+Country,Jordan,JO,2005,0
+Country,Kazakhstan,KZ,2005,34
+Country,Kenya,KE,2005,0
+Country,Kuwait,KW,2005,0
+Country,Kyrgyzstan,KG,2005,0
+Country,Lao People's Democratic Republic,LA,2005,0
+Region,Latin America and the Caribbean,R4,2005,34
+Country,Latvia,LV,2005,80
+Country,Lebanon,LB,2005,0
+Country,Liberia,LR,2005,0
+Country,Libya,LY,2005,0
+Country,Liechtenstein,LI,2005,104
+Country,Lithuania,LT,2005,101
+Country,Luxembourg,LU,2005,166
+Country,Madagascar,MG,2005,0
+Country,Malaysia,MY,2005,5
+Country,Mali,ML,2005,0
+Country,Malta,MT,2005,2
+Country,Marshall Islands,MH,2005,0
+Country,Mauritius,MU,2005,3
+Country,Mexico,MX,2005,0
+Country,Monaco,MC,2005,43
+Country,Mongolia,MN,2005,0
+Country,Montenegro,ME,2005,3
+Country,Morocco,MA,2005,66
+Country,Mozambique,MZ,2005,0
+Country,Myanmar,MM,2005,0
+Country,Namibia,NA,2005,0
+Country,Netherlands (Kingdom of the),NL,2005,1577
+Country,Netherlands Antilles,AN,2005,0
+Country,New Zealand,NZ,2005,8
+Country,Niger,NE,2005,0
+Country,Nigeria,NG,2005,0
+Region,Northern America,R5,2005,2923
+Country,North Macedonia,MK,2005,9
+Country,Norway,NO,2005,216
+Region,Oceania,R6,2005,835
+Country,Oman,OM,2005,0
+Country,Pakistan,PK,2005,0
+Country,Panama,PA,2005,5
+Country,Papua New Guinea,PG,2005,0
+Country,Paraguay,PY,2005,0
+Country,Peru,PE,2005,0
+Country,Philippines,PH,2005,0
+Country,Poland,PL,2005,338
+Country,Portugal,PT,2005,275
+Country,Qatar,QA,2005,0
+Country,Republic of Korea,KR,2005,151
+Country,Republic of Moldova,MD,2005,79
+Country,Romania,RO,2005,99
+Country,Russian Federation,RU,2005,562
+Country,Rwanda,RW,2005,0
+Country,Saint Kitts and Nevis,KN,2005,1
+Country,Saint Lucia,LC,2005,0
+Country,Saint Vincent and the Grenadines,VC,2005,0
+Country,Samoa,WS,2005,0
+Country,San Marino,SM,2005,15
+Country,Sao Tome and Principe,ST,2005,0
+Country,Saudi Arabia,SA,2005,0
+Country,Senegal,SN,2005,0
+Country,Serbia,RS,2005,103
+Country,Seychelles,SC,2005,0
+Country,Sierra Leone,SL,2005,0
+Country,Singapore,SG,2005,133
+Country,Sint Maarten (Dutch Part),SX,2005,0
+Country,Slovakia,SK,2005,209
+Country,Slovenia,SI,2005,181
+Country,South Africa,ZA,2005,0
+Country,Spain,ES,2005,1032
+Country,Sri Lanka,LK,2005,0
+Country,Sudan,SD,2005,0
+Country,Suriname,SR,2005,0
+Country,Sweden,SE,2005,503
+Country,Switzerland,CH,2005,2254
+Country,Syrian Arab Republic,SY,2005,3
+Country,Tajikistan,TJ,2005,0
+Country,Thailand,TH,2005,1
+Country,Togo,TG,2005,0
+Total,Total,ZZ,2005,33581
+Country,Trinidad and Tobago,TT,2005,0
+Country,Tunisia,TN,2005,2
+Country,Türkiye,TR,2005,786
+Country,Turkmenistan,TM,2005,0
+Country,Uganda,UG,2005,0
+Country,Ukraine,UA,2005,98
+Country,United Arab Emirates,AE,2005,3
+Country,United Kingdom,GB,2005,1338
+Country,United Republic of Tanzania,TZ,2005,0
+Country,United States of America,US,2005,2906
+Unknown,Unknown,**,2005,8
+Country,Uruguay,UY,2005,0
+Country,Uzbekistan,UZ,2005,0
+Country,Vanuatu,VU,2005,0
+Country,Venezuela (Bolivarian Republic of),VE,2005,0
+Country,Viet Nam,VN,2005,34
+Country,Zambia,ZM,2005,0
+Country,Zimbabwe,ZW,2005,0
+Country,Afghanistan,AF,2006,0
+Region,Africa,R1,2006,183
+Country,Albania,AL,2006,0
+Country,Algeria,DZ,2006,29
+Country,Andorra,AD,2006,0
+Country,Angola,AO,2006,0
+Country,Antigua and Barbuda,AG,2006,0
+Country,Argentina,AR,2006,3
+Country,Armenia,AM,2006,7
+Region,Asia,R2,2006,3446
+Country,Australia,AU,2006,1063
+Country,Austria,AT,2006,1201
+Country,Azerbaijan,AZ,2006,3
+Country,Bahamas,BS,2006,5
+Country,Bahrain,BH,2006,0
+Country,Bangladesh,BD,2006,0
+Country,Barbados,BB,2006,2
+Country,Belarus,BY,2006,23
+Country,Belgium,BE,2006,764
+Country,Belize,BZ,2006,0
+Country,Benin,BJ,2006,0
+Country,Bhutan,BT,2006,0
+Country,Bolivia (Plurinational State of),BO,2006,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2006,0
+Country,Bosnia and Herzegovina,BA,2006,24
+Country,Botswana,BW,2006,0
+Country,Brazil,BR,2006,1
+Country,Brunei Darussalam,BN,2006,0
+Country,Bulgaria,BG,2006,428
+Country,Cabo Verde,CV,2006,0
+Country,Cambodia,KH,2006,0
+Country,Cameroon,CM,2006,0
+Country,Canada,CA,2006,24
+Country,Chile,CL,2006,0
+Country,China,CN,2006,1340
+Country,"China, Hong Kong SAR",HK,2006,15
+Country,"China, Macao SAR",MO,2006,0
+Country,Colombia,CO,2006,0
+Country,Congo,CG,2006,0
+Country,Cook Islands,CK,2006,0
+Country,Costa Rica,CR,2006,1
+Country,Côte d'Ivoire,CI,2006,0
+Country,Croatia,HR,2006,150
+Country,Cuba,CU,2006,6
+Country,Curaçao,CW,2006,22
+Country,Cyprus,CY,2006,37
+Country,Czech Republic,CZ,2006,557
+Country,Democratic People's Republic of Korea,KP,2006,0
+Country,Democratic Republic of the Congo,CD,2006,0
+Country,Denmark,DK,2006,559
+Country,Dominica,DM,2006,0
+Country,Dominican Republic,DO,2006,1
+Country,Ecuador,EC,2006,0
+Country,Egypt,EG,2006,22
+Country,El Salvador,SV,2006,0
+Country,Equatorial Guinea,GQ,2006,0
+Country,Estonia,EE,2006,98
+Country,Ethiopia,ET,2006,0
+Region,Europe,R3,2006,28488
+Country,Fiji,FJ,2006,0
+Country,Finland,FI,2006,291
+Country,France,FR,2006,3834
+Country,Gabon,GA,2006,0
+Country,Gambia,GM,2006,0
+Country,Georgia,GE,2006,8
+Country,Germany,DE,2006,6478
+Country,Ghana,GH,2006,0
+Country,Greece,GR,2006,96
+Country,Guatemala,GT,2006,0
+Country,Guinea,GN,2006,0
+Country,Guyana,GY,2006,0
+Country,Holy See,VA,2006,0
+Country,Hungary,HU,2006,223
+Country,Iceland,IS,2006,92
+Country,India,IN,2006,3
+Country,Indonesia,ID,2006,2
+Country,Iran (Islamic Republic of),IR,2006,17
+Country,Iraq,IQ,2006,0
+Country,Ireland,IE,2006,59
+Country,Israel,IL,2006,7
+Country,Italy,IT,2006,3078
+Country,Jamaica,JM,2006,1
+Country,Japan,JP,2006,871
+Country,Jordan,JO,2006,0
+Country,Kazakhstan,KZ,2006,23
+Country,Kenya,KE,2006,8
+Country,Kuwait,KW,2006,0
+Country,Kyrgyzstan,KG,2006,3
+Country,Lao People's Democratic Republic,LA,2006,0
+Region,Latin America and the Caribbean,R4,2006,60
+Country,Latvia,LV,2006,99
+Country,Lebanon,LB,2006,0
+Country,Liberia,LR,2006,0
+Country,Libya,LY,2006,0
+Country,Liechtenstein,LI,2006,137
+Country,Lithuania,LT,2006,77
+Country,Luxembourg,LU,2006,167
+Country,Madagascar,MG,2006,0
+Country,Malaysia,MY,2006,2
+Country,Mali,ML,2006,0
+Country,Malta,MT,2006,6
+Country,Marshall Islands,MH,2006,1
+Country,Mauritius,MU,2006,1
+Country,Mexico,MX,2006,11
+Country,Monaco,MC,2006,54
+Country,Mongolia,MN,2006,1
+Country,Montenegro,ME,2006,0
+Country,Morocco,MA,2006,119
+Country,Mozambique,MZ,2006,1
+Country,Myanmar,MM,2006,0
+Country,Namibia,NA,2006,0
+Country,Netherlands (Kingdom of the),NL,2006,1801
+Country,Netherlands Antilles,AN,2006,0
+Country,New Zealand,NZ,2006,13
+Country,Niger,NE,2006,0
+Country,Nigeria,NG,2006,0
+Region,Northern America,R5,2006,3237
+Country,North Macedonia,MK,2006,15
+Country,Norway,NO,2006,301
+Region,Oceania,R6,2006,1077
+Country,Oman,OM,2006,0
+Country,Pakistan,PK,2006,0
+Country,Panama,PA,2006,3
+Country,Papua New Guinea,PG,2006,0
+Country,Paraguay,PY,2006,0
+Country,Peru,PE,2006,0
+Country,Philippines,PH,2006,0
+Country,Poland,PL,2006,347
+Country,Portugal,PT,2006,296
+Country,Qatar,QA,2006,0
+Country,Republic of Korea,KR,2006,190
+Country,Republic of Moldova,MD,2006,49
+Country,Romania,RO,2006,97
+Country,Russian Federation,RU,2006,598
+Country,Rwanda,RW,2006,0
+Country,Saint Kitts and Nevis,KN,2006,2
+Country,Saint Lucia,LC,2006,0
+Country,Saint Vincent and the Grenadines,VC,2006,0
+Country,Samoa,WS,2006,0
+Country,San Marino,SM,2006,12
+Country,Sao Tome and Principe,ST,2006,0
+Country,Saudi Arabia,SA,2006,0
+Country,Senegal,SN,2006,0
+Country,Serbia,RS,2006,157
+Country,Seychelles,SC,2006,0
+Country,Sierra Leone,SL,2006,0
+Country,Singapore,SG,2006,155
+Country,Sint Maarten (Dutch Part),SX,2006,0
+Country,Slovakia,SK,2006,240
+Country,Slovenia,SI,2006,179
+Country,South Africa,ZA,2006,3
+Country,Spain,ES,2006,1212
+Country,Sri Lanka,LK,2006,1
+Country,Sudan,SD,2006,0
+Country,Suriname,SR,2006,0
+Country,Sweden,SE,2006,585
+Country,Switzerland,CH,2006,2495
+Country,Syrian Arab Republic,SY,2006,4
+Country,Tajikistan,TJ,2006,0
+Country,Thailand,TH,2006,1
+Country,Togo,TG,2006,0
+Total,Total,ZZ,2006,36496
+Country,Trinidad and Tobago,TT,2006,0
+Country,Tunisia,TN,2006,0
+Country,Türkiye,TR,2006,732
+Country,Turkmenistan,TM,2006,0
+Country,Uganda,UG,2006,0
+Country,Ukraine,UA,2006,125
+Country,United Arab Emirates,AE,2006,2
+Country,United Kingdom,GB,2006,1484
+Country,United Republic of Tanzania,TZ,2006,0
+Country,United States of America,US,2006,3213
+Unknown,Unknown,**,2006,5
+Country,Uruguay,UY,2006,0
+Country,Uzbekistan,UZ,2006,0
+Country,Vanuatu,VU,2006,0
+Country,Venezuela (Bolivarian Republic of),VE,2006,2
+Country,Viet Nam,VN,2006,22
+Country,Zambia,ZM,2006,0
+Country,Zimbabwe,ZW,2006,0
+Country,Afghanistan,AF,2007,0
+Region,Africa,R1,2007,146
+Country,Albania,AL,2007,1
+Country,Algeria,DZ,2007,1
+Country,Andorra,AD,2007,0
+Country,Angola,AO,2007,0
+Country,Antigua and Barbuda,AG,2007,0
+Country,Argentina,AR,2007,1
+Country,Armenia,AM,2007,10
+Region,Asia,R2,2007,3925
+Country,Australia,AU,2007,1128
+Country,Austria,AT,2007,1271
+Country,Azerbaijan,AZ,2007,6
+Country,Bahamas,BS,2007,3
+Country,Bahrain,BH,2007,0
+Country,Bangladesh,BD,2007,0
+Country,Barbados,BB,2007,1
+Country,Belarus,BY,2007,63
+Country,Belgium,BE,2007,900
+Country,Belize,BZ,2007,0
+Country,Benin,BJ,2007,0
+Country,Bhutan,BT,2007,0
+Country,Bolivia (Plurinational State of),BO,2007,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2007,0
+Country,Bosnia and Herzegovina,BA,2007,26
+Country,Botswana,BW,2007,0
+Country,Brazil,BR,2007,1
+Country,Brunei Darussalam,BN,2007,0
+Country,Bulgaria,BG,2007,428
+Country,Cabo Verde,CV,2007,0
+Country,Cambodia,KH,2007,0
+Country,Cameroon,CM,2007,0
+Country,Canada,CA,2007,16
+Country,Chile,CL,2007,1
+Country,China,CN,2007,1483
+Country,"China, Hong Kong SAR",HK,2007,13
+Country,"China, Macao SAR",MO,2007,0
+Country,Colombia,CO,2007,0
+Country,Congo,CG,2007,0
+Country,Cook Islands,CK,2007,0
+Country,Costa Rica,CR,2007,0
+Country,Côte d'Ivoire,CI,2007,0
+Country,Croatia,HR,2007,189
+Country,Cuba,CU,2007,2
+Country,Curaçao,CW,2007,30
+Country,Cyprus,CY,2007,39
+Country,Czech Republic,CZ,2007,544
+Country,Democratic People's Republic of Korea,KP,2007,0
+Country,Democratic Republic of the Congo,CD,2007,0
+Country,Denmark,DK,2007,645
+Country,Dominica,DM,2007,3
+Country,Dominican Republic,DO,2007,1
+Country,Ecuador,EC,2007,0
+Country,Egypt,EG,2007,32
+Country,El Salvador,SV,2007,0
+Country,Equatorial Guinea,GQ,2007,0
+Country,Estonia,EE,2007,104
+Country,Ethiopia,ET,2007,0
+Region,Europe,R3,2007,30835
+Country,Fiji,FJ,2007,0
+Country,Finland,FI,2007,330
+Country,France,FR,2007,4197
+Country,Gabon,GA,2007,0
+Country,Gambia,GM,2007,0
+Country,Georgia,GE,2007,19
+Country,Germany,DE,2007,7175
+Country,Ghana,GH,2007,0
+Country,Greece,GR,2007,98
+Country,Guatemala,GT,2007,0
+Country,Guinea,GN,2007,0
+Country,Guyana,GY,2007,0
+Country,Holy See,VA,2007,0
+Country,Hungary,HU,2007,453
+Country,Iceland,IS,2007,110
+Country,India,IN,2007,3
+Country,Indonesia,ID,2007,5
+Country,Iran (Islamic Republic of),IR,2007,16
+Country,Iraq,IQ,2007,1
+Country,Ireland,IE,2007,99
+Country,Israel,IL,2007,7
+Country,Italy,IT,2007,2837
+Country,Jamaica,JM,2007,1
+Country,Japan,JP,2007,1037
+Country,Jordan,JO,2007,2
+Country,Kazakhstan,KZ,2007,38
+Country,Kenya,KE,2007,1
+Country,Kuwait,KW,2007,0
+Country,Kyrgyzstan,KG,2007,0
+Country,Lao People's Democratic Republic,LA,2007,0
+Region,Latin America and the Caribbean,R4,2007,53
+Country,Latvia,LV,2007,113
+Country,Lebanon,LB,2007,0
+Country,Liberia,LR,2007,0
+Country,Libya,LY,2007,0
+Country,Liechtenstein,LI,2007,154
+Country,Lithuania,LT,2007,80
+Country,Luxembourg,LU,2007,179
+Country,Madagascar,MG,2007,0
+Country,Malaysia,MY,2007,2
+Country,Mali,ML,2007,0
+Country,Malta,MT,2007,5
+Country,Marshall Islands,MH,2007,0
+Country,Mauritius,MU,2007,12
+Country,Mexico,MX,2007,3
+Country,Monaco,MC,2007,98
+Country,Mongolia,MN,2007,0
+Country,Montenegro,ME,2007,0
+Country,Morocco,MA,2007,94
+Country,Mozambique,MZ,2007,3
+Country,Myanmar,MM,2007,0
+Country,Namibia,NA,2007,0
+Country,Netherlands (Kingdom of the),NL,2007,1619
+Country,Netherlands Antilles,AN,2007,4
+Country,New Zealand,NZ,2007,10
+Country,Niger,NE,2007,0
+Country,Nigeria,NG,2007,0
+Region,Northern America,R5,2007,3848
+Country,North Macedonia,MK,2007,11
+Country,Norway,NO,2007,391
+Region,Oceania,R6,2007,1138
+Country,Oman,OM,2007,0
+Country,Pakistan,PK,2007,0
+Country,Panama,PA,2007,2
+Country,Papua New Guinea,PG,2007,0
+Country,Paraguay,PY,2007,0
+Country,Peru,PE,2007,0
+Country,Philippines,PH,2007,0
+Country,Poland,PL,2007,353
+Country,Portugal,PT,2007,385
+Country,Qatar,QA,2007,0
+Country,Republic of Korea,KR,2007,337
+Country,Republic of Moldova,MD,2007,21
+Country,Romania,RO,2007,103
+Country,Russian Federation,RU,2007,807
+Country,Rwanda,RW,2007,0
+Country,Saint Kitts and Nevis,KN,2007,0
+Country,Saint Lucia,LC,2007,0
+Country,Saint Vincent and the Grenadines,VC,2007,0
+Country,Samoa,WS,2007,0
+Country,San Marino,SM,2007,10
+Country,Sao Tome and Principe,ST,2007,0
+Country,Saudi Arabia,SA,2007,1
+Country,Senegal,SN,2007,0
+Country,Serbia,RS,2007,277
+Country,Seychelles,SC,2007,1
+Country,Sierra Leone,SL,2007,0
+Country,Singapore,SG,2007,139
+Country,Sint Maarten (Dutch Part),SX,2007,0
+Country,Slovakia,SK,2007,190
+Country,Slovenia,SI,2007,185
+Country,South Africa,ZA,2007,1
+Country,Spain,ES,2007,1108
+Country,Sri Lanka,LK,2007,0
+Country,Sudan,SD,2007,0
+Country,Suriname,SR,2007,0
+Country,Sweden,SE,2007,663
+Country,Switzerland,CH,2007,2726
+Country,Syrian Arab Republic,SY,2007,11
+Country,Tajikistan,TJ,2007,0
+Country,Thailand,TH,2007,1
+Country,Togo,TG,2007,0
+Total,Total,ZZ,2007,39965
+Country,Trinidad and Tobago,TT,2007,0
+Country,Tunisia,TN,2007,1
+Country,Türkiye,TR,2007,716
+Country,Turkmenistan,TM,2007,0
+Country,Uganda,UG,2007,0
+Country,Ukraine,UA,2007,189
+Country,United Arab Emirates,AE,2007,5
+Country,United Kingdom,GB,2007,1697
+Country,United Republic of Tanzania,TZ,2007,0
+Country,United States of America,US,2007,3832
+Unknown,Unknown,**,2007,20
+Country,Uruguay,UY,2007,0
+Country,Uzbekistan,UZ,2007,3
+Country,Vanuatu,VU,2007,0
+Country,Venezuela (Bolivarian Republic of),VE,2007,0
+Country,Viet Nam,VN,2007,31
+Country,Zambia,ZM,2007,0
+Country,Zimbabwe,ZW,2007,0
+Country,Afghanistan,AF,2008,0
+Region,Africa,R1,2008,125
+Country,Albania,AL,2008,1
+Country,Algeria,DZ,2008,1
+Country,Andorra,AD,2008,0
+Country,Angola,AO,2008,0
+Country,Antigua and Barbuda,AG,2008,0
+Country,Argentina,AR,2008,2
+Country,Armenia,AM,2008,11
+Region,Asia,R2,2008,4457
+Country,Australia,AU,2008,1082
+Country,Austria,AT,2008,1380
+Country,Azerbaijan,AZ,2008,17
+Country,Bahamas,BS,2008,4
+Country,Bahrain,BH,2008,1
+Country,Bangladesh,BD,2008,0
+Country,Barbados,BB,2008,1
+Country,Belarus,BY,2008,69
+Country,Belgium,BE,2008,895
+Country,Belize,BZ,2008,4
+Country,Benin,BJ,2008,0
+Country,Bhutan,BT,2008,0
+Country,Bolivia (Plurinational State of),BO,2008,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2008,0
+Country,Bosnia and Herzegovina,BA,2008,26
+Country,Botswana,BW,2008,0
+Country,Brazil,BR,2008,3
+Country,Brunei Darussalam,BN,2008,0
+Country,Bulgaria,BG,2008,384
+Country,Cabo Verde,CV,2008,0
+Country,Cambodia,KH,2008,0
+Country,Cameroon,CM,2008,0
+Country,Canada,CA,2008,22
+Country,Chile,CL,2008,0
+Country,China,CN,2008,1630
+Country,"China, Hong Kong SAR",HK,2008,0
+Country,"China, Macao SAR",MO,2008,0
+Country,Colombia,CO,2008,0
+Country,Congo,CG,2008,0
+Country,Cook Islands,CK,2008,0
+Country,Costa Rica,CR,2008,0
+Country,Côte d'Ivoire,CI,2008,0
+Country,Croatia,HR,2008,200
+Country,Cuba,CU,2008,5
+Country,Curaçao,CW,2008,8
+Country,Cyprus,CY,2008,68
+Country,Czech Republic,CZ,2008,620
+Country,Democratic People's Republic of Korea,KP,2008,0
+Country,Democratic Republic of the Congo,CD,2008,0
+Country,Denmark,DK,2008,674
+Country,Dominica,DM,2008,1
+Country,Dominican Republic,DO,2008,1
+Country,Ecuador,EC,2008,0
+Country,Egypt,EG,2008,35
+Country,El Salvador,SV,2008,0
+Country,Equatorial Guinea,GQ,2008,0
+Country,Estonia,EE,2008,98
+Country,Ethiopia,ET,2008,0
+Region,Europe,R3,2008,32597
+Country,Fiji,FJ,2008,1
+Country,Finland,FI,2008,342
+Country,France,FR,2008,4438
+Country,Gabon,GA,2008,0
+Country,Gambia,GM,2008,0
+Country,Georgia,GE,2008,8
+Country,Germany,DE,2008,7463
+Country,Ghana,GH,2008,0
+Country,Greece,GR,2008,133
+Country,Guatemala,GT,2008,0
+Country,Guinea,GN,2008,0
+Country,Guyana,GY,2008,0
+Country,Holy See,VA,2008,0
+Country,Hungary,HU,2008,227
+Country,Iceland,IS,2008,101
+Country,India,IN,2008,7
+Country,Indonesia,ID,2008,1
+Country,Iran (Islamic Republic of),IR,2008,13
+Country,Iraq,IQ,2008,1
+Country,Ireland,IE,2008,67
+Country,Israel,IL,2008,1
+Country,Italy,IT,2008,2925
+Country,Jamaica,JM,2008,1
+Country,Japan,JP,2008,1318
+Country,Jordan,JO,2008,0
+Country,Kazakhstan,KZ,2008,56
+Country,Kenya,KE,2008,2
+Country,Kuwait,KW,2008,0
+Country,Kyrgyzstan,KG,2008,0
+Country,Lao People's Democratic Republic,LA,2008,0
+Region,Latin America and the Caribbean,R4,2008,40
+Country,Latvia,LV,2008,170
+Country,Lebanon,LB,2008,2
+Country,Liberia,LR,2008,0
+Country,Libya,LY,2008,2
+Country,Liechtenstein,LI,2008,202
+Country,Lithuania,LT,2008,94
+Country,Luxembourg,LU,2008,256
+Country,Madagascar,MG,2008,2
+Country,Malaysia,MY,2008,9
+Country,Mali,ML,2008,0
+Country,Malta,MT,2008,15
+Country,Marshall Islands,MH,2008,0
+Country,Mauritius,MU,2008,4
+Country,Mexico,MX,2008,2
+Country,Monaco,MC,2008,66
+Country,Mongolia,MN,2008,7
+Country,Montenegro,ME,2008,0
+Country,Morocco,MA,2008,74
+Country,Mozambique,MZ,2008,2
+Country,Myanmar,MM,2008,0
+Country,Namibia,NA,2008,0
+Country,Netherlands (Kingdom of the),NL,2008,1819
+Country,Netherlands Antilles,AN,2008,0
+Country,New Zealand,NZ,2008,12
+Country,Niger,NE,2008,0
+Country,Nigeria,NG,2008,0
+Region,Northern America,R5,2008,3748
+Country,North Macedonia,MK,2008,19
+Country,Norway,NO,2008,363
+Region,Oceania,R6,2008,1095
+Country,Oman,OM,2008,0
+Country,Pakistan,PK,2008,0
+Country,Panama,PA,2008,8
+Country,Papua New Guinea,PG,2008,0
+Country,Paraguay,PY,2008,0
+Country,Peru,PE,2008,0
+Country,Philippines,PH,2008,1
+Country,Poland,PL,2008,456
+Country,Portugal,PT,2008,363
+Country,Qatar,QA,2008,0
+Country,Republic of Korea,KR,2008,188
+Country,Republic of Moldova,MD,2008,42
+Country,Romania,RO,2008,95
+Country,Russian Federation,RU,2008,1072
+Country,Rwanda,RW,2008,0
+Country,Saint Kitts and Nevis,KN,2008,0
+Country,Saint Lucia,LC,2008,0
+Country,Saint Vincent and the Grenadines,VC,2008,0
+Country,Samoa,WS,2008,0
+Country,San Marino,SM,2008,15
+Country,Sao Tome and Principe,ST,2008,0
+Country,Saudi Arabia,SA,2008,2
+Country,Senegal,SN,2008,1
+Country,Serbia,RS,2008,283
+Country,Seychelles,SC,2008,0
+Country,Sierra Leone,SL,2008,0
+Country,Singapore,SG,2008,154
+Country,Sint Maarten (Dutch Part),SX,2008,0
+Country,Slovakia,SK,2008,196
+Country,Slovenia,SI,2008,301
+Country,South Africa,ZA,2008,0
+Country,Spain,ES,2008,1214
+Country,Sri Lanka,LK,2008,1
+Country,Sudan,SD,2008,1
+Country,Suriname,SR,2008,0
+Country,Sweden,SE,2008,723
+Country,Switzerland,CH,2008,2908
+Country,Syrian Arab Republic,SY,2008,8
+Country,Tajikistan,TJ,2008,0
+Country,Thailand,TH,2008,1
+Country,Togo,TG,2008,1
+Total,Total,ZZ,2008,42071
+Country,Trinidad and Tobago,TT,2008,0
+Country,Tunisia,TN,2008,0
+Country,Türkiye,TR,2008,896
+Country,Turkmenistan,TM,2008,0
+Country,Uganda,UG,2008,0
+Country,Ukraine,UA,2008,208
+Country,United Arab Emirates,AE,2008,8
+Country,United Kingdom,GB,2008,1671
+Country,United Republic of Tanzania,TZ,2008,0
+Country,United States of America,US,2008,3726
+Unknown,Unknown,**,2008,9
+Country,Uruguay,UY,2008,0
+Country,Uzbekistan,UZ,2008,1
+Country,Vanuatu,VU,2008,0
+Country,Venezuela (Bolivarian Republic of),VE,2008,0
+Country,Viet Nam,VN,2008,47
+Country,Zambia,ZM,2008,0
+Country,Zimbabwe,ZW,2008,0
+Country,Afghanistan,AF,2009,0
+Region,Africa,R1,2009,122
+Country,Albania,AL,2009,0
+Country,Algeria,DZ,2009,0
+Country,Andorra,AD,2009,1
+Country,Angola,AO,2009,0
+Country,Antigua and Barbuda,AG,2009,0
+Country,Argentina,AR,2009,0
+Country,Armenia,AM,2009,11
+Region,Asia,R2,2009,4219
+Country,Australia,AU,2009,991
+Country,Austria,AT,2009,1227
+Country,Azerbaijan,AZ,2009,3
+Country,Bahamas,BS,2009,3
+Country,Bahrain,BH,2009,0
+Country,Bangladesh,BD,2009,0
+Country,Barbados,BB,2009,3
+Country,Belarus,BY,2009,54
+Country,Belgium,BE,2009,763
+Country,Belize,BZ,2009,4
+Country,Benin,BJ,2009,0
+Country,Bhutan,BT,2009,0
+Country,Bolivia (Plurinational State of),BO,2009,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2009,0
+Country,Bosnia and Herzegovina,BA,2009,7
+Country,Botswana,BW,2009,0
+Country,Brazil,BR,2009,2
+Country,Brunei Darussalam,BN,2009,1
+Country,Bulgaria,BG,2009,321
+Country,Cabo Verde,CV,2009,0
+Country,Cambodia,KH,2009,0
+Country,Cameroon,CM,2009,0
+Country,Canada,CA,2009,31
+Country,Chile,CL,2009,0
+Country,China,CN,2009,1394
+Country,"China, Hong Kong SAR",HK,2009,0
+Country,"China, Macao SAR",MO,2009,0
+Country,Colombia,CO,2009,1
+Country,Congo,CG,2009,0
+Country,Cook Islands,CK,2009,0
+Country,Costa Rica,CR,2009,2
+Country,Côte d'Ivoire,CI,2009,0
+Country,Croatia,HR,2009,234
+Country,Cuba,CU,2009,3
+Country,Curaçao,CW,2009,25
+Country,Cyprus,CY,2009,83
+Country,Czech Republic,CZ,2009,402
+Country,Democratic People's Republic of Korea,KP,2009,2
+Country,Democratic Republic of the Congo,CD,2009,0
+Country,Denmark,DK,2009,566
+Country,Dominica,DM,2009,0
+Country,Dominican Republic,DO,2009,0
+Country,Ecuador,EC,2009,0
+Country,Egypt,EG,2009,22
+Country,El Salvador,SV,2009,0
+Country,Equatorial Guinea,GQ,2009,0
+Country,Estonia,EE,2009,51
+Country,Ethiopia,ET,2009,0
+Region,Europe,R3,2009,27199
+Country,Fiji,FJ,2009,0
+Country,Finland,FI,2009,349
+Country,France,FR,2009,3762
+Country,Gabon,GA,2009,0
+Country,Gambia,GM,2009,0
+Country,Georgia,GE,2009,6
+Country,Germany,DE,2009,6260
+Country,Ghana,GH,2009,0
+Country,Greece,GR,2009,82
+Country,Guatemala,GT,2009,0
+Country,Guinea,GN,2009,0
+Country,Guyana,GY,2009,0
+Country,Holy See,VA,2009,1
+Country,Hungary,HU,2009,258
+Country,Iceland,IS,2009,21
+Country,India,IN,2009,5
+Country,Indonesia,ID,2009,1
+Country,Iran (Islamic Republic of),IR,2009,19
+Country,Iraq,IQ,2009,0
+Country,Ireland,IE,2009,105
+Country,Israel,IL,2009,7
+Country,Italy,IT,2009,2085
+Country,Jamaica,JM,2009,0
+Country,Japan,JP,2009,1351
+Country,Jordan,JO,2009,2
+Country,Kazakhstan,KZ,2009,39
+Country,Kenya,KE,2009,2
+Country,Kuwait,KW,2009,0
+Country,Kyrgyzstan,KG,2009,0
+Country,Lao People's Democratic Republic,LA,2009,0
+Region,Latin America and the Caribbean,R4,2009,48
+Country,Latvia,LV,2009,100
+Country,Lebanon,LB,2009,7
+Country,Liberia,LR,2009,0
+Country,Libya,LY,2009,0
+Country,Liechtenstein,LI,2009,124
+Country,Lithuania,LT,2009,57
+Country,Luxembourg,LU,2009,199
+Country,Madagascar,MG,2009,4
+Country,Malaysia,MY,2009,6
+Country,Mali,ML,2009,0
+Country,Malta,MT,2009,15
+Country,Marshall Islands,MH,2009,2
+Country,Mauritius,MU,2009,1
+Country,Mexico,MX,2009,0
+Country,Monaco,MC,2009,53
+Country,Mongolia,MN,2009,0
+Country,Montenegro,ME,2009,2
+Country,Morocco,MA,2009,65
+Country,Mozambique,MZ,2009,1
+Country,Myanmar,MM,2009,0
+Country,Namibia,NA,2009,0
+Country,Netherlands (Kingdom of the),NL,2009,1360
+Country,Netherlands Antilles,AN,2009,0
+Country,New Zealand,NZ,2009,6
+Country,Niger,NE,2009,0
+Country,Nigeria,NG,2009,0
+Region,Northern America,R5,2009,3246
+Country,North Macedonia,MK,2009,25
+Country,Norway,NO,2009,321
+Region,Oceania,R6,2009,1003
+Country,Oman,OM,2009,0
+Country,Pakistan,PK,2009,0
+Country,Panama,PA,2009,5
+Country,Papua New Guinea,PG,2009,4
+Country,Paraguay,PY,2009,0
+Country,Peru,PE,2009,0
+Country,Philippines,PH,2009,0
+Country,Poland,PL,2009,396
+Country,Portugal,PT,2009,162
+Country,Qatar,QA,2009,0
+Country,Republic of Korea,KR,2009,250
+Country,Republic of Moldova,MD,2009,14
+Country,Romania,RO,2009,46
+Country,Russian Federation,RU,2009,942
+Country,Rwanda,RW,2009,0
+Country,Saint Kitts and Nevis,KN,2009,0
+Country,Saint Lucia,LC,2009,0
+Country,Saint Vincent and the Grenadines,VC,2009,0
+Country,Samoa,WS,2009,0
+Country,San Marino,SM,2009,14
+Country,Sao Tome and Principe,ST,2009,0
+Country,Saudi Arabia,SA,2009,3
+Country,Senegal,SN,2009,0
+Country,Serbia,RS,2009,241
+Country,Seychelles,SC,2009,2
+Country,Sierra Leone,SL,2009,0
+Country,Singapore,SG,2009,170
+Country,Sint Maarten (Dutch Part),SX,2009,0
+Country,Slovakia,SK,2009,163
+Country,Slovenia,SI,2009,257
+Country,South Africa,ZA,2009,22
+Country,Spain,ES,2009,1009
+Country,Sri Lanka,LK,2009,0
+Country,Sudan,SD,2009,2
+Country,Suriname,SR,2009,0
+Country,Sweden,SE,2009,630
+Country,Switzerland,CH,2009,2746
+Country,Syrian Arab Republic,SY,2009,4
+Country,Tajikistan,TJ,2009,0
+Country,Thailand,TH,2009,2
+Country,Togo,TG,2009,0
+Total,Total,ZZ,2009,35852
+Country,Trinidad and Tobago,TT,2009,0
+Country,Tunisia,TN,2009,0
+Country,Türkiye,TR,2009,795
+Country,Turkmenistan,TM,2009,0
+Country,Uganda,UG,2009,1
+Country,Ukraine,UA,2009,189
+Country,United Arab Emirates,AE,2009,9
+Country,United Kingdom,GB,2009,1582
+Country,United Republic of Tanzania,TZ,2009,0
+Country,United States of America,US,2009,3215
+Unknown,Unknown,**,2009,15
+Country,Uruguay,UY,2009,0
+Country,Uzbekistan,UZ,2009,2
+Country,Vanuatu,VU,2009,0
+Country,Venezuela (Bolivarian Republic of),VE,2009,0
+Country,Viet Nam,VN,2009,47
+Country,Zambia,ZM,2009,0
+Country,Zimbabwe,ZW,2009,0
+Country,Afghanistan,AF,2010,0
+Region,Africa,R1,2010,165
+Country,Albania,AL,2010,0
+Country,Algeria,DZ,2010,1
+Country,Andorra,AD,2010,0
+Country,Angola,AO,2010,6
+Country,Antigua and Barbuda,AG,2010,0
+Country,Argentina,AR,2010,3
+Country,Armenia,AM,2010,24
+Region,Asia,R2,2010,5399
+Country,Australia,AU,2010,1003
+Country,Austria,AT,2010,1228
+Country,Azerbaijan,AZ,2010,14
+Country,Bahamas,BS,2010,5
+Country,Bahrain,BH,2010,12
+Country,Bangladesh,BD,2010,0
+Country,Barbados,BB,2010,0
+Country,Belarus,BY,2010,106
+Country,Belgium,BE,2010,724
+Country,Belize,BZ,2010,0
+Country,Benin,BJ,2010,0
+Country,Bhutan,BT,2010,0
+Country,Bolivia (Plurinational State of),BO,2010,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2010,0
+Country,Bosnia and Herzegovina,BA,2010,91
+Country,Botswana,BW,2010,1
+Country,Brazil,BR,2010,3
+Country,Brunei Darussalam,BN,2010,0
+Country,Bulgaria,BG,2010,251
+Country,Cabo Verde,CV,2010,0
+Country,Cambodia,KH,2010,0
+Country,Cameroon,CM,2010,0
+Country,Canada,CA,2010,35
+Country,Chile,CL,2010,1
+Country,China,CN,2010,2005
+Country,"China, Hong Kong SAR",HK,2010,0
+Country,"China, Macao SAR",MO,2010,0
+Country,Colombia,CO,2010,1
+Country,Congo,CG,2010,0
+Country,Cook Islands,CK,2010,0
+Country,Costa Rica,CR,2010,0
+Country,Côte d'Ivoire,CI,2010,0
+Country,Croatia,HR,2010,152
+Country,Cuba,CU,2010,2
+Country,Curaçao,CW,2010,10
+Country,Cyprus,CY,2010,78
+Country,Czech Republic,CZ,2010,352
+Country,Democratic People's Republic of Korea,KP,2010,5
+Country,Democratic Republic of the Congo,CD,2010,0
+Country,Denmark,DK,2010,564
+Country,Dominica,DM,2010,1
+Country,Dominican Republic,DO,2010,0
+Country,Ecuador,EC,2010,0
+Country,Egypt,EG,2010,51
+Country,El Salvador,SV,2010,0
+Country,Equatorial Guinea,GQ,2010,0
+Country,Estonia,EE,2010,49
+Country,Ethiopia,ET,2010,0
+Region,Europe,R3,2010,28817
+Country,Fiji,FJ,2010,2
+Country,Finland,FI,2010,348
+Country,France,FR,2010,3844
+Country,Gabon,GA,2010,0
+Country,Gambia,GM,2010,0
+Country,Georgia,GE,2010,11
+Country,Germany,DE,2010,6688
+Country,Ghana,GH,2010,0
+Country,Greece,GR,2010,72
+Country,Guatemala,GT,2010,0
+Country,Guinea,GN,2010,0
+Country,Guyana,GY,2010,0
+Country,Holy See,VA,2010,0
+Country,Hungary,HU,2010,173
+Country,Iceland,IS,2010,32
+Country,India,IN,2010,1
+Country,Indonesia,ID,2010,3
+Country,Iran (Islamic Republic of),IR,2010,39
+Country,Iraq,IQ,2010,0
+Country,Ireland,IE,2010,101
+Country,Israel,IL,2010,42
+Country,Italy,IT,2010,2777
+Country,Jamaica,JM,2010,0
+Country,Japan,JP,2010,1615
+Country,Jordan,JO,2010,0
+Country,Kazakhstan,KZ,2010,47
+Country,Kenya,KE,2010,10
+Country,Kuwait,KW,2010,0
+Country,Kyrgyzstan,KG,2010,0
+Country,Lao People's Democratic Republic,LA,2010,0
+Region,Latin America and the Caribbean,R4,2010,48
+Country,Latvia,LV,2010,123
+Country,Lebanon,LB,2010,5
+Country,Liberia,LR,2010,0
+Country,Libya,LY,2010,0
+Country,Liechtenstein,LI,2010,87
+Country,Lithuania,LT,2010,68
+Country,Luxembourg,LU,2010,250
+Country,Madagascar,MG,2010,0
+Country,Malaysia,MY,2010,10
+Country,Mali,ML,2010,0
+Country,Malta,MT,2010,8
+Country,Marshall Islands,MH,2010,0
+Country,Mauritius,MU,2010,2
+Country,Mexico,MX,2010,2
+Country,Monaco,MC,2010,53
+Country,Mongolia,MN,2010,2
+Country,Montenegro,ME,2010,6
+Country,Morocco,MA,2010,83
+Country,Mozambique,MZ,2010,8
+Country,Myanmar,MM,2010,0
+Country,Namibia,NA,2010,0
+Country,Netherlands (Kingdom of the),NL,2010,1362
+Country,Netherlands Antilles,AN,2010,10
+Country,New Zealand,NZ,2010,12
+Country,Niger,NE,2010,0
+Country,Nigeria,NG,2010,0
+Region,Northern America,R5,2010,4214
+Country,North Macedonia,MK,2010,16
+Country,Norway,NO,2010,329
+Region,Oceania,R6,2010,1017
+Country,Oman,OM,2010,0
+Country,Pakistan,PK,2010,0
+Country,Panama,PA,2010,9
+Country,Papua New Guinea,PG,2010,0
+Country,Paraguay,PY,2010,0
+Country,Peru,PE,2010,0
+Country,Philippines,PH,2010,1
+Country,Poland,PL,2010,376
+Country,Portugal,PT,2010,162
+Country,Qatar,QA,2010,2
+Country,Republic of Korea,KR,2010,355
+Country,Republic of Moldova,MD,2010,40
+Country,Romania,RO,2010,93
+Country,Russian Federation,RU,2010,1151
+Country,Rwanda,RW,2010,0
+Country,Saint Kitts and Nevis,KN,2010,0
+Country,Saint Lucia,LC,2010,1
+Country,Saint Vincent and the Grenadines,VC,2010,0
+Country,Samoa,WS,2010,0
+Country,San Marino,SM,2010,3
+Country,Sao Tome and Principe,ST,2010,0
+Country,Saudi Arabia,SA,2010,1
+Country,Senegal,SN,2010,0
+Country,Serbia,RS,2010,267
+Country,Seychelles,SC,2010,1
+Country,Sierra Leone,SL,2010,0
+Country,Singapore,SG,2010,185
+Country,Sint Maarten (Dutch Part),SX,2010,0
+Country,Slovakia,SK,2010,134
+Country,Slovenia,SI,2010,268
+Country,South Africa,ZA,2010,2
+Country,Spain,ES,2010,929
+Country,Sri Lanka,LK,2010,2
+Country,Sudan,SD,2010,0
+Country,Suriname,SR,2010,0
+Country,Sweden,SE,2010,622
+Country,Switzerland,CH,2010,2955
+Country,Syrian Arab Republic,SY,2010,8
+Country,Tajikistan,TJ,2010,0
+Country,Thailand,TH,2010,2
+Country,Togo,TG,2010,0
+Total,Total,ZZ,2010,39673
+Country,Trinidad and Tobago,TT,2010,0
+Country,Tunisia,TN,2010,0
+Country,Türkiye,TR,2010,862
+Country,Turkmenistan,TM,2010,0
+Country,Uganda,UG,2010,0
+Country,Ukraine,UA,2010,257
+Country,United Arab Emirates,AE,2010,5
+Country,United Kingdom,GB,2010,1703
+Country,United Republic of Tanzania,TZ,2010,0
+Country,United States of America,US,2010,4179
+Unknown,Unknown,**,2010,13
+Country,Uruguay,UY,2010,0
+Country,Uzbekistan,UZ,2010,2
+Country,Vanuatu,VU,2010,0
+Country,Venezuela (Bolivarian Republic of),VE,2010,0
+Country,Viet Nam,VN,2010,61
+Country,Zambia,ZM,2010,0
+Country,Zimbabwe,ZW,2010,0
+Country,Afghanistan,AF,2011,0
+Region,Africa,R1,2011,169
+Country,Albania,AL,2011,2
+Country,Algeria,DZ,2011,3
+Country,Andorra,AD,2011,0
+Country,Angola,AO,2011,0
+Country,Antigua and Barbuda,AG,2011,1
+Country,Argentina,AR,2011,1
+Country,Armenia,AM,2011,33
+Region,Asia,R2,2011,5990
+Country,Australia,AU,2011,966
+Country,Austria,AT,2011,1011
+Country,Azerbaijan,AZ,2011,4
+Country,Bahamas,BS,2011,11
+Country,Bahrain,BH,2011,10
+Country,Bangladesh,BD,2011,0
+Country,Barbados,BB,2011,4
+Country,Belarus,BY,2011,203
+Country,Belgium,BE,2011,692
+Country,Belize,BZ,2011,9
+Country,Benin,BJ,2011,0
+Country,Bhutan,BT,2011,0
+Country,Bolivia (Plurinational State of),BO,2011,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2011,0
+Country,Bosnia and Herzegovina,BA,2011,21
+Country,Botswana,BW,2011,0
+Country,Brazil,BR,2011,0
+Country,Brunei Darussalam,BN,2011,0
+Country,Bulgaria,BG,2011,196
+Country,Cabo Verde,CV,2011,0
+Country,Cambodia,KH,2011,0
+Country,Cameroon,CM,2011,0
+Country,Canada,CA,2011,29
+Country,Chile,CL,2011,3
+Country,China,CN,2011,2205
+Country,"China, Hong Kong SAR",HK,2011,0
+Country,"China, Macao SAR",MO,2011,0
+Country,Colombia,CO,2011,1
+Country,Congo,CG,2011,0
+Country,Cook Islands,CK,2011,0
+Country,Costa Rica,CR,2011,1
+Country,Côte d'Ivoire,CI,2011,0
+Country,Croatia,HR,2011,216
+Country,Cuba,CU,2011,3
+Country,Curaçao,CW,2011,15
+Country,Cyprus,CY,2011,135
+Country,Czech Republic,CZ,2011,366
+Country,Democratic People's Republic of Korea,KP,2011,0
+Country,Democratic Republic of the Congo,CD,2011,0
+Country,Denmark,DK,2011,504
+Country,Dominica,DM,2011,0
+Country,Dominican Republic,DO,2011,0
+Country,Ecuador,EC,2011,0
+Country,Egypt,EG,2011,35
+Country,El Salvador,SV,2011,0
+Country,Equatorial Guinea,GQ,2011,0
+Country,Estonia,EE,2011,62
+Country,Ethiopia,ET,2011,0
+Region,Europe,R3,2011,30084
+Country,Fiji,FJ,2011,3
+Country,Finland,FI,2011,321
+Country,France,FR,2011,4145
+Country,Gabon,GA,2011,0
+Country,Gambia,GM,2011,0
+Country,Georgia,GE,2011,8
+Country,Germany,DE,2011,7037
+Country,Ghana,GH,2011,22
+Country,Greece,GR,2011,90
+Country,Guatemala,GT,2011,0
+Country,Guinea,GN,2011,0
+Country,Guyana,GY,2011,0
+Country,Holy See,VA,2011,0
+Country,Hungary,HU,2011,252
+Country,Iceland,IS,2011,44
+Country,India,IN,2011,1
+Country,Indonesia,ID,2011,1
+Country,Iran (Islamic Republic of),IR,2011,16
+Country,Iraq,IQ,2011,0
+Country,Ireland,IE,2011,130
+Country,Israel,IL,2011,168
+Country,Italy,IT,2011,2658
+Country,Jamaica,JM,2011,0
+Country,Japan,JP,2011,1575
+Country,Jordan,JO,2011,0
+Country,Kazakhstan,KZ,2011,48
+Country,Kenya,KE,2011,7
+Country,Kuwait,KW,2011,0
+Country,Kyrgyzstan,KG,2011,7
+Country,Lao People's Democratic Republic,LA,2011,0
+Region,Latin America and the Caribbean,R4,2011,61
+Country,Latvia,LV,2011,113
+Country,Lebanon,LB,2011,0
+Country,Liberia,LR,2011,1
+Country,Libya,LY,2011,0
+Country,Liechtenstein,LI,2011,111
+Country,Lithuania,LT,2011,116
+Country,Luxembourg,LU,2011,298
+Country,Madagascar,MG,2011,1
+Country,Malaysia,MY,2011,6
+Country,Mali,ML,2011,0
+Country,Malta,MT,2011,10
+Country,Marshall Islands,MH,2011,8
+Country,Mauritius,MU,2011,1
+Country,Mexico,MX,2011,2
+Country,Monaco,MC,2011,69
+Country,Mongolia,MN,2011,6
+Country,Montenegro,ME,2011,10
+Country,Morocco,MA,2011,85
+Country,Mozambique,MZ,2011,0
+Country,Myanmar,MM,2011,0
+Country,Namibia,NA,2011,0
+Country,Netherlands (Kingdom of the),NL,2011,1377
+Country,Netherlands Antilles,AN,2011,0
+Country,New Zealand,NZ,2011,1
+Country,Niger,NE,2011,0
+Country,Nigeria,NG,2011,0
+Region,Northern America,R5,2011,4963
+Country,North Macedonia,MK,2011,24
+Country,Norway,NO,2011,394
+Region,Oceania,R6,2011,979
+Country,Oman,OM,2011,1
+Country,Pakistan,PK,2011,0
+Country,Panama,PA,2011,9
+Country,Papua New Guinea,PG,2011,0
+Country,Paraguay,PY,2011,0
+Country,Peru,PE,2011,0
+Country,Philippines,PH,2011,0
+Country,Poland,PL,2011,385
+Country,Portugal,PT,2011,211
+Country,Qatar,QA,2011,0
+Country,Republic of Korea,KR,2011,486
+Country,Republic of Moldova,MD,2011,45
+Country,Romania,RO,2011,76
+Country,Russian Federation,RU,2011,1477
+Country,Rwanda,RW,2011,0
+Country,Saint Kitts and Nevis,KN,2011,0
+Country,Saint Lucia,LC,2011,0
+Country,Saint Vincent and the Grenadines,VC,2011,0
+Country,Samoa,WS,2011,1
+Country,San Marino,SM,2011,6
+Country,Sao Tome and Principe,ST,2011,0
+Country,Saudi Arabia,SA,2011,0
+Country,Senegal,SN,2011,0
+Country,Serbia,RS,2011,163
+Country,Seychelles,SC,2011,10
+Country,Sierra Leone,SL,2011,0
+Country,Singapore,SG,2011,225
+Country,Sint Maarten (Dutch Part),SX,2011,0
+Country,Slovakia,SK,2011,111
+Country,Slovenia,SI,2011,183
+Country,South Africa,ZA,2011,2
+Country,Spain,ES,2011,1017
+Country,Sri Lanka,LK,2011,2
+Country,Sudan,SD,2011,0
+Country,Suriname,SR,2011,0
+Country,Sweden,SE,2011,694
+Country,Switzerland,CH,2011,3005
+Country,Syrian Arab Republic,SY,2011,5
+Country,Tajikistan,TJ,2011,0
+Country,Thailand,TH,2011,3
+Country,Togo,TG,2011,0
+Total,Total,ZZ,2011,42253
+Country,Trinidad and Tobago,TT,2011,0
+Country,Tunisia,TN,2011,0
+Country,Türkiye,TR,2011,982
+Country,Turkmenistan,TM,2011,0
+Country,Uganda,UG,2011,0
+Country,Ukraine,UA,2011,326
+Country,United Arab Emirates,AE,2011,7
+Country,United Kingdom,GB,2011,1913
+Country,United Republic of Tanzania,TZ,2011,2
+Country,United States of America,US,2011,4934
+Unknown,Unknown,**,2011,7
+Country,Uruguay,UY,2011,0
+Country,Uzbekistan,UZ,2011,0
+Country,Vanuatu,VU,2011,0
+Country,Venezuela (Bolivarian Republic of),VE,2011,1
+Country,Viet Nam,VN,2011,56
+Country,Zambia,ZM,2011,0
+Country,Zimbabwe,ZW,2011,0
+Country,Afghanistan,AF,2012,0
+Region,Africa,R1,2012,137
+Country,Albania,AL,2012,2
+Country,Algeria,DZ,2012,19
+Country,Andorra,AD,2012,7
+Country,Angola,AO,2012,0
+Country,Antigua and Barbuda,AG,2012,0
+Country,Argentina,AR,2012,2
+Country,Armenia,AM,2012,25
+Region,Asia,R2,2012,6850
+Country,Australia,AU,2012,1046
+Country,Austria,AT,2012,1138
+Country,Azerbaijan,AZ,2012,5
+Country,Bahamas,BS,2012,6
+Country,Bahrain,BH,2012,0
+Country,Bangladesh,BD,2012,0
+Country,Barbados,BB,2012,0
+Country,Belarus,BY,2012,287
+Country,Belgium,BE,2012,718
+Country,Belize,BZ,2012,6
+Country,Benin,BJ,2012,0
+Country,Bhutan,BT,2012,0
+Country,Bolivia (Plurinational State of),BO,2012,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2012,0
+Country,Bosnia and Herzegovina,BA,2012,12
+Country,Botswana,BW,2012,5
+Country,Brazil,BR,2012,0
+Country,Brunei Darussalam,BN,2012,0
+Country,Bulgaria,BG,2012,281
+Country,Cabo Verde,CV,2012,0
+Country,Cambodia,KH,2012,0
+Country,Cameroon,CM,2012,0
+Country,Canada,CA,2012,33
+Country,Chile,CL,2012,0
+Country,China,CN,2012,2177
+Country,"China, Hong Kong SAR",HK,2012,0
+Country,"China, Macao SAR",MO,2012,0
+Country,Colombia,CO,2012,0
+Country,Congo,CG,2012,0
+Country,Cook Islands,CK,2012,0
+Country,Costa Rica,CR,2012,0
+Country,Côte d'Ivoire,CI,2012,0
+Country,Croatia,HR,2012,140
+Country,Cuba,CU,2012,2
+Country,Curaçao,CW,2012,8
+Country,Cyprus,CY,2012,180
+Country,Czech Republic,CZ,2012,438
+Country,Democratic People's Republic of Korea,KP,2012,2
+Country,Democratic Republic of the Congo,CD,2012,0
+Country,Denmark,DK,2012,614
+Country,Dominica,DM,2012,1
+Country,Dominican Republic,DO,2012,0
+Country,Ecuador,EC,2012,1
+Country,Egypt,EG,2012,32
+Country,El Salvador,SV,2012,0
+Country,Equatorial Guinea,GQ,2012,0
+Country,Estonia,EE,2012,79
+Country,Ethiopia,ET,2012,0
+Region,Europe,R3,2012,30401
+Country,Fiji,FJ,2012,2
+Country,Finland,FI,2012,415
+Country,France,FR,2012,4100
+Country,Gabon,GA,2012,0
+Country,Gambia,GM,2012,0
+Country,Georgia,GE,2012,14
+Country,Germany,DE,2012,6547
+Country,Ghana,GH,2012,0
+Country,Greece,GR,2012,95
+Country,Guatemala,GT,2012,0
+Country,Guinea,GN,2012,0
+Country,Guyana,GY,2012,0
+Country,Holy See,VA,2012,0
+Country,Hungary,HU,2012,255
+Country,Iceland,IS,2012,122
+Country,India,IN,2012,15
+Country,Indonesia,ID,2012,4
+Country,Iran (Islamic Republic of),IR,2012,17
+Country,Iraq,IQ,2012,0
+Country,Ireland,IE,2012,121
+Country,Israel,IL,2012,177
+Country,Italy,IT,2012,2787
+Country,Jamaica,JM,2012,0
+Country,Japan,JP,2012,2094
+Country,Jordan,JO,2012,0
+Country,Kazakhstan,KZ,2012,77
+Country,Kenya,KE,2012,3
+Country,Kuwait,KW,2012,0
+Country,Kyrgyzstan,KG,2012,3
+Country,Lao People's Democratic Republic,LA,2012,0
+Region,Latin America and the Caribbean,R4,2012,56
+Country,Latvia,LV,2012,90
+Country,Lebanon,LB,2012,2
+Country,Liberia,LR,2012,0
+Country,Libya,LY,2012,1
+Country,Liechtenstein,LI,2012,79
+Country,Lithuania,LT,2012,103
+Country,Luxembourg,LU,2012,270
+Country,Madagascar,MG,2012,3
+Country,Malaysia,MY,2012,5
+Country,Mali,ML,2012,0
+Country,Malta,MT,2012,28
+Country,Marshall Islands,MH,2012,4
+Country,Mauritius,MU,2012,1
+Country,Mexico,MX,2012,9
+Country,Monaco,MC,2012,60
+Country,Mongolia,MN,2012,2
+Country,Montenegro,ME,2012,3
+Country,Morocco,MA,2012,60
+Country,Mozambique,MZ,2012,2
+Country,Myanmar,MM,2012,1
+Country,Namibia,NA,2012,0
+Country,Netherlands (Kingdom of the),NL,2012,1272
+Country,Netherlands Antilles,AN,2012,0
+Country,New Zealand,NZ,2012,32
+Country,Niger,NE,2012,0
+Country,Nigeria,NG,2012,0
+Region,Northern America,R5,2012,5473
+Country,North Macedonia,MK,2012,50
+Country,Norway,NO,2012,318
+Region,Oceania,R6,2012,1084
+Country,Oman,OM,2012,0
+Country,Pakistan,PK,2012,0
+Country,Panama,PA,2012,11
+Country,Papua New Guinea,PG,2012,0
+Country,Paraguay,PY,2012,0
+Country,Peru,PE,2012,3
+Country,Philippines,PH,2012,20
+Country,Poland,PL,2012,393
+Country,Portugal,PT,2012,201
+Country,Qatar,QA,2012,1
+Country,Republic of Korea,KR,2012,502
+Country,Republic of Moldova,MD,2012,68
+Country,Romania,RO,2012,86
+Country,Russian Federation,RU,2012,1372
+Country,Rwanda,RW,2012,0
+Country,Saint Kitts and Nevis,KN,2012,0
+Country,Saint Lucia,LC,2012,0
+Country,Saint Vincent and the Grenadines,VC,2012,1
+Country,Samoa,WS,2012,0
+Country,San Marino,SM,2012,6
+Country,Sao Tome and Principe,ST,2012,1
+Country,Saudi Arabia,SA,2012,0
+Country,Senegal,SN,2012,3
+Country,Serbia,RS,2012,183
+Country,Seychelles,SC,2012,7
+Country,Sierra Leone,SL,2012,0
+Country,Singapore,SG,2012,240
+Country,Sint Maarten (Dutch Part),SX,2012,1
+Country,Slovakia,SK,2012,105
+Country,Slovenia,SI,2012,213
+Country,South Africa,ZA,2012,0
+Country,Spain,ES,2012,1150
+Country,Sri Lanka,LK,2012,2
+Country,Sudan,SD,2012,0
+Country,Suriname,SR,2012,0
+Country,Sweden,SE,2012,660
+Country,Switzerland,CH,2012,2899
+Country,Syrian Arab Republic,SY,2012,5
+Country,Tajikistan,TJ,2012,0
+Country,Thailand,TH,2012,7
+Country,Togo,TG,2012,0
+Total,Total,ZZ,2012,44011
+Country,Trinidad and Tobago,TT,2012,0
+Country,Tunisia,TN,2012,0
+Country,Türkiye,TR,2012,1194
+Country,Turkmenistan,TM,2012,0
+Country,Uganda,UG,2012,0
+Country,Ukraine,UA,2012,302
+Country,United Arab Emirates,AE,2012,6
+Country,United Kingdom,GB,2012,2331
+Country,United Republic of Tanzania,TZ,2012,0
+Country,United States of America,US,2012,5440
+Unknown,Unknown,**,2012,10
+Country,Uruguay,UY,2012,5
+Country,Uzbekistan,UZ,2012,1
+Country,Vanuatu,VU,2012,0
+Country,Venezuela (Bolivarian Republic of),VE,2012,0
+Country,Viet Nam,VN,2012,72
+Country,Zambia,ZM,2012,0
+Country,Zimbabwe,ZW,2012,0
+Country,Afghanistan,AF,2013,0
+Region,Africa,R1,2013,85
+Country,Albania,AL,2013,3
+Country,Algeria,DZ,2013,3
+Country,Andorra,AD,2013,0
+Country,Angola,AO,2013,0
+Country,Antigua and Barbuda,AG,2013,0
+Country,Argentina,AR,2013,2
+Country,Armenia,AM,2013,40
+Region,Asia,R2,2013,6998
+Country,Australia,AU,2013,1265
+Country,Austria,AT,2013,1124
+Country,Azerbaijan,AZ,2013,8
+Country,Bahamas,BS,2013,3
+Country,Bahrain,BH,2013,0
+Country,Bangladesh,BD,2013,0
+Country,Barbados,BB,2013,4
+Country,Belarus,BY,2013,323
+Country,Belgium,BE,2013,761
+Country,Belize,BZ,2013,12
+Country,Benin,BJ,2013,0
+Country,Bhutan,BT,2013,0
+Country,Bolivia (Plurinational State of),BO,2013,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2013,0
+Country,Bosnia and Herzegovina,BA,2013,13
+Country,Botswana,BW,2013,0
+Country,Brazil,BR,2013,0
+Country,Brunei Darussalam,BN,2013,0
+Country,Bulgaria,BG,2013,355
+Country,Cabo Verde,CV,2013,0
+Country,Cambodia,KH,2013,0
+Country,Cameroon,CM,2013,0
+Country,Canada,CA,2013,63
+Country,Chile,CL,2013,1
+Country,China,CN,2013,2358
+Country,"China, Hong Kong SAR",HK,2013,1
+Country,"China, Macao SAR",MO,2013,1
+Country,Colombia,CO,2013,23
+Country,Congo,CG,2013,0
+Country,Cook Islands,CK,2013,0
+Country,Costa Rica,CR,2013,0
+Country,Côte d'Ivoire,CI,2013,0
+Country,Croatia,HR,2013,181
+Country,Cuba,CU,2013,2
+Country,Curaçao,CW,2013,3
+Country,Cyprus,CY,2013,141
+Country,Czech Republic,CZ,2013,479
+Country,Democratic People's Republic of Korea,KP,2013,0
+Country,Democratic Republic of the Congo,CD,2013,0
+Country,Denmark,DK,2013,588
+Country,Dominica,DM,2013,4
+Country,Dominican Republic,DO,2013,1
+Country,Ecuador,EC,2013,0
+Country,Egypt,EG,2013,27
+Country,El Salvador,SV,2013,0
+Country,Equatorial Guinea,GQ,2013,0
+Country,Estonia,EE,2013,82
+Country,Ethiopia,ET,2013,0
+Region,Europe,R3,2013,31949
+Country,Fiji,FJ,2013,2
+Country,Finland,FI,2013,431
+Country,France,FR,2013,4245
+Country,Gabon,GA,2013,0
+Country,Gambia,GM,2013,0
+Country,Georgia,GE,2013,60
+Country,Germany,DE,2013,6847
+Country,Ghana,GH,2013,0
+Country,Greece,GR,2013,110
+Country,Guatemala,GT,2013,0
+Country,Guinea,GN,2013,0
+Country,Guyana,GY,2013,0
+Country,Holy See,VA,2013,0
+Country,Hungary,HU,2013,284
+Country,Iceland,IS,2013,117
+Country,India,IN,2013,45
+Country,Indonesia,ID,2013,3
+Country,Iran (Islamic Republic of),IR,2013,38
+Country,Iraq,IQ,2013,0
+Country,Ireland,IE,2013,172
+Country,Israel,IL,2013,177
+Country,Italy,IT,2013,2789
+Country,Jamaica,JM,2013,0
+Country,Japan,JP,2013,1925
+Country,Jordan,JO,2013,0
+Country,Kazakhstan,KZ,2013,78
+Country,Kenya,KE,2013,2
+Country,Kuwait,KW,2013,2
+Country,Kyrgyzstan,KG,2013,4
+Country,Lao People's Democratic Republic,LA,2013,0
+Region,Latin America and the Caribbean,R4,2013,121
+Country,Latvia,LV,2013,124
+Country,Lebanon,LB,2013,6
+Country,Liberia,LR,2013,0
+Country,Libya,LY,2013,0
+Country,Liechtenstein,LI,2013,97
+Country,Lithuania,LT,2013,108
+Country,Luxembourg,LU,2013,355
+Country,Madagascar,MG,2013,4
+Country,Malaysia,MY,2013,7
+Country,Mali,ML,2013,0
+Country,Malta,MT,2013,60
+Country,Marshall Islands,MH,2013,14
+Country,Mauritius,MU,2013,2
+Country,Mexico,MX,2013,46
+Country,Monaco,MC,2013,41
+Country,Mongolia,MN,2013,2
+Country,Montenegro,ME,2013,6
+Country,Morocco,MA,2013,44
+Country,Mozambique,MZ,2013,0
+Country,Myanmar,MM,2013,0
+Country,Namibia,NA,2013,0
+Country,Netherlands (Kingdom of the),NL,2013,1463
+Country,Netherlands Antilles,AN,2013,0
+Country,New Zealand,NZ,2013,320
+Country,Niger,NE,2013,0
+Country,Nigeria,NG,2013,2
+Region,Northern America,R5,2013,6111
+Country,North Macedonia,MK,2013,30
+Country,Norway,NO,2013,318
+Region,Oceania,R6,2013,1601
+Country,Oman,OM,2013,0
+Country,Pakistan,PK,2013,0
+Country,Panama,PA,2013,14
+Country,Papua New Guinea,PG,2013,0
+Country,Paraguay,PY,2013,0
+Country,Peru,PE,2013,1
+Country,Philippines,PH,2013,43
+Country,Poland,PL,2013,374
+Country,Portugal,PT,2013,269
+Country,Qatar,QA,2013,2
+Country,Republic of Korea,KR,2013,510
+Country,Republic of Moldova,MD,2013,50
+Country,Romania,RO,2013,104
+Country,Russian Federation,RU,2013,1166
+Country,Rwanda,RW,2013,0
+Country,Saint Kitts and Nevis,KN,2013,1
+Country,Saint Lucia,LC,2013,0
+Country,Saint Vincent and the Grenadines,VC,2013,2
+Country,Samoa,WS,2013,0
+Country,San Marino,SM,2013,11
+Country,Sao Tome and Principe,ST,2013,0
+Country,Saudi Arabia,SA,2013,0
+Country,Senegal,SN,2013,0
+Country,Serbia,RS,2013,152
+Country,Seychelles,SC,2013,1
+Country,Sierra Leone,SL,2013,0
+Country,Singapore,SG,2013,221
+Country,Sint Maarten (Dutch Part),SX,2013,0
+Country,Slovakia,SK,2013,146
+Country,Slovenia,SI,2013,170
+Country,South Africa,ZA,2013,0
+Country,Spain,ES,2013,1246
+Country,Sri Lanka,LK,2013,1
+Country,Sudan,SD,2013,0
+Country,Suriname,SR,2013,1
+Country,Sweden,SE,2013,700
+Country,Switzerland,CH,2013,3069
+Country,Syrian Arab Republic,SY,2013,0
+Country,Tajikistan,TJ,2013,0
+Country,Thailand,TH,2013,8
+Country,Togo,TG,2013,0
+Total,Total,ZZ,2013,46911
+Country,Trinidad and Tobago,TT,2013,0
+Country,Tunisia,TN,2013,0
+Country,Türkiye,TR,2013,1227
+Country,Turkmenistan,TM,2013,0
+Country,Uganda,UG,2013,0
+Country,Ukraine,UA,2013,499
+Country,United Arab Emirates,AE,2013,10
+Country,United Kingdom,GB,2013,2487
+Country,United Republic of Tanzania,TZ,2013,0
+Country,United States of America,US,2013,6048
+Unknown,Unknown,**,2013,46
+Country,Uruguay,UY,2013,1
+Country,Uzbekistan,UZ,2013,4
+Country,Vanuatu,VU,2013,0
+Country,Venezuela (Bolivarian Republic of),VE,2013,0
+Country,Viet Nam,VN,2013,76
+Country,Zambia,ZM,2013,0
+Country,Zimbabwe,ZW,2013,0
+Country,Afghanistan,AF,2014,0
+Region,Africa,R1,2014,157
+Country,Albania,AL,2014,6
+Country,Algeria,DZ,2014,0
+Country,Andorra,AD,2014,1
+Country,Angola,AO,2014,1
+Country,Antigua and Barbuda,AG,2014,3
+Country,Argentina,AR,2014,1
+Country,Armenia,AM,2014,27
+Region,Asia,R2,2014,7581
+Country,Australia,AU,2014,1561
+Country,Austria,AT,2014,1008
+Country,Azerbaijan,AZ,2014,35
+Country,Bahamas,BS,2014,4
+Country,Bahrain,BH,2014,0
+Country,Bangladesh,BD,2014,0
+Country,Barbados,BB,2014,9
+Country,Belarus,BY,2014,193
+Country,Belgium,BE,2014,778
+Country,Belize,BZ,2014,14
+Country,Benin,BJ,2014,0
+Country,Bhutan,BT,2014,0
+Country,Bolivia (Plurinational State of),BO,2014,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2014,0
+Country,Bosnia and Herzegovina,BA,2014,20
+Country,Botswana,BW,2014,0
+Country,Brazil,BR,2014,3
+Country,Brunei Darussalam,BN,2014,0
+Country,Bulgaria,BG,2014,280
+Country,Cabo Verde,CV,2014,0
+Country,Cambodia,KH,2014,0
+Country,Cameroon,CM,2014,0
+Country,Canada,CA,2014,74
+Country,Chile,CL,2014,0
+Country,China,CN,2014,2260
+Country,"China, Hong Kong SAR",HK,2014,2
+Country,"China, Macao SAR",MO,2014,0
+Country,Colombia,CO,2014,46
+Country,Congo,CG,2014,0
+Country,Cook Islands,CK,2014,0
+Country,Costa Rica,CR,2014,2
+Country,Côte d'Ivoire,CI,2014,1
+Country,Croatia,HR,2014,163
+Country,Cuba,CU,2014,7
+Country,Curaçao,CW,2014,22
+Country,Cyprus,CY,2014,202
+Country,Czech Republic,CZ,2014,317
+Country,Democratic People's Republic of Korea,KP,2014,6
+Country,Democratic Republic of the Congo,CD,2014,0
+Country,Denmark,DK,2014,557
+Country,Dominica,DM,2014,0
+Country,Dominican Republic,DO,2014,0
+Country,Ecuador,EC,2014,0
+Country,Egypt,EG,2014,23
+Country,El Salvador,SV,2014,0
+Country,Equatorial Guinea,GQ,2014,0
+Country,Estonia,EE,2014,82
+Country,Ethiopia,ET,2014,1
+Region,Europe,R3,2014,31469
+Country,Fiji,FJ,2014,3
+Country,Finland,FI,2014,365
+Country,France,FR,2014,3845
+Country,Gabon,GA,2014,0
+Country,Gambia,GM,2014,0
+Country,Georgia,GE,2014,20
+Country,Germany,DE,2014,6545
+Country,Ghana,GH,2014,2
+Country,Greece,GR,2014,111
+Country,Guatemala,GT,2014,0
+Country,Guinea,GN,2014,1
+Country,Guyana,GY,2014,0
+Country,Holy See,VA,2014,0
+Country,Hungary,HU,2014,291
+Country,Iceland,IS,2014,123
+Country,India,IN,2014,153
+Country,Indonesia,ID,2014,1
+Country,Iran (Islamic Republic of),IR,2014,27
+Country,Iraq,IQ,2014,0
+Country,Ireland,IE,2014,187
+Country,Israel,IL,2014,276
+Country,Italy,IT,2014,2830
+Country,Jamaica,JM,2014,0
+Country,Japan,JP,2014,2087
+Country,Jordan,JO,2014,2
+Country,Kazakhstan,KZ,2014,50
+Country,Kenya,KE,2014,5
+Country,Kuwait,KW,2014,0
+Country,Kyrgyzstan,KG,2014,3
+Country,Lao People's Democratic Republic,LA,2014,0
+Region,Latin America and the Caribbean,R4,2014,215
+Country,Latvia,LV,2014,113
+Country,Lebanon,LB,2014,1
+Country,Liberia,LR,2014,4
+Country,Libya,LY,2014,0
+Country,Liechtenstein,LI,2014,118
+Country,Lithuania,LT,2014,117
+Country,Luxembourg,LU,2014,350
+Country,Madagascar,MG,2014,2
+Country,Malaysia,MY,2014,8
+Country,Mali,ML,2014,0
+Country,Malta,MT,2014,75
+Country,Marshall Islands,MH,2014,19
+Country,Mauritius,MU,2014,5
+Country,Mexico,MX,2014,80
+Country,Monaco,MC,2014,70
+Country,Mongolia,MN,2014,1
+Country,Montenegro,ME,2014,14
+Country,Morocco,MA,2014,80
+Country,Mozambique,MZ,2014,2
+Country,Myanmar,MM,2014,0
+Country,Namibia,NA,2014,0
+Country,Netherlands (Kingdom of the),NL,2014,1402
+Country,Netherlands Antilles,AN,2014,0
+Country,New Zealand,NZ,2014,343
+Country,Niger,NE,2014,0
+Country,Nigeria,NG,2014,0
+Region,Northern America,R5,2014,6678
+Country,North Macedonia,MK,2014,17
+Country,Norway,NO,2014,330
+Region,Oceania,R6,2014,1926
+Country,Oman,OM,2014,0
+Country,Pakistan,PK,2014,0
+Country,Panama,PA,2014,18
+Country,Papua New Guinea,PG,2014,0
+Country,Paraguay,PY,2014,0
+Country,Peru,PE,2014,0
+Country,Philippines,PH,2014,47
+Country,Poland,PL,2014,402
+Country,Portugal,PT,2014,252
+Country,Qatar,QA,2014,2
+Country,Republic of Korea,KR,2014,702
+Country,Republic of Moldova,MD,2014,75
+Country,Romania,RO,2014,75
+Country,Russian Federation,RU,2014,1315
+Country,Rwanda,RW,2014,1
+Country,Saint Kitts and Nevis,KN,2014,0
+Country,Saint Lucia,LC,2014,3
+Country,Saint Vincent and the Grenadines,VC,2014,0
+Country,Samoa,WS,2014,0
+Country,San Marino,SM,2014,10
+Country,Sao Tome and Principe,ST,2014,0
+Country,Saudi Arabia,SA,2014,1
+Country,Senegal,SN,2014,0
+Country,Serbia,RS,2014,171
+Country,Seychelles,SC,2014,5
+Country,Sierra Leone,SL,2014,1
+Country,Singapore,SG,2014,256
+Country,Sint Maarten (Dutch Part),SX,2014,0
+Country,Slovakia,SK,2014,127
+Country,Slovenia,SI,2014,193
+Country,South Africa,ZA,2014,0
+Country,Spain,ES,2014,1278
+Country,Sri Lanka,LK,2014,1
+Country,Sudan,SD,2014,8
+Country,Suriname,SR,2014,0
+Country,Sweden,SE,2014,701
+Country,Switzerland,CH,2014,3145
+Country,Syrian Arab Republic,SY,2014,0
+Country,Tajikistan,TJ,2014,1
+Country,Thailand,TH,2014,6
+Country,Togo,TG,2014,0
+Total,Total,ZZ,2014,48045
+Country,Trinidad and Tobago,TT,2014,0
+Country,Tunisia,TN,2014,15
+Country,Türkiye,TR,2014,1298
+Country,Turkmenistan,TM,2014,0
+Country,Uganda,UG,2014,0
+Country,Ukraine,UA,2014,443
+Country,United Arab Emirates,AE,2014,29
+Country,United Kingdom,GB,2014,2971
+Country,United Republic of Tanzania,TZ,2014,0
+Country,United States of America,US,2014,6604
+Unknown,Unknown,**,2014,19
+Country,Uruguay,UY,2014,3
+Country,Uzbekistan,UZ,2014,3
+Country,Vanuatu,VU,2014,0
+Country,Venezuela (Bolivarian Republic of),VE,2014,0
+Country,Viet Nam,VN,2014,74
+Country,Zambia,ZM,2014,0
+Country,Zimbabwe,ZW,2014,0
+Country,Afghanistan,AF,2015,0
+Region,Africa,R1,2015,176
+Country,Albania,AL,2015,6
+Country,Algeria,DZ,2015,1
+Country,Andorra,AD,2015,5
+Country,Angola,AO,2015,3
+Country,Antigua and Barbuda,AG,2015,0
+Country,Argentina,AR,2015,2
+Country,Armenia,AM,2015,23
+Region,Asia,R2,2015,8018
+Country,Australia,AU,2015,2064
+Country,Austria,AT,2015,1110
+Country,Azerbaijan,AZ,2015,9
+Country,Bahamas,BS,2015,13
+Country,Bahrain,BH,2015,2
+Country,Bangladesh,BD,2015,0
+Country,Barbados,BB,2015,9
+Country,Belarus,BY,2015,156
+Country,Belgium,BE,2015,776
+Country,Belize,BZ,2015,22
+Country,Benin,BJ,2015,0
+Country,Bhutan,BT,2015,0
+Country,Bolivia (Plurinational State of),BO,2015,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2015,0
+Country,Bosnia and Herzegovina,BA,2015,18
+Country,Botswana,BW,2015,0
+Country,Brazil,BR,2015,4
+Country,Brunei Darussalam,BN,2015,0
+Country,Bulgaria,BG,2015,241
+Country,Cabo Verde,CV,2015,0
+Country,Cambodia,KH,2015,1
+Country,Cameroon,CM,2015,10
+Country,Canada,CA,2015,70
+Country,Chile,CL,2015,1
+Country,China,CN,2015,2414
+Country,"China, Hong Kong SAR",HK,2015,1
+Country,"China, Macao SAR",MO,2015,0
+Country,Colombia,CO,2015,32
+Country,Congo,CG,2015,4
+Country,Cook Islands,CK,2015,0
+Country,Costa Rica,CR,2015,0
+Country,Côte d'Ivoire,CI,2015,0
+Country,Croatia,HR,2015,157
+Country,Cuba,CU,2015,3
+Country,Curaçao,CW,2015,10
+Country,Cyprus,CY,2015,180
+Country,Czech Republic,CZ,2015,325
+Country,Democratic People's Republic of Korea,KP,2015,7
+Country,Democratic Republic of the Congo,CD,2015,1
+Country,Denmark,DK,2015,599
+Country,Dominica,DM,2015,1
+Country,Dominican Republic,DO,2015,4
+Country,Ecuador,EC,2015,0
+Country,Egypt,EG,2015,22
+Country,El Salvador,SV,2015,0
+Country,Equatorial Guinea,GQ,2015,0
+Country,Estonia,EE,2015,79
+Country,Ethiopia,ET,2015,0
+Region,Europe,R3,2015,30965
+Country,Fiji,FJ,2015,3
+Country,Finland,FI,2015,434
+Country,France,FR,2015,4055
+Country,Gabon,GA,2015,0
+Country,Gambia,GM,2015,0
+Country,Georgia,GE,2015,34
+Country,Germany,DE,2015,6843
+Country,Ghana,GH,2015,0
+Country,Greece,GR,2015,83
+Country,Guatemala,GT,2015,0
+Country,Guinea,GN,2015,1
+Country,Guyana,GY,2015,0
+Country,Holy See,VA,2015,0
+Country,Hungary,HU,2015,301
+Country,Iceland,IS,2015,76
+Country,India,IN,2015,151
+Country,Indonesia,ID,2015,2
+Country,Iran (Islamic Republic of),IR,2015,40
+Country,Iraq,IQ,2015,0
+Country,Ireland,IE,2015,175
+Country,Israel,IL,2015,259
+Country,Italy,IT,2015,2716
+Country,Jamaica,JM,2015,0
+Country,Japan,JP,2015,2214
+Country,Jordan,JO,2015,0
+Country,Kazakhstan,KZ,2015,50
+Country,Kenya,KE,2015,5
+Country,Kuwait,KW,2015,0
+Country,Kyrgyzstan,KG,2015,1
+Country,Lao People's Democratic Republic,LA,2015,0
+Region,Latin America and the Caribbean,R4,2015,208
+Country,Latvia,LV,2015,91
+Country,Lebanon,LB,2015,4
+Country,Liberia,LR,2015,0
+Country,Libya,LY,2015,0
+Country,Liechtenstein,LI,2015,92
+Country,Lithuania,LT,2015,97
+Country,Luxembourg,LU,2015,434
+Country,Madagascar,MG,2015,1
+Country,Malaysia,MY,2015,3
+Country,Mali,ML,2015,0
+Country,Malta,MT,2015,40
+Country,Marshall Islands,MH,2015,8
+Country,Mauritius,MU,2015,16
+Country,Mexico,MX,2015,92
+Country,Monaco,MC,2015,66
+Country,Mongolia,MN,2015,3
+Country,Montenegro,ME,2015,8
+Country,Morocco,MA,2015,88
+Country,Mozambique,MZ,2015,1
+Country,Myanmar,MM,2015,0
+Country,Namibia,NA,2015,1
+Country,Netherlands (Kingdom of the),NL,2015,1306
+Country,Netherlands Antilles,AN,2015,0
+Country,New Zealand,NZ,2015,401
+Country,Niger,NE,2015,0
+Country,Nigeria,NG,2015,0
+Region,Northern America,R5,2015,7443
+Country,North Macedonia,MK,2015,13
+Country,Norway,NO,2015,274
+Region,Oceania,R6,2015,2476
+Country,Oman,OM,2015,0
+Country,Pakistan,PK,2015,0
+Country,Panama,PA,2015,8
+Country,Papua New Guinea,PG,2015,0
+Country,Paraguay,PY,2015,0
+Country,Peru,PE,2015,0
+Country,Philippines,PH,2015,26
+Country,Poland,PL,2015,400
+Country,Portugal,PT,2015,240
+Country,Qatar,QA,2015,4
+Country,Republic of Korea,KR,2015,856
+Country,Republic of Moldova,MD,2015,84
+Country,Romania,RO,2015,95
+Country,Russian Federation,RU,2015,894
+Country,Rwanda,RW,2015,1
+Country,Saint Kitts and Nevis,KN,2015,2
+Country,Saint Lucia,LC,2015,2
+Country,Saint Vincent and the Grenadines,VC,2015,2
+Country,Samoa,WS,2015,0
+Country,San Marino,SM,2015,11
+Country,Sao Tome and Principe,ST,2015,0
+Country,Saudi Arabia,SA,2015,0
+Country,Senegal,SN,2015,1
+Country,Serbia,RS,2015,230
+Country,Seychelles,SC,2015,7
+Country,Sierra Leone,SL,2015,0
+Country,Singapore,SG,2015,473
+Country,Sint Maarten (Dutch Part),SX,2015,0
+Country,Slovakia,SK,2015,125
+Country,Slovenia,SI,2015,146
+Country,South Africa,ZA,2015,0
+Country,Spain,ES,2015,1244
+Country,Sri Lanka,LK,2015,0
+Country,Sudan,SD,2015,0
+Country,Suriname,SR,2015,0
+Country,Sweden,SE,2015,730
+Country,Switzerland,CH,2015,3049
+Country,Syrian Arab Republic,SY,2015,2
+Country,Tajikistan,TJ,2015,0
+Country,Thailand,TH,2015,3
+Country,Togo,TG,2015,0
+Total,Total,ZZ,2015,49301
+Country,Trinidad and Tobago,TT,2015,0
+Country,Tunisia,TN,2015,13
+Country,Türkiye,TR,2015,1150
+Country,Turkmenistan,TM,2015,0
+Country,Uganda,UG,2015,0
+Country,Ukraine,UA,2015,388
+Country,United Arab Emirates,AE,2015,37
+Country,United Kingdom,GB,2015,2750
+Country,United Republic of Tanzania,TZ,2015,0
+Country,United States of America,US,2015,7373
+Unknown,Unknown,**,2015,15
+Country,Uruguay,UY,2015,1
+Country,Uzbekistan,UZ,2015,1
+Country,Vanuatu,VU,2015,0
+Country,Venezuela (Bolivarian Republic of),VE,2015,0
+Country,Viet Nam,VN,2015,68
+Country,Zambia,ZM,2015,0
+Country,Zimbabwe,ZW,2015,0
+Country,Afghanistan,AF,2016,0
+Region,Africa,R1,2016,198
+Country,Albania,AL,2016,4
+Country,Algeria,DZ,2016,11
+Country,Andorra,AD,2016,5
+Country,Angola,AO,2016,0
+Country,Antigua and Barbuda,AG,2016,1
+Country,Argentina,AR,2016,2
+Country,Armenia,AM,2016,20
+Region,Asia,R2,2016,9217
+Country,Australia,AU,2016,2073
+Country,Austria,AT,2016,1076
+Country,Azerbaijan,AZ,2016,5
+Country,Bahamas,BS,2016,16
+Country,Bahrain,BH,2016,1
+Country,Bangladesh,BD,2016,0
+Country,Barbados,BB,2016,3
+Country,Belarus,BY,2016,140
+Country,Belgium,BE,2016,695
+Country,Belize,BZ,2016,21
+Country,Benin,BJ,2016,0
+Country,Bhutan,BT,2016,0
+Country,Bolivia (Plurinational State of),BO,2016,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2016,0
+Country,Bosnia and Herzegovina,BA,2016,22
+Country,Botswana,BW,2016,0
+Country,Brazil,BR,2016,2
+Country,Brunei Darussalam,BN,2016,0
+Country,Bulgaria,BG,2016,285
+Country,Cabo Verde,CV,2016,0
+Country,Cambodia,KH,2016,1
+Country,Cameroon,CM,2016,2
+Country,Canada,CA,2016,65
+Country,Chile,CL,2016,1
+Country,China,CN,2016,3131
+Country,"China, Hong Kong SAR",HK,2016,0
+Country,"China, Macao SAR",MO,2016,0
+Country,Colombia,CO,2016,38
+Country,Congo,CG,2016,0
+Country,Cook Islands,CK,2016,0
+Country,Costa Rica,CR,2016,1
+Country,Côte d'Ivoire,CI,2016,0
+Country,Croatia,HR,2016,145
+Country,Cuba,CU,2016,2
+Country,Curaçao,CW,2016,11
+Country,Cyprus,CY,2016,172
+Country,Czech Republic,CZ,2016,321
+Country,Democratic People's Republic of Korea,KP,2016,13
+Country,Democratic Republic of the Congo,CD,2016,0
+Country,Denmark,DK,2016,568
+Country,Dominica,DM,2016,1
+Country,Dominican Republic,DO,2016,3
+Country,Ecuador,EC,2016,0
+Country,Egypt,EG,2016,23
+Country,El Salvador,SV,2016,0
+Country,Equatorial Guinea,GQ,2016,0
+Country,Estonia,EE,2016,51
+Country,Ethiopia,ET,2016,0
+Region,Europe,R3,2016,32945
+Country,Fiji,FJ,2016,5
+Country,Finland,FI,2016,527
+Country,France,FR,2016,4224
+Country,Gabon,GA,2016,0
+Country,Gambia,GM,2016,0
+Country,Georgia,GE,2016,26
+Country,Germany,DE,2016,7526
+Country,Ghana,GH,2016,0
+Country,Greece,GR,2016,120
+Country,Guatemala,GT,2016,0
+Country,Guinea,GN,2016,0
+Country,Guyana,GY,2016,1
+Country,Holy See,VA,2016,0
+Country,Hungary,HU,2016,146
+Country,Iceland,IS,2016,38
+Country,India,IN,2016,168
+Country,Indonesia,ID,2016,1
+Country,Iran (Islamic Republic of),IR,2016,47
+Country,Iraq,IQ,2016,0
+Country,Ireland,IE,2016,184
+Country,Israel,IL,2016,277
+Country,Italy,IT,2016,3110
+Country,Jamaica,JM,2016,0
+Country,Japan,JP,2016,2304
+Country,Jordan,JO,2016,0
+Country,Kazakhstan,KZ,2016,106
+Country,Kenya,KE,2016,7
+Country,Kuwait,KW,2016,0
+Country,Kyrgyzstan,KG,2016,5
+Country,Lao People's Democratic Republic,LA,2016,0
+Region,Latin America and the Caribbean,R4,2016,194
+Country,Latvia,LV,2016,107
+Country,Lebanon,LB,2016,2
+Country,Liberia,LR,2016,0
+Country,Libya,LY,2016,0
+Country,Liechtenstein,LI,2016,73
+Country,Lithuania,LT,2016,108
+Country,Luxembourg,LU,2016,465
+Country,Madagascar,MG,2016,3
+Country,Malaysia,MY,2016,4
+Country,Mali,ML,2016,0
+Country,Malta,MT,2016,48
+Country,Marshall Islands,MH,2016,7
+Country,Mauritius,MU,2016,8
+Country,Mexico,MX,2016,79
+Country,Monaco,MC,2016,72
+Country,Mongolia,MN,2016,1
+Country,Montenegro,ME,2016,15
+Country,Morocco,MA,2016,103
+Country,Mozambique,MZ,2016,0
+Country,Myanmar,MM,2016,0
+Country,Namibia,NA,2016,0
+Country,Netherlands (Kingdom of the),NL,2016,1515
+Country,Netherlands Antilles,AN,2016,0
+Country,New Zealand,NZ,2016,399
+Country,Niger,NE,2016,0
+Country,Nigeria,NG,2016,0
+Region,Northern America,R5,2016,7842
+Country,North Macedonia,MK,2016,57
+Country,Norway,NO,2016,300
+Region,Oceania,R6,2016,2484
+Country,Oman,OM,2016,0
+Country,Pakistan,PK,2016,0
+Country,Panama,PA,2016,8
+Country,Papua New Guinea,PG,2016,0
+Country,Paraguay,PY,2016,0
+Country,Peru,PE,2016,0
+Country,Philippines,PH,2016,28
+Country,Poland,PL,2016,450
+Country,Portugal,PT,2016,215
+Country,Qatar,QA,2016,0
+Country,Republic of Korea,KR,2016,1048
+Country,Republic of Moldova,MD,2016,47
+Country,Romania,RO,2016,95
+Country,Russian Federation,RU,2016,1099
+Country,Rwanda,RW,2016,0
+Country,Saint Kitts and Nevis,KN,2016,0
+Country,Saint Lucia,LC,2016,0
+Country,Saint Vincent and the Grenadines,VC,2016,1
+Country,Samoa,WS,2016,0
+Country,San Marino,SM,2016,9
+Country,Sao Tome and Principe,ST,2016,0
+Country,Saudi Arabia,SA,2016,0
+Country,Senegal,SN,2016,0
+Country,Serbia,RS,2016,244
+Country,Seychelles,SC,2016,12
+Country,Sierra Leone,SL,2016,0
+Country,Singapore,SG,2016,494
+Country,Sint Maarten (Dutch Part),SX,2016,0
+Country,Slovakia,SK,2016,132
+Country,Slovenia,SI,2016,189
+Country,South Africa,ZA,2016,4
+Country,Spain,ES,2016,1359
+Country,Sri Lanka,LK,2016,1
+Country,Sudan,SD,2016,0
+Country,Suriname,SR,2016,1
+Country,Sweden,SE,2016,694
+Country,Switzerland,CH,2016,3024
+Country,Syrian Arab Republic,SY,2016,5
+Country,Tajikistan,TJ,2016,0
+Country,Thailand,TH,2016,5
+Country,Togo,TG,2016,0
+Total,Total,ZZ,2016,52905
+Country,Trinidad and Tobago,TT,2016,0
+Country,Tunisia,TN,2016,24
+Country,Türkiye,TR,2016,1212
+Country,Turkmenistan,TM,2016,0
+Country,Uganda,UG,2016,0
+Country,Ukraine,UA,2016,395
+Country,United Arab Emirates,AE,2016,18
+Country,United Kingdom,GB,2016,3037
+Country,United Republic of Tanzania,TZ,2016,1
+Country,United States of America,US,2016,7777
+Unknown,Unknown,**,2016,25
+Country,Uruguay,UY,2016,0
+Country,Uzbekistan,UZ,2016,3
+Country,Vanuatu,VU,2016,0
+Country,Venezuela (Bolivarian Republic of),VE,2016,2
+Country,Viet Nam,VN,2016,119
+Country,Zambia,ZM,2016,0
+Country,Zimbabwe,ZW,2016,0
+Country,Afghanistan,AF,2017,0
+Region,Africa,R1,2017,207
+Country,Albania,AL,2017,6
+Country,Algeria,DZ,2017,8
+Country,Andorra,AD,2017,0
+Country,Angola,AO,2017,0
+Country,Antigua and Barbuda,AG,2017,0
+Country,Argentina,AR,2017,3
+Country,Armenia,AM,2017,36
+Region,Asia,R2,2017,11518
+Country,Australia,AU,2017,2084
+Country,Austria,AT,2017,1058
+Country,Azerbaijan,AZ,2017,15
+Country,Bahamas,BS,2017,12
+Country,Bahrain,BH,2017,0
+Country,Bangladesh,BD,2017,0
+Country,Barbados,BB,2017,4
+Country,Belarus,BY,2017,145
+Country,Belgium,BE,2017,788
+Country,Belize,BZ,2017,28
+Country,Benin,BJ,2017,0
+Country,Bhutan,BT,2017,0
+Country,Bolivia (Plurinational State of),BO,2017,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2017,1
+Country,Bosnia and Herzegovina,BA,2017,23
+Country,Botswana,BW,2017,0
+Country,Brazil,BR,2017,3
+Country,Brunei Darussalam,BN,2017,2
+Country,Bulgaria,BG,2017,211
+Country,Cabo Verde,CV,2017,0
+Country,Cambodia,KH,2017,0
+Country,Cameroon,CM,2017,0
+Country,Canada,CA,2017,61
+Country,Chile,CL,2017,1
+Country,China,CN,2017,4949
+Country,"China, Hong Kong SAR",HK,2017,0
+Country,"China, Macao SAR",MO,2017,0
+Country,Colombia,CO,2017,31
+Country,Congo,CG,2017,1
+Country,Cook Islands,CK,2017,0
+Country,Costa Rica,CR,2017,0
+Country,Côte d'Ivoire,CI,2017,0
+Country,Croatia,HR,2017,101
+Country,Cuba,CU,2017,11
+Country,Curaçao,CW,2017,11
+Country,Cyprus,CY,2017,200
+Country,Czech Republic,CZ,2017,319
+Country,Democratic People's Republic of Korea,KP,2017,8
+Country,Democratic Republic of the Congo,CD,2017,0
+Country,Denmark,DK,2017,623
+Country,Dominica,DM,2017,0
+Country,Dominican Republic,DO,2017,0
+Country,Ecuador,EC,2017,0
+Country,Egypt,EG,2017,22
+Country,El Salvador,SV,2017,0
+Country,Equatorial Guinea,GQ,2017,0
+Country,Estonia,EE,2017,71
+Country,Ethiopia,ET,2017,0
+Region,Europe,R3,2017,33421
+Country,Fiji,FJ,2017,0
+Country,Finland,FI,2017,535
+Country,France,FR,2017,4201
+Country,Gabon,GA,2017,0
+Country,Gambia,GM,2017,0
+Country,Georgia,GE,2017,38
+Country,Germany,DE,2017,7321
+Country,Ghana,GH,2017,0
+Country,Greece,GR,2017,139
+Country,Guatemala,GT,2017,1
+Country,Guinea,GN,2017,0
+Country,Guyana,GY,2017,0
+Country,Holy See,VA,2017,0
+Country,Hungary,HU,2017,245
+Country,Iceland,IS,2017,36
+Country,India,IN,2017,214
+Country,Indonesia,ID,2017,1
+Country,Iran (Islamic Republic of),IR,2017,35
+Country,Iraq,IQ,2017,0
+Country,Ireland,IE,2017,164
+Country,Israel,IL,2017,316
+Country,Italy,IT,2017,2885
+Country,Jamaica,JM,2017,0
+Country,Japan,JP,2017,2461
+Country,Jordan,JO,2017,1
+Country,Kazakhstan,KZ,2017,112
+Country,Kenya,KE,2017,6
+Country,Kuwait,KW,2017,0
+Country,Kyrgyzstan,KG,2017,4
+Country,Lao People's Democratic Republic,LA,2017,2
+Region,Latin America and the Caribbean,R4,2017,222
+Country,Latvia,LV,2017,108
+Country,Lebanon,LB,2017,1
+Country,Liberia,LR,2017,1
+Country,Libya,LY,2017,0
+Country,Liechtenstein,LI,2017,99
+Country,Lithuania,LT,2017,117
+Country,Luxembourg,LU,2017,391
+Country,Madagascar,MG,2017,2
+Country,Malaysia,MY,2017,13
+Country,Mali,ML,2017,0
+Country,Malta,MT,2017,84
+Country,Marshall Islands,MH,2017,3
+Country,Mauritius,MU,2017,10
+Country,Mexico,MX,2017,108
+Country,Monaco,MC,2017,53
+Country,Mongolia,MN,2017,1
+Country,Montenegro,ME,2017,14
+Country,Morocco,MA,2017,111
+Country,Mozambique,MZ,2017,5
+Country,Myanmar,MM,2017,0
+Country,Namibia,NA,2017,0
+Country,Netherlands (Kingdom of the),NL,2017,1403
+Country,Netherlands Antilles,AN,2017,0
+Country,New Zealand,NZ,2017,418
+Country,Niger,NE,2017,0
+Country,Nigeria,NG,2017,0
+Region,Northern America,R5,2017,7930
+Country,North Macedonia,MK,2017,50
+Country,Norway,NO,2017,359
+Region,Oceania,R6,2017,2505
+Country,Oman,OM,2017,1
+Country,Pakistan,PK,2017,0
+Country,Panama,PA,2017,3
+Country,Papua New Guinea,PG,2017,0
+Country,Paraguay,PY,2017,0
+Country,Peru,PE,2017,0
+Country,Philippines,PH,2017,55
+Country,Poland,PL,2017,420
+Country,Portugal,PT,2017,268
+Country,Qatar,QA,2017,1
+Country,Republic of Korea,KR,2017,1026
+Country,Republic of Moldova,MD,2017,50
+Country,Romania,RO,2017,111
+Country,Russian Federation,RU,2017,1487
+Country,Rwanda,RW,2017,0
+Country,Saint Kitts and Nevis,KN,2017,3
+Country,Saint Lucia,LC,2017,0
+Country,Saint Vincent and the Grenadines,VC,2017,0
+Country,Samoa,WS,2017,0
+Country,San Marino,SM,2017,11
+Country,Sao Tome and Principe,ST,2017,0
+Country,Saudi Arabia,SA,2017,3
+Country,Senegal,SN,2017,0
+Country,Serbia,RS,2017,173
+Country,Seychelles,SC,2017,10
+Country,Sierra Leone,SL,2017,0
+Country,Singapore,SG,2017,511
+Country,Sint Maarten (Dutch Part),SX,2017,1
+Country,Slovakia,SK,2017,130
+Country,Slovenia,SI,2017,216
+Country,South Africa,ZA,2017,3
+Country,Spain,ES,2017,1326
+Country,Sri Lanka,LK,2017,2
+Country,Sudan,SD,2017,0
+Country,Suriname,SR,2017,1
+Country,Sweden,SE,2017,843
+Country,Switzerland,CH,2017,3176
+Country,Syrian Arab Republic,SY,2017,4
+Country,Tajikistan,TJ,2017,0
+Country,Thailand,TH,2017,18
+Country,Togo,TG,2017,0
+Total,Total,ZZ,2017,55833
+Country,Trinidad and Tobago,TT,2017,0
+Country,Tunisia,TN,2017,27
+Country,Türkiye,TR,2017,1349
+Country,Turkmenistan,TM,2017,6
+Country,Uganda,UG,2017,0
+Country,Ukraine,UA,2017,385
+Country,United Arab Emirates,AE,2017,21
+Country,United Kingdom,GB,2017,3265
+Country,United Republic of Tanzania,TZ,2017,1
+Country,United States of America,US,2017,7869
+Unknown,Unknown,**,2017,30
+Country,Uruguay,UY,2017,0
+Country,Uzbekistan,UZ,2017,14
+Country,Vanuatu,VU,2017,0
+Country,Venezuela (Bolivarian Republic of),VE,2017,0
+Country,Viet Nam,VN,2017,98
+Country,Zambia,ZM,2017,0
+Country,Zimbabwe,ZW,2017,0
+Country,Afghanistan,AF,2018,0
+Region,Africa,R1,2018,192
+Country,Albania,AL,2018,19
+Country,Algeria,DZ,2018,19
+Country,Andorra,AD,2018,5
+Country,Angola,AO,2018,0
+Country,Antigua and Barbuda,AG,2018,1
+Country,Argentina,AR,2018,0
+Country,Armenia,AM,2018,37
+Region,Asia,R2,2018,14929
+Country,Australia,AU,2018,2082
+Country,Austria,AT,2018,1086
+Country,Azerbaijan,AZ,2018,5
+Country,Bahamas,BS,2018,13
+Country,Bahrain,BH,2018,1
+Country,Bangladesh,BD,2018,0
+Country,Barbados,BB,2018,3
+Country,Belarus,BY,2018,158
+Country,Belgium,BE,2018,723
+Country,Belize,BZ,2018,26
+Country,Benin,BJ,2018,0
+Country,Bhutan,BT,2018,0
+Country,Bolivia (Plurinational State of),BO,2018,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2018,1
+Country,Bosnia and Herzegovina,BA,2018,40
+Country,Botswana,BW,2018,3
+Country,Brazil,BR,2018,5
+Country,Brunei Darussalam,BN,2018,2
+Country,Bulgaria,BG,2018,244
+Country,Cabo Verde,CV,2018,0
+Country,Cambodia,KH,2018,5
+Country,Cameroon,CM,2018,0
+Country,Canada,CA,2018,93
+Country,Chile,CL,2018,0
+Country,China,CN,2018,6792
+Country,"China, Hong Kong SAR",HK,2018,7
+Country,"China, Macao SAR",MO,2018,0
+Country,Colombia,CO,2018,34
+Country,Congo,CG,2018,0
+Country,Cook Islands,CK,2018,0
+Country,Costa Rica,CR,2018,0
+Country,Côte d'Ivoire,CI,2018,0
+Country,Croatia,HR,2018,142
+Country,Cuba,CU,2018,10
+Country,Curaçao,CW,2018,15
+Country,Cyprus,CY,2018,207
+Country,Czech Republic,CZ,2018,306
+Country,Democratic People's Republic of Korea,KP,2018,9
+Country,Democratic Republic of the Congo,CD,2018,0
+Country,Denmark,DK,2018,575
+Country,Dominica,DM,2018,0
+Country,Dominican Republic,DO,2018,1
+Country,Ecuador,EC,2018,0
+Country,Egypt,EG,2018,18
+Country,El Salvador,SV,2018,0
+Country,Equatorial Guinea,GQ,2018,0
+Country,Estonia,EE,2018,101
+Country,Ethiopia,ET,2018,0
+Region,Europe,R3,2018,34309
+Country,Fiji,FJ,2018,0
+Country,Finland,FI,2018,533
+Country,France,FR,2018,4521
+Country,Gabon,GA,2018,0
+Country,Gambia,GM,2018,0
+Country,Georgia,GE,2018,18
+Country,Germany,DE,2018,7414
+Country,Ghana,GH,2018,0
+Country,Greece,GR,2018,117
+Country,Guatemala,GT,2018,0
+Country,Guinea,GN,2018,0
+Country,Guyana,GY,2018,0
+Country,Holy See,VA,2018,0
+Country,Hungary,HU,2018,251
+Country,Iceland,IS,2018,62
+Country,India,IN,2018,302
+Country,Indonesia,ID,2018,46
+Country,Iran (Islamic Republic of),IR,2018,17
+Country,Iraq,IQ,2018,0
+Country,Ireland,IE,2018,190
+Country,Israel,IL,2018,387
+Country,Italy,IT,2018,3118
+Country,Jamaica,JM,2018,0
+Country,Japan,JP,2018,3197
+Country,Jordan,JO,2018,0
+Country,Kazakhstan,KZ,2018,82
+Country,Kenya,KE,2018,10
+Country,Kuwait,KW,2018,0
+Country,Kyrgyzstan,KG,2018,4
+Country,Lao People's Democratic Republic,LA,2018,0
+Region,Latin America and the Caribbean,R4,2018,213
+Country,Latvia,LV,2018,92
+Country,Lebanon,LB,2018,2
+Country,Liberia,LR,2018,0
+Country,Libya,LY,2018,0
+Country,Liechtenstein,LI,2018,81
+Country,Lithuania,LT,2018,129
+Country,Luxembourg,LU,2018,381
+Country,Madagascar,MG,2018,1
+Country,Malaysia,MY,2018,9
+Country,Mali,ML,2018,0
+Country,Malta,MT,2018,64
+Country,Marshall Islands,MH,2018,3
+Country,Mauritius,MU,2018,18
+Country,Mexico,MX,2018,99
+Country,Monaco,MC,2018,107
+Country,Mongolia,MN,2018,10
+Country,Montenegro,ME,2018,18
+Country,Morocco,MA,2018,81
+Country,Mozambique,MZ,2018,1
+Country,Myanmar,MM,2018,1
+Country,Namibia,NA,2018,4
+Country,Netherlands (Kingdom of the),NL,2018,1428
+Country,Netherlands Antilles,AN,2018,0
+Country,New Zealand,NZ,2018,487
+Country,Niger,NE,2018,0
+Country,Nigeria,NG,2018,0
+Region,Northern America,R5,2018,8902
+Country,North Macedonia,MK,2018,40
+Country,Norway,NO,2018,347
+Region,Oceania,R6,2018,2573
+Country,Oman,OM,2018,0
+Country,Pakistan,PK,2018,0
+Country,Panama,PA,2018,5
+Country,Papua New Guinea,PG,2018,0
+Country,Paraguay,PY,2018,0
+Country,Peru,PE,2018,0
+Country,Philippines,PH,2018,51
+Country,Poland,PL,2018,386
+Country,Portugal,PT,2018,251
+Country,Qatar,QA,2018,0
+Country,Republic of Korea,KR,2018,1265
+Country,Republic of Moldova,MD,2018,56
+Country,Romania,RO,2018,79
+Country,Russian Federation,RU,2018,1489
+Country,Rwanda,RW,2018,0
+Country,Saint Kitts and Nevis,KN,2018,0
+Country,Saint Lucia,LC,2018,0
+Country,Saint Vincent and the Grenadines,VC,2018,0
+Country,Samoa,WS,2018,0
+Country,San Marino,SM,2018,11
+Country,Sao Tome and Principe,ST,2018,0
+Country,Saudi Arabia,SA,2018,3
+Country,Senegal,SN,2018,0
+Country,Serbia,RS,2018,243
+Country,Seychelles,SC,2018,3
+Country,Sierra Leone,SL,2018,0
+Country,Singapore,SG,2018,649
+Country,Sint Maarten (Dutch Part),SX,2018,0
+Country,Slovakia,SK,2018,100
+Country,Slovenia,SI,2018,185
+Country,South Africa,ZA,2018,2
+Country,Spain,ES,2018,1363
+Country,Sri Lanka,LK,2018,1
+Country,Sudan,SD,2018,0
+Country,Suriname,SR,2018,0
+Country,Sweden,SE,2018,809
+Country,Switzerland,CH,2018,3265
+Country,Syrian Arab Republic,SY,2018,10
+Country,Tajikistan,TJ,2018,1
+Country,Thailand,TH,2018,121
+Country,Togo,TG,2018,0
+Total,Total,ZZ,2018,61140
+Country,Trinidad and Tobago,TT,2018,0
+Country,Tunisia,TN,2018,32
+Country,Türkiye,TR,2018,1481
+Country,Turkmenistan,TM,2018,2
+Country,Uganda,UG,2018,0
+Country,Ukraine,UA,2018,408
+Country,United Arab Emirates,AE,2018,31
+Country,United Kingdom,GB,2018,3367
+Country,United Republic of Tanzania,TZ,2018,0
+Country,United States of America,US,2018,8809
+Unknown,Unknown,**,2018,22
+Country,Uruguay,UY,2018,0
+Country,Uzbekistan,UZ,2018,11
+Country,Vanuatu,VU,2018,1
+Country,Venezuela (Bolivarian Republic of),VE,2018,0
+Country,Viet Nam,VN,2018,163
+Country,Zambia,ZM,2018,0
+Country,Zimbabwe,ZW,2018,0
+Country,Afghanistan,AF,2019,0
+Region,Africa,R1,2019,253
+Country,Albania,AL,2019,17
+Country,Algeria,DZ,2019,21
+Country,Andorra,AD,2019,1
+Country,Angola,AO,2019,0
+Country,Antigua and Barbuda,AG,2019,4
+Country,Argentina,AR,2019,3
+Country,Armenia,AM,2019,33
+Region,Asia,R2,2019,15571
+Country,Australia,AU,2019,2081
+Country,Austria,AT,2019,1064
+Country,Azerbaijan,AZ,2019,7
+Country,Bahamas,BS,2019,6
+Country,Bahrain,BH,2019,0
+Country,Bangladesh,BD,2019,0
+Country,Barbados,BB,2019,2
+Country,Belarus,BY,2019,196
+Country,Belgium,BE,2019,755
+Country,Belize,BZ,2019,4
+Country,Benin,BJ,2019,0
+Country,Bhutan,BT,2019,0
+Country,Bolivia (Plurinational State of),BO,2019,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2019,0
+Country,Bosnia and Herzegovina,BA,2019,72
+Country,Botswana,BW,2019,2
+Country,Brazil,BR,2019,24
+Country,Brunei Darussalam,BN,2019,2
+Country,Bulgaria,BG,2019,214
+Country,Cabo Verde,CV,2019,1
+Country,Cambodia,KH,2019,4
+Country,Cameroon,CM,2019,2
+Country,Canada,CA,2019,355
+Country,Chile,CL,2019,2
+Country,China,CN,2019,6444
+Country,"China, Hong Kong SAR",HK,2019,1
+Country,"China, Macao SAR",MO,2019,0
+Country,Colombia,CO,2019,53
+Country,Congo,CG,2019,0
+Country,Cook Islands,CK,2019,0
+Country,Costa Rica,CR,2019,0
+Country,Côte d'Ivoire,CI,2019,16
+Country,Croatia,HR,2019,166
+Country,Cuba,CU,2019,14
+Country,Curaçao,CW,2019,8
+Country,Cyprus,CY,2019,219
+Country,Czech Republic,CZ,2019,374
+Country,Democratic People's Republic of Korea,KP,2019,11
+Country,Democratic Republic of the Congo,CD,2019,0
+Country,Denmark,DK,2019,604
+Country,Dominica,DM,2019,0
+Country,Dominican Republic,DO,2019,1
+Country,Ecuador,EC,2019,1
+Country,Egypt,EG,2019,24
+Country,El Salvador,SV,2019,0
+Country,Equatorial Guinea,GQ,2019,1
+Country,Estonia,EE,2019,105
+Country,Ethiopia,ET,2019,1
+Region,Europe,R3,2019,35521
+Country,Fiji,FJ,2019,0
+Country,Finland,FI,2019,465
+Country,France,FR,2019,4472
+Country,Gabon,GA,2019,0
+Country,Gambia,GM,2019,0
+Country,Georgia,GE,2019,33
+Country,Germany,DE,2019,7852
+Country,Ghana,GH,2019,0
+Country,Greece,GR,2019,129
+Country,Guatemala,GT,2019,0
+Country,Guinea,GN,2019,4
+Country,Guyana,GY,2019,0
+Country,Holy See,VA,2019,0
+Country,Hungary,HU,2019,198
+Country,Iceland,IS,2019,38
+Country,India,IN,2019,512
+Country,Indonesia,ID,2019,59
+Country,Iran (Islamic Republic of),IR,2019,30
+Country,Iraq,IQ,2019,2
+Country,Ireland,IE,2019,193
+Country,Israel,IL,2019,339
+Country,Italy,IT,2019,2794
+Country,Jamaica,JM,2019,0
+Country,Japan,JP,2019,3195
+Country,Jordan,JO,2019,0
+Country,Kazakhstan,KZ,2019,190
+Country,Kenya,KE,2019,21
+Country,Kuwait,KW,2019,0
+Country,Kyrgyzstan,KG,2019,14
+Country,Lao People's Democratic Republic,LA,2019,3
+Region,Latin America and the Caribbean,R4,2019,242
+Country,Latvia,LV,2019,147
+Country,Lebanon,LB,2019,12
+Country,Liberia,LR,2019,0
+Country,Libya,LY,2019,0
+Country,Liechtenstein,LI,2019,92
+Country,Lithuania,LT,2019,137
+Country,Luxembourg,LU,2019,413
+Country,Madagascar,MG,2019,5
+Country,Malaysia,MY,2019,11
+Country,Mali,ML,2019,0
+Country,Malta,MT,2019,63
+Country,Marshall Islands,MH,2019,6
+Country,Mauritius,MU,2019,9
+Country,Mexico,MX,2019,109
+Country,Monaco,MC,2019,117
+Country,Mongolia,MN,2019,3
+Country,Montenegro,ME,2019,7
+Country,Morocco,MA,2019,90
+Country,Mozambique,MZ,2019,0
+Country,Myanmar,MM,2019,0
+Country,Namibia,NA,2019,0
+Country,Netherlands (Kingdom of the),NL,2019,1474
+Country,Netherlands Antilles,AN,2019,0
+Country,New Zealand,NZ,2019,563
+Country,Niger,NE,2019,0
+Country,Nigeria,NG,2019,0
+Region,Northern America,R5,2019,10442
+Country,North Macedonia,MK,2019,37
+Country,Norway,NO,2019,325
+Region,Oceania,R6,2019,2651
+Country,Oman,OM,2019,0
+Country,Pakistan,PK,2019,0
+Country,Panama,PA,2019,2
+Country,Papua New Guinea,PG,2019,0
+Country,Paraguay,PY,2019,5
+Country,Peru,PE,2019,0
+Country,Philippines,PH,2019,85
+Country,Poland,PL,2019,528
+Country,Portugal,PT,2019,209
+Country,Qatar,QA,2019,0
+Country,Republic of Korea,KR,2019,1408
+Country,Republic of Moldova,MD,2019,68
+Country,Romania,RO,2019,95
+Country,Russian Federation,RU,2019,1671
+Country,Rwanda,RW,2019,3
+Country,Saint Kitts and Nevis,KN,2019,0
+Country,Saint Lucia,LC,2019,0
+Country,Saint Vincent and the Grenadines,VC,2019,0
+Country,Samoa,WS,2019,0
+Country,San Marino,SM,2019,7
+Country,Sao Tome and Principe,ST,2019,0
+Country,Saudi Arabia,SA,2019,0
+Country,Senegal,SN,2019,4
+Country,Serbia,RS,2019,175
+Country,Seychelles,SC,2019,9
+Country,Sierra Leone,SL,2019,0
+Country,Singapore,SG,2019,735
+Country,Sint Maarten (Dutch Part),SX,2019,4
+Country,Slovakia,SK,2019,103
+Country,Slovenia,SI,2019,203
+Country,South Africa,ZA,2019,7
+Country,Spain,ES,2019,1426
+Country,Sri Lanka,LK,2019,1
+Country,Sudan,SD,2019,1
+Country,Suriname,SR,2019,0
+Country,Sweden,SE,2019,835
+Country,Switzerland,CH,2019,3625
+Country,Syrian Arab Republic,SY,2019,1
+Country,Tajikistan,TJ,2019,8
+Country,Thailand,TH,2019,147
+Country,Togo,TG,2019,0
+Total,Total,ZZ,2019,64725
+Country,Trinidad and Tobago,TT,2019,0
+Country,Tunisia,TN,2019,30
+Country,Türkiye,TR,2019,1851
+Country,Turkmenistan,TM,2019,1
+Country,Uganda,UG,2019,0
+Country,Ukraine,UA,2019,570
+Country,United Arab Emirates,AE,2019,23
+Country,United Kingdom,GB,2019,3482
+Country,United Republic of Tanzania,TZ,2019,0
+Country,United States of America,US,2019,10087
+Unknown,Unknown,**,2019,45
+Country,Uruguay,UY,2019,0
+Country,Uzbekistan,UZ,2019,14
+Country,Vanuatu,VU,2019,1
+Country,Venezuela (Bolivarian Republic of),VE,2019,0
+Country,Viet Nam,VN,2019,173
+Country,Zambia,ZM,2019,2
+Country,Zimbabwe,ZW,2019,0
+Country,Afghanistan,AF,2020,0
+Region,Africa,R1,2020,205
+Country,Albania,AL,2020,28
+Country,Algeria,DZ,2020,25
+Country,Andorra,AD,2020,5
+Country,Angola,AO,2020,0
+Country,Antigua and Barbuda,AG,2020,0
+Country,Argentina,AR,2020,1
+Country,Armenia,AM,2020,33
+Region,Asia,R2,2020,16523
+Country,Australia,AU,2020,2152
+Country,Austria,AT,2020,1033
+Country,Azerbaijan,AZ,2020,11
+Country,Bahamas,BS,2020,2
+Country,Bahrain,BH,2020,2
+Country,Bangladesh,BD,2020,0
+Country,Barbados,BB,2020,11
+Country,Belarus,BY,2020,238
+Country,Belgium,BE,2020,796
+Country,Belize,BZ,2020,8
+Country,Benin,BJ,2020,0
+Country,Bhutan,BT,2020,0
+Country,Bolivia (Plurinational State of),BO,2020,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2020,1
+Country,Bosnia and Herzegovina,BA,2020,37
+Country,Botswana,BW,2020,0
+Country,Brazil,BR,2020,142
+Country,Brunei Darussalam,BN,2020,1
+Country,Bulgaria,BG,2020,283
+Country,Cabo Verde,CV,2020,0
+Country,Cambodia,KH,2020,6
+Country,Cameroon,CM,2020,1
+Country,Canada,CA,2020,700
+Country,Chile,CL,2020,0
+Country,China,CN,2020,7594
+Country,"China, Hong Kong SAR",HK,2020,0
+Country,"China, Macao SAR",MO,2020,0
+Country,Colombia,CO,2020,41
+Country,Congo,CG,2020,0
+Country,Cook Islands,CK,2020,0
+Country,Costa Rica,CR,2020,0
+Country,Côte d'Ivoire,CI,2020,0
+Country,Croatia,HR,2020,202
+Country,Cuba,CU,2020,6
+Country,Curaçao,CW,2020,5
+Country,Cyprus,CY,2020,302
+Country,Czech Republic,CZ,2020,335
+Country,Democratic People's Republic of Korea,KP,2020,8
+Country,Democratic Republic of the Congo,CD,2020,0
+Country,Denmark,DK,2020,625
+Country,Dominica,DM,2020,1
+Country,Dominican Republic,DO,2020,1
+Country,Ecuador,EC,2020,1
+Country,Egypt,EG,2020,16
+Country,El Salvador,SV,2020,1
+Country,Equatorial Guinea,GQ,2020,1
+Country,Estonia,EE,2020,87
+Country,Ethiopia,ET,2020,0
+Region,Europe,R3,2020,34140
+Country,Fiji,FJ,2020,0
+Country,Finland,FI,2020,454
+Country,France,FR,2020,3760
+Country,Gabon,GA,2020,0
+Country,Gambia,GM,2020,0
+Country,Georgia,GE,2020,39
+Country,Germany,DE,2020,7435
+Country,Ghana,GH,2020,3
+Country,Greece,GR,2020,124
+Country,Guatemala,GT,2020,0
+Country,Guinea,GN,2020,0
+Country,Guyana,GY,2020,0
+Country,Holy See,VA,2020,0
+Country,Hungary,HU,2020,210
+Country,Iceland,IS,2020,32
+Country,India,IN,2020,316
+Country,Indonesia,ID,2020,98
+Country,Iran (Islamic Republic of),IR,2020,16
+Country,Iraq,IQ,2020,1
+Country,Ireland,IE,2020,285
+Country,Israel,IL,2020,394
+Country,Italy,IT,2020,3007
+Country,Jamaica,JM,2020,0
+Country,Japan,JP,2020,3002
+Country,Jordan,JO,2020,0
+Country,Kazakhstan,KZ,2020,89
+Country,Kenya,KE,2020,11
+Country,Kuwait,KW,2020,1
+Country,Kyrgyzstan,KG,2020,5
+Country,Lao People's Democratic Republic,LA,2020,1
+Region,Latin America and the Caribbean,R4,2020,261
+Country,Latvia,LV,2020,76
+Country,Lebanon,LB,2020,0
+Country,Liberia,LR,2020,0
+Country,Libya,LY,2020,0
+Country,Liechtenstein,LI,2020,83
+Country,Lithuania,LT,2020,150
+Country,Luxembourg,LU,2020,329
+Country,Madagascar,MG,2020,1
+Country,Malaysia,MY,2020,110
+Country,Mali,ML,2020,0
+Country,Malta,MT,2020,59
+Country,Marshall Islands,MH,2020,6
+Country,Mauritius,MU,2020,10
+Country,Mexico,MX,2020,33
+Country,Monaco,MC,2020,118
+Country,Mongolia,MN,2020,7
+Country,Montenegro,ME,2020,2
+Country,Morocco,MA,2020,84
+Country,Mozambique,MZ,2020,0
+Country,Myanmar,MM,2020,0
+Country,Namibia,NA,2020,0
+Country,Netherlands (Kingdom of the),NL,2020,1491
+Country,Netherlands Antilles,AN,2020,0
+Country,New Zealand,NZ,2020,523
+Country,Niger,NE,2020,0
+Country,Nigeria,NG,2020,0
+Region,Northern America,R5,2020,10540
+Country,North Macedonia,MK,2020,35
+Country,Norway,NO,2020,310
+Region,Oceania,R6,2020,2682
+Country,Oman,OM,2020,5
+Country,Pakistan,PK,2020,0
+Country,Panama,PA,2020,2
+Country,Papua New Guinea,PG,2020,0
+Country,Paraguay,PY,2020,0
+Country,Peru,PE,2020,2
+Country,Philippines,PH,2020,29
+Country,Poland,PL,2020,436
+Country,Portugal,PT,2020,198
+Country,Qatar,QA,2020,3
+Country,Republic of Korea,KR,2020,1558
+Country,Republic of Moldova,MD,2020,96
+Country,Romania,RO,2020,84
+Country,Russian Federation,RU,2020,1546
+Country,Rwanda,RW,2020,1
+Country,Saint Kitts and Nevis,KN,2020,1
+Country,Saint Lucia,LC,2020,0
+Country,Saint Vincent and the Grenadines,VC,2020,1
+Country,Samoa,WS,2020,0
+Country,San Marino,SM,2020,11
+Country,Sao Tome and Principe,ST,2020,0
+Country,Saudi Arabia,SA,2020,0
+Country,Senegal,SN,2020,10
+Country,Serbia,RS,2020,168
+Country,Seychelles,SC,2020,12
+Country,Sierra Leone,SL,2020,0
+Country,Singapore,SG,2020,669
+Country,Sint Maarten (Dutch Part),SX,2020,0
+Country,Slovakia,SK,2020,95
+Country,Slovenia,SI,2020,207
+Country,South Africa,ZA,2020,2
+Country,Spain,ES,2020,1314
+Country,Sri Lanka,LK,2020,0
+Country,Sudan,SD,2020,1
+Country,Suriname,SR,2020,0
+Country,Sweden,SE,2020,885
+Country,Switzerland,CH,2020,3435
+Country,Syrian Arab Republic,SY,2020,15
+Country,Tajikistan,TJ,2020,5
+Country,Thailand,TH,2020,115
+Country,Togo,TG,2020,0
+Total,Total,ZZ,2020,64374
+Country,Trinidad and Tobago,TT,2020,0
+Country,Tunisia,TN,2020,24
+Country,Türkiye,TR,2020,1861
+Country,Turkmenistan,TM,2020,0
+Country,Uganda,UG,2020,0
+Country,Ukraine,UA,2020,413
+Country,United Arab Emirates,AE,2020,21
+Country,United Kingdom,GB,2020,3623
+Country,United Republic of Tanzania,TZ,2020,0
+Country,United States of America,US,2020,9840
+Unknown,Unknown,**,2020,23
+Country,Uruguay,UY,2020,1
+Country,Uzbekistan,UZ,2020,11
+Country,Vanuatu,VU,2020,1
+Country,Venezuela (Bolivarian Republic of),VE,2020,0
+Country,Viet Nam,VN,2020,195
+Country,Zambia,ZM,2020,1
+Country,Zimbabwe,ZW,2020,2
+Country,Afghanistan,AF,2021,0
+Region,Africa,R1,2021,224
+Country,Albania,AL,2021,11
+Country,Algeria,DZ,2021,11
+Country,Andorra,AD,2021,13
+Country,Angola,AO,2021,0
+Country,Antigua and Barbuda,AG,2021,5
+Country,Argentina,AR,2021,0
+Country,Armenia,AM,2021,44
+Region,Asia,R2,2021,15712
+Country,Australia,AU,2021,2610
+Country,Austria,AT,2021,1173
+Country,Azerbaijan,AZ,2021,11
+Country,Bahamas,BS,2021,8
+Country,Bahrain,BH,2021,1
+Country,Bangladesh,BD,2021,0
+Country,Barbados,BB,2021,28
+Country,Belarus,BY,2021,244
+Country,Belgium,BE,2021,931
+Country,Belize,BZ,2021,25
+Country,Benin,BJ,2021,0
+Country,Bhutan,BT,2021,0
+Country,Bolivia (Plurinational State of),BO,2021,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2021,0
+Country,Bosnia and Herzegovina,BA,2021,28
+Country,Botswana,BW,2021,0
+Country,Brazil,BR,2021,188
+Country,Brunei Darussalam,BN,2021,0
+Country,Bulgaria,BG,2021,298
+Country,Cabo Verde,CV,2021,0
+Country,Cambodia,KH,2021,9
+Country,Cameroon,CM,2021,1
+Country,Canada,CA,2021,1075
+Country,Chile,CL,2021,11
+Country,China,CN,2021,5554
+Country,"China, Hong Kong SAR",HK,2021,0
+Country,"China, Macao SAR",MO,2021,0
+Country,Colombia,CO,2021,70
+Country,Congo,CG,2021,0
+Country,Cook Islands,CK,2021,0
+Country,Costa Rica,CR,2021,0
+Country,Côte d'Ivoire,CI,2021,0
+Country,Croatia,HR,2021,197
+Country,Cuba,CU,2021,5
+Country,Curaçao,CW,2021,4
+Country,Cyprus,CY,2021,244
+Country,Czech Republic,CZ,2021,293
+Country,Democratic People's Republic of Korea,KP,2021,13
+Country,Democratic Republic of the Congo,CD,2021,0
+Country,Denmark,DK,2021,800
+Country,Dominica,DM,2021,0
+Country,Dominican Republic,DO,2021,4
+Country,Ecuador,EC,2021,4
+Country,Egypt,EG,2021,46
+Country,El Salvador,SV,2021,2
+Country,Equatorial Guinea,GQ,2021,0
+Country,Estonia,EE,2021,122
+Country,Ethiopia,ET,2021,0
+Region,Europe,R3,2021,39681
+Country,Fiji,FJ,2021,0
+Country,Finland,FI,2021,611
+Country,France,FR,2021,4920
+Country,Gabon,GA,2021,1
+Country,Gambia,GM,2021,0
+Country,Georgia,GE,2021,26
+Country,Germany,DE,2021,8823
+Country,Ghana,GH,2021,1
+Country,Greece,GR,2021,155
+Country,Guatemala,GT,2021,0
+Country,Guinea,GN,2021,0
+Country,Guyana,GY,2021,0
+Country,Holy See,VA,2021,1
+Country,Hungary,HU,2021,259
+Country,Iceland,IS,2021,53
+Country,India,IN,2021,345
+Country,Indonesia,ID,2021,121
+Country,Iran (Islamic Republic of),IR,2021,28
+Country,Iraq,IQ,2021,1
+Country,Ireland,IE,2021,345
+Country,Israel,IL,2021,413
+Country,Italy,IT,2021,3180
+Country,Jamaica,JM,2021,0
+Country,Japan,JP,2021,3214
+Country,Jordan,JO,2021,0
+Country,Kazakhstan,KZ,2021,110
+Country,Kenya,KE,2021,6
+Country,Kuwait,KW,2021,0
+Country,Kyrgyzstan,KG,2021,9
+Country,Lao People's Democratic Republic,LA,2021,0
+Region,Latin America and the Caribbean,R4,2021,511
+Country,Latvia,LV,2021,111
+Country,Lebanon,LB,2021,1
+Country,Liberia,LR,2021,3
+Country,Libya,LY,2021,0
+Country,Liechtenstein,LI,2021,68
+Country,Lithuania,LT,2021,132
+Country,Luxembourg,LU,2021,333
+Country,Madagascar,MG,2021,1
+Country,Malaysia,MY,2021,155
+Country,Mali,ML,2021,0
+Country,Malta,MT,2021,112
+Country,Marshall Islands,MH,2021,2
+Country,Mauritius,MU,2021,5
+Country,Mexico,MX,2021,145
+Country,Monaco,MC,2021,79
+Country,Mongolia,MN,2021,3
+Country,Montenegro,ME,2021,9
+Country,Morocco,MA,2021,110
+Country,Mozambique,MZ,2021,2
+Country,Myanmar,MM,2021,0
+Country,Namibia,NA,2021,8
+Country,Netherlands (Kingdom of the),NL,2021,1658
+Country,Netherlands Antilles,AN,2021,0
+Country,New Zealand,NZ,2021,550
+Country,Niger,NE,2021,1
+Country,Nigeria,NG,2021,0
+Region,Northern America,R5,2021,14452
+Country,North Macedonia,MK,2021,44
+Country,Norway,NO,2021,433
+Region,Oceania,R6,2021,3162
+Country,Oman,OM,2021,7
+Country,Pakistan,PK,2021,0
+Country,Panama,PA,2021,4
+Country,Papua New Guinea,PG,2021,0
+Country,Paraguay,PY,2021,1
+Country,Peru,PE,2021,0
+Country,Philippines,PH,2021,99
+Country,Poland,PL,2021,581
+Country,Portugal,PT,2021,217
+Country,Qatar,QA,2021,6
+Country,Republic of Korea,KR,2021,1987
+Country,Republic of Moldova,MD,2021,78
+Country,Romania,RO,2021,88
+Country,Russian Federation,RU,2021,1554
+Country,Rwanda,RW,2021,0
+Country,Saint Kitts and Nevis,KN,2021,2
+Country,Saint Lucia,LC,2021,0
+Country,Saint Vincent and the Grenadines,VC,2021,2
+Country,Samoa,WS,2021,0
+Country,San Marino,SM,2021,11
+Country,Sao Tome and Principe,ST,2021,0
+Country,Saudi Arabia,SA,2021,1
+Country,Senegal,SN,2021,4
+Country,Serbia,RS,2021,206
+Country,Seychelles,SC,2021,11
+Country,Sierra Leone,SL,2021,0
+Country,Singapore,SG,2021,784
+Country,Sint Maarten (Dutch Part),SX,2021,0
+Country,Slovakia,SK,2021,98
+Country,Slovenia,SI,2021,206
+Country,South Africa,ZA,2021,0
+Country,Spain,ES,2021,1613
+Country,Sri Lanka,LK,2021,4
+Country,Sudan,SD,2021,0
+Country,Suriname,SR,2021,0
+Country,Sweden,SE,2021,1278
+Country,Switzerland,CH,2021,3727
+Country,Syrian Arab Republic,SY,2021,18
+Country,Tajikistan,TJ,2021,3
+Country,Thailand,TH,2021,111
+Country,Togo,TG,2021,0
+Total,Total,ZZ,2021,73763
+Country,Trinidad and Tobago,TT,2021,2
+Country,Tunisia,TN,2021,12
+Country,Türkiye,TR,2021,2188
+Country,Turkmenistan,TM,2021,0
+Country,Uganda,UG,2021,0
+Country,Ukraine,UA,2021,393
+Country,United Arab Emirates,AE,2021,37
+Country,United Kingdom,GB,2021,4190
+Country,United Republic of Tanzania,TZ,2021,0
+Country,United States of America,US,2021,13377
+Unknown,Unknown,**,2021,21
+Country,Uruguay,UY,2021,1
+Country,Uzbekistan,UZ,2021,23
+Country,Vanuatu,VU,2021,0
+Country,Venezuela (Bolivarian Republic of),VE,2021,0
+Country,Viet Nam,VN,2021,142
+Country,Zambia,ZM,2021,1
+Country,Zimbabwe,ZW,2021,0
+Country,Afghanistan,AF,2022,0
+Region,Africa,R1,2022,209
+Country,Albania,AL,2022,6
+Country,Algeria,DZ,2022,6
+Country,Andorra,AD,2022,12
+Country,Angola,AO,2022,2
+Country,Antigua and Barbuda,AG,2022,3
+Country,Argentina,AR,2022,0
+Country,Armenia,AM,2022,31
+Region,Asia,R2,2022,15828
+Country,Australia,AU,2022,2335
+Country,Austria,AT,2022,1127
+Country,Azerbaijan,AZ,2022,14
+Country,Bahamas,BS,2022,7
+Country,Bahrain,BH,2022,5
+Country,Bangladesh,BD,2022,1
+Country,Barbados,BB,2022,3
+Country,Belarus,BY,2022,155
+Country,Belgium,BE,2022,760
+Country,Belize,BZ,2022,7
+Country,Benin,BJ,2022,0
+Country,Bhutan,BT,2022,0
+Country,Bolivia (Plurinational State of),BO,2022,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2022,0
+Country,Bosnia and Herzegovina,BA,2022,30
+Country,Botswana,BW,2022,0
+Country,Brazil,BR,2022,157
+Country,Brunei Darussalam,BN,2022,0
+Country,Bulgaria,BG,2022,322
+Country,Cabo Verde,CV,2022,0
+Country,Cambodia,KH,2022,4
+Country,Cameroon,CM,2022,0
+Country,Canada,CA,2022,913
+Country,Chile,CL,2022,15
+Country,China,CN,2022,5025
+Country,"China, Hong Kong SAR",HK,2022,0
+Country,"China, Macao SAR",MO,2022,0
+Country,Colombia,CO,2022,112
+Country,Congo,CG,2022,0
+Country,Cook Islands,CK,2022,0
+Country,Costa Rica,CR,2022,0
+Country,Côte d'Ivoire,CI,2022,0
+Country,Croatia,HR,2022,221
+Country,Cuba,CU,2022,3
+Country,Curaçao,CW,2022,9
+Country,Cyprus,CY,2022,292
+Country,Czech Republic,CZ,2022,238
+Country,Democratic People's Republic of Korea,KP,2022,7
+Country,Democratic Republic of the Congo,CD,2022,1
+Country,Denmark,DK,2022,726
+Country,Dominica,DM,2022,0
+Country,Dominican Republic,DO,2022,0
+Country,Ecuador,EC,2022,0
+Country,Egypt,EG,2022,71
+Country,El Salvador,SV,2022,0
+Country,Equatorial Guinea,GQ,2022,0
+Country,Estonia,EE,2022,120
+Country,Ethiopia,ET,2022,0
+Region,Europe,R3,2022,36799
+Country,Fiji,FJ,2022,0
+Country,Finland,FI,2022,456
+Country,France,FR,2022,4383
+Country,Gabon,GA,2022,0
+Country,Gambia,GM,2022,0
+Country,Georgia,GE,2022,22
+Country,Germany,DE,2022,7808
+Country,Ghana,GH,2022,3
+Country,Greece,GR,2022,99
+Country,Guatemala,GT,2022,0
+Country,Guinea,GN,2022,0
+Country,Guyana,GY,2022,0
+Country,Holy See,VA,2022,0
+Country,Hungary,HU,2022,242
+Country,Iceland,IS,2022,44
+Country,India,IN,2022,450
+Country,Indonesia,ID,2022,87
+Country,Iran (Islamic Republic of),IR,2022,60
+Country,Iraq,IQ,2022,0
+Country,Ireland,IE,2022,274
+Country,Israel,IL,2022,422
+Country,Italy,IT,2022,2807
+Country,Jamaica,JM,2022,0
+Country,Japan,JP,2022,3213
+Country,Jordan,JO,2022,0
+Country,Kazakhstan,KZ,2022,112
+Country,Kenya,KE,2022,1
+Country,Kuwait,KW,2022,1
+Country,Kyrgyzstan,KG,2022,11
+Country,Lao People's Democratic Republic,LA,2022,0
+Region,Latin America and the Caribbean,R4,2022,430
+Country,Latvia,LV,2022,97
+Country,Lebanon,LB,2022,3
+Country,Liberia,LR,2022,0
+Country,Libya,LY,2022,1
+Country,Liechtenstein,LI,2022,74
+Country,Lithuania,LT,2022,125
+Country,Luxembourg,LU,2022,360
+Country,Madagascar,MG,2022,1
+Country,Malaysia,MY,2022,172
+Country,Mali,ML,2022,1
+Country,Malta,MT,2022,81
+Country,Marshall Islands,MH,2022,2
+Country,Mauritius,MU,2022,5
+Country,Mexico,MX,2022,94
+Country,Monaco,MC,2022,46
+Country,Mongolia,MN,2022,12
+Country,Montenegro,ME,2022,5
+Country,Morocco,MA,2022,92
+Country,Mozambique,MZ,2022,1
+Country,Myanmar,MM,2022,1
+Country,Namibia,NA,2022,1
+Country,Netherlands (Kingdom of the),NL,2022,1829
+Country,Netherlands Antilles,AN,2022,0
+Country,New Zealand,NZ,2022,479
+Country,Niger,NE,2022,0
+Country,Nigeria,NG,2022,0
+Region,Northern America,R5,2022,13365
+Country,North Macedonia,MK,2022,44
+Country,Norway,NO,2022,377
+Region,Oceania,R6,2022,2816
+Country,Oman,OM,2022,12
+Country,Pakistan,PK,2022,7
+Country,Panama,PA,2022,3
+Country,Papua New Guinea,PG,2022,0
+Country,Paraguay,PY,2022,0
+Country,Peru,PE,2022,0
+Country,Philippines,PH,2022,62
+Country,Poland,PL,2022,452
+Country,Portugal,PT,2022,258
+Country,Qatar,QA,2022,2
+Country,Republic of Korea,KR,2022,2009
+Country,Republic of Moldova,MD,2022,71
+Country,Romania,RO,2022,120
+Country,Russian Federation,RU,2022,1493
+Country,Rwanda,RW,2022,1
+Country,Saint Kitts and Nevis,KN,2022,2
+Country,Saint Lucia,LC,2022,1
+Country,Saint Vincent and the Grenadines,VC,2022,0
+Country,Samoa,WS,2022,0
+Country,San Marino,SM,2022,9
+Country,Sao Tome and Principe,ST,2022,0
+Country,Saudi Arabia,SA,2022,0
+Country,Senegal,SN,2022,2
+Country,Serbia,RS,2022,206
+Country,Seychelles,SC,2022,5
+Country,Sierra Leone,SL,2022,0
+Country,Singapore,SG,2022,858
+Country,Sint Maarten (Dutch Part),SX,2022,0
+Country,Slovakia,SK,2022,77
+Country,Slovenia,SI,2022,233
+Country,South Africa,ZA,2022,3
+Country,Spain,ES,2022,1597
+Country,Sri Lanka,LK,2022,0
+Country,Sudan,SD,2022,0
+Country,Suriname,SR,2022,0
+Country,Sweden,SE,2022,1150
+Country,Switzerland,CH,2022,3537
+Country,Syrian Arab Republic,SY,2022,7
+Country,Tajikistan,TJ,2022,5
+Country,Thailand,TH,2022,56
+Country,Togo,TG,2022,0
+Total,Total,ZZ,2022,69471
+Country,Trinidad and Tobago,TT,2022,7
+Country,Tunisia,TN,2022,12
+Country,Türkiye,TR,2022,2518
+Country,Turkmenistan,TM,2022,1
+Country,Uganda,UG,2022,0
+Country,Ukraine,UA,2022,292
+Country,United Arab Emirates,AE,2022,104
+Country,United Kingdom,GB,2022,4436
+Country,United Republic of Tanzania,TZ,2022,0
+Country,United States of America,US,2022,12452
+Unknown,Unknown,**,2022,24
+Country,Uruguay,UY,2022,7
+Country,Uzbekistan,UZ,2022,63
+Country,Vanuatu,VU,2022,0
+Country,Venezuela (Bolivarian Republic of),VE,2022,0
+Country,Viet Nam,VN,2022,179
+Country,Zambia,ZM,2022,0
+Country,Zimbabwe,ZW,2022,0
+Country,Afghanistan,AF,2023,1
+Region,Africa,R1,2023,175
+Country,Albania,AL,2023,25
+Country,Algeria,DZ,2023,2
+Country,Andorra,AD,2023,0
+Country,Angola,AO,2023,6
+Country,Antigua and Barbuda,AG,2023,4
+Country,Argentina,AR,2023,0
+Country,Armenia,AM,2023,46
+Region,Asia,R2,2023,15489
+Country,Australia,AU,2023,2035
+Country,Austria,AT,2023,888
+Country,Azerbaijan,AZ,2023,20
+Country,Bahamas,BS,2023,3
+Country,Bahrain,BH,2023,4
+Country,Bangladesh,BD,2023,0
+Country,Barbados,BB,2023,1
+Country,Belarus,BY,2023,147
+Country,Belgium,BE,2023,700
+Country,Belize,BZ,2023,1
+Country,Benin,BJ,2023,1
+Country,Bhutan,BT,2023,0
+Country,Bolivia (Plurinational State of),BO,2023,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2023,1
+Country,Bosnia and Herzegovina,BA,2023,30
+Country,Botswana,BW,2023,0
+Country,Brazil,BR,2023,191
+Country,Brunei Darussalam,BN,2023,1
+Country,Bulgaria,BG,2023,290
+Country,Cabo Verde,CV,2023,1
+Country,Cambodia,KH,2023,9
+Country,Cameroon,CM,2023,0
+Country,Canada,CA,2023,870
+Country,Chile,CL,2023,49
+Country,China,CN,2023,5554
+Country,"China, Hong Kong SAR",HK,2023,0
+Country,"China, Macao SAR",MO,2023,0
+Country,Colombia,CO,2023,97
+Country,Congo,CG,2023,1
+Country,Cook Islands,CK,2023,0
+Country,Costa Rica,CR,2023,0
+Country,Côte d'Ivoire,CI,2023,0
+Country,Croatia,HR,2023,166
+Country,Cuba,CU,2023,5
+Country,Curaçao,CW,2023,1
+Country,Cyprus,CY,2023,283
+Country,Czech Republic,CZ,2023,306
+Country,Democratic People's Republic of Korea,KP,2023,4
+Country,Democratic Republic of the Congo,CD,2023,0
+Country,Denmark,DK,2023,664
+Country,Dominica,DM,2023,0
+Country,Dominican Republic,DO,2023,3
+Country,Ecuador,EC,2023,0
+Country,Egypt,EG,2023,69
+Country,El Salvador,SV,2023,0
+Country,Equatorial Guinea,GQ,2023,0
+Country,Estonia,EE,2023,100
+Country,Ethiopia,ET,2023,0
+Region,Europe,R3,2023,33624
+Country,Fiji,FJ,2023,0
+Country,Finland,FI,2023,369
+Country,France,FR,2023,4258
+Country,Gabon,GA,2023,0
+Country,Gambia,GM,2023,0
+Country,Georgia,GE,2023,44
+Country,Germany,DE,2023,6659
+Country,Ghana,GH,2023,0
+Country,Greece,GR,2023,136
+Country,Guatemala,GT,2023,0
+Country,Guinea,GN,2023,0
+Country,Guyana,GY,2023,0
+Country,Holy See,VA,2023,0
+Country,Hungary,HU,2023,242
+Country,Iceland,IS,2023,31
+Country,India,IN,2023,479
+Country,Indonesia,ID,2023,97
+Country,Iran (Islamic Republic of),IR,2023,50
+Country,Iraq,IQ,2023,0
+Country,Ireland,IE,2023,254
+Country,Israel,IL,2023,392
+Country,Italy,IT,2023,2674
+Country,Jamaica,JM,2023,1
+Country,Japan,JP,2023,2849
+Country,Jordan,JO,2023,0
+Country,Kazakhstan,KZ,2023,96
+Country,Kenya,KE,2023,2
+Country,Kuwait,KW,2023,0
+Country,Kyrgyzstan,KG,2023,2
+Country,Lao People's Democratic Republic,LA,2023,2
+Region,Latin America and the Caribbean,R4,2023,464
+Country,Latvia,LV,2023,71
+Country,Lebanon,LB,2023,0
+Country,Liberia,LR,2023,0
+Country,Libya,LY,2023,0
+Country,Liechtenstein,LI,2023,57
+Country,Lithuania,LT,2023,123
+Country,Luxembourg,LU,2023,337
+Country,Madagascar,MG,2023,2
+Country,Malaysia,MY,2023,139
+Country,Mali,ML,2023,0
+Country,Malta,MT,2023,98
+Country,Marshall Islands,MH,2023,0
+Country,Mauritius,MU,2023,4
+Country,Mexico,MX,2023,91
+Country,Monaco,MC,2023,63
+Country,Mongolia,MN,2023,7
+Country,Montenegro,ME,2023,1
+Country,Morocco,MA,2023,63
+Country,Mozambique,MZ,2023,2
+Country,Myanmar,MM,2023,1
+Country,Namibia,NA,2023,1
+Country,Netherlands (Kingdom of the),NL,2023,1624
+Country,Netherlands Antilles,AN,2023,0
+Country,New Zealand,NZ,2023,479
+Country,Niger,NE,2023,0
+Country,Nigeria,NG,2023,0
+Region,Northern America,R5,2023,11798
+Country,North Macedonia,MK,2023,57
+Country,Norway,NO,2023,285
+Region,Oceania,R6,2023,2514
+Country,Oman,OM,2023,2
+Country,Pakistan,PK,2023,31
+Country,Panama,PA,2023,2
+Country,Papua New Guinea,PG,2023,0
+Country,Paraguay,PY,2023,1
+Country,Peru,PE,2023,1
+Country,Philippines,PH,2023,50
+Country,Poland,PL,2023,545
+Country,Portugal,PT,2023,295
+Country,Qatar,QA,2023,0
+Country,Republic of Korea,KR,2023,2078
+Country,Republic of Moldova,MD,2023,55
+Country,Romania,RO,2023,112
+Country,Russian Federation,RU,2023,1540
+Country,Rwanda,RW,2023,1
+Country,Saint Kitts and Nevis,KN,2023,7
+Country,Saint Lucia,LC,2023,0
+Country,Saint Vincent and the Grenadines,VC,2023,0
+Country,Samoa,WS,2023,0
+Country,San Marino,SM,2023,5
+Country,Sao Tome and Principe,ST,2023,0
+Country,Saudi Arabia,SA,2023,4
+Country,Senegal,SN,2023,1
+Country,Serbia,RS,2023,294
+Country,Seychelles,SC,2023,2
+Country,Sierra Leone,SL,2023,0
+Country,Singapore,SG,2023,968
+Country,Sint Maarten (Dutch Part),SX,2023,2
+Country,Slovakia,SK,2023,81
+Country,Slovenia,SI,2023,175
+Country,South Africa,ZA,2023,0
+Country,Spain,ES,2023,1570
+Country,Sri Lanka,LK,2023,1
+Country,Sudan,SD,2023,3
+Country,Suriname,SR,2023,0
+Country,Sweden,SE,2023,958
+Country,Switzerland,CH,2023,3228
+Country,Syrian Arab Republic,SY,2023,4
+Country,Tajikistan,TJ,2023,6
+Country,Thailand,TH,2023,114
+Country,Togo,TG,2023,0
+Total,Total,ZZ,2023,64081
+Country,Trinidad and Tobago,TT,2023,3
+Country,Tunisia,TN,2023,11
+Country,Türkiye,TR,2023,1770
+Country,Turkmenistan,TM,2023,3
+Country,Uganda,UG,2023,0
+Country,Ukraine,UA,2023,377
+Country,United Arab Emirates,AE,2023,132
+Country,United Kingdom,GB,2023,3732
+Country,United Republic of Tanzania,TZ,2023,0
+Country,United States of America,US,2023,10928
+Unknown,Unknown,**,2023,17
+Country,Uruguay,UY,2023,0
+Country,Uzbekistan,UZ,2023,30
+Country,Vanuatu,VU,2023,0
+Country,Venezuela (Bolivarian Republic of),VE,2023,0
+Country,Viet Nam,VN,2023,216
+Country,Zambia,ZM,2023,3
+Country,Zimbabwe,ZW,2023,0
+Country,Afghanistan,AF,2024,0
+Region,Africa,R1,2024,260
+Country,Albania,AL,2024,32
+Country,Algeria,DZ,2024,23
+Country,Andorra,AD,2024,3
+Country,Angola,AO,2024,0
+Country,Antigua and Barbuda,AG,2024,2
+Country,Argentina,AR,2024,0
+Country,Armenia,AM,2024,57
+Region,Asia,R2,2024,16118
+Country,Australia,AU,2024,2005
+Country,Austria,AT,2024,827
+Country,Azerbaijan,AZ,2024,35
+Country,Bahamas,BS,2024,1
+Country,Bahrain,BH,2024,1
+Country,Bangladesh,BD,2024,0
+Country,Barbados,BB,2024,3
+Country,Belarus,BY,2024,126
+Country,Belgium,BE,2024,648
+Country,Belize,BZ,2024,3
+Country,Benin,BJ,2024,0
+Country,Bhutan,BT,2024,1
+Country,Bolivia (Plurinational State of),BO,2024,0
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2024,0
+Country,Bosnia and Herzegovina,BA,2024,33
+Country,Botswana,BW,2024,0
+Country,Brazil,BR,2024,258
+Country,Brunei Darussalam,BN,2024,1
+Country,Bulgaria,BG,2024,345
+Country,Cabo Verde,CV,2024,0
+Country,Cambodia,KH,2024,8
+Country,Cameroon,CM,2024,1
+Country,Canada,CA,2024,897
+Country,Chile,CL,2024,25
+Country,China,CN,2024,5640
+Country,"China, Hong Kong SAR",HK,2024,1
+Country,"China, Macao SAR",MO,2024,0
+Country,Colombia,CO,2024,68
+Country,Congo,CG,2024,2
+Country,Cook Islands,CK,2024,0
+Country,Costa Rica,CR,2024,0
+Country,Côte d'Ivoire,CI,2024,0
+Country,Croatia,HR,2024,241
+Country,Cuba,CU,2024,0
+Country,Curaçao,CW,2024,11
+Country,Cyprus,CY,2024,251
+Country,Czech Republic,CZ,2024,263
+Country,Democratic People's Republic of Korea,KP,2024,7
+Country,Democratic Republic of the Congo,CD,2024,0
+Country,Denmark,DK,2024,562
+Country,Dominica,DM,2024,0
+Country,Dominican Republic,DO,2024,1
+Country,Ecuador,EC,2024,0
+Country,Egypt,EG,2024,72
+Country,El Salvador,SV,2024,0
+Country,Equatorial Guinea,GQ,2024,0
+Country,Estonia,EE,2024,119
+Country,Ethiopia,ET,2024,0
+Region,Europe,R3,2024,33010
+Country,Fiji,FJ,2024,0
+Country,Finland,FI,2024,340
+Country,France,FR,2024,4192
+Country,Gabon,GA,2024,0
+Country,Gambia,GM,2024,1
+Country,Georgia,GE,2024,49
+Country,Germany,DE,2024,6401
+Country,Ghana,GH,2024,4
+Country,Greece,GR,2024,127
+Country,Guatemala,GT,2024,0
+Country,Guinea,GN,2024,2
+Country,Guyana,GY,2024,0
+Country,Holy See,VA,2024,0
+Country,Hungary,HU,2024,277
+Country,Iceland,IS,2024,38
+Country,India,IN,2024,441
+Country,Indonesia,ID,2024,112
+Country,Iran (Islamic Republic of),IR,2024,61
+Country,Iraq,IQ,2024,0
+Country,Ireland,IE,2024,286
+Country,Israel,IL,2024,310
+Country,Italy,IT,2024,2854
+Country,Jamaica,JM,2024,2
+Country,Japan,JP,2024,3101
+Country,Jordan,JO,2024,0
+Country,Kazakhstan,KZ,2024,133
+Country,Kenya,KE,2024,10
+Country,Kuwait,KW,2024,0
+Country,Kyrgyzstan,KG,2024,13
+Country,Lao People's Democratic Republic,LA,2024,7
+Region,Latin America and the Caribbean,R4,2024,516
+Country,Latvia,LV,2024,85
+Country,Lebanon,LB,2024,4
+Country,Liberia,LR,2024,0
+Country,Libya,LY,2024,0
+Country,Liechtenstein,LI,2024,42
+Country,Lithuania,LT,2024,128
+Country,Luxembourg,LU,2024,282
+Country,Madagascar,MG,2024,2
+Country,Malaysia,MY,2024,143
+Country,Mali,ML,2024,0
+Country,Malta,MT,2024,77
+Country,Marshall Islands,MH,2024,5
+Country,Mauritius,MU,2024,14
+Country,Mexico,MX,2024,122
+Country,Monaco,MC,2024,62
+Country,Mongolia,MN,2024,8
+Country,Montenegro,ME,2024,7
+Country,Morocco,MA,2024,57
+Country,Mozambique,MZ,2024,2
+Country,Myanmar,MM,2024,1
+Country,Namibia,NA,2024,0
+Country,Netherlands (Kingdom of the),NL,2024,1383
+Country,Netherlands Antilles,AN,2024,0
+Country,New Zealand,NZ,2024,394
+Country,Niger,NE,2024,0
+Country,Nigeria,NG,2024,1
+Region,Northern America,R5,2024,12174
+Country,North Macedonia,MK,2024,39
+Country,Norway,NO,2024,288
+Region,Oceania,R6,2024,2417
+Country,Oman,OM,2024,3
+Country,Pakistan,PK,2024,28
+Country,Panama,PA,2024,3
+Country,Papua New Guinea,PG,2024,0
+Country,Paraguay,PY,2024,0
+Country,Peru,PE,2024,0
+Country,Philippines,PH,2024,40
+Country,Poland,PL,2024,552
+Country,Portugal,PT,2024,231
+Country,Qatar,QA,2024,3
+Country,Republic of Korea,KR,2024,2346
+Country,Republic of Moldova,MD,2024,80
+Country,Romania,RO,2024,122
+Country,Russian Federation,RU,2024,1507
+Country,Rwanda,RW,2024,2
+Country,Saint Kitts and Nevis,KN,2024,0
+Country,Saint Lucia,LC,2024,0
+Country,Saint Vincent and the Grenadines,VC,2024,3
+Country,Samoa,WS,2024,13
+Country,San Marino,SM,2024,2
+Country,Sao Tome and Principe,ST,2024,0
+Country,Saudi Arabia,SA,2024,3
+Country,Senegal,SN,2024,4
+Country,Serbia,RS,2024,243
+Country,Seychelles,SC,2024,3
+Country,Sierra Leone,SL,2024,1
+Country,Singapore,SG,2024,954
+Country,Sint Maarten (Dutch Part),SX,2024,7
+Country,Slovakia,SK,2024,104
+Country,Slovenia,SI,2024,218
+Country,South Africa,ZA,2024,1
+Country,Spain,ES,2024,1617
+Country,Sri Lanka,LK,2024,0
+Country,Sudan,SD,2024,0
+Country,Suriname,SR,2024,0
+Country,Sweden,SE,2024,745
+Country,Switzerland,CH,2024,3349
+Country,Syrian Arab Republic,SY,2024,5
+Country,Tajikistan,TJ,2024,7
+Country,Thailand,TH,2024,160
+Country,Togo,TG,2024,0
+Total,Total,ZZ,2024,64518
+Country,Trinidad and Tobago,TT,2024,7
+Country,Tunisia,TN,2024,33
+Country,Türkiye,TR,2024,1651
+Country,Turkmenistan,TM,2024,4
+Country,Uganda,UG,2024,0
+Country,Ukraine,UA,2024,371
+Country,United Arab Emirates,AE,2024,285
+Country,United Kingdom,GB,2024,3757
+Country,United Republic of Tanzania,TZ,2024,0
+Country,United States of America,US,2024,11277
+Unknown,Unknown,**,2024,23
+Country,Uruguay,UY,2024,0
+Country,Uzbekistan,UZ,2024,42
+Country,Vanuatu,VU,2024,0
+Country,Venezuela (Bolivarian Republic of),VE,2024,0
+Country,Viet Nam,VN,2024,202
+Country,Zambia,ZM,2024,23
+Country,Zimbabwe,ZW,2024,2
+Country,Afghanistan,AF,2025,0
+Region,Africa,R1,2025,353
+Country,Albania,AL,2025,33
+Country,Algeria,DZ,2025,47
+Country,Andorra,AD,2025,5
+Country,Angola,AO,2025,1
+Country,Antigua and Barbuda,AG,2025,2
+Country,Argentina,AR,2025,5
+Country,Armenia,AM,2025,35
+Region,Asia,R2,2025,16572
+Country,Australia,AU,2025,1995
+Country,Austria,AT,2025,778
+Country,Azerbaijan,AZ,2025,20
+Country,Bahamas,BS,2025,0
+Country,Bahrain,BH,2025,0
+Country,Bangladesh,BD,2025,0
+Country,Barbados,BB,2025,2
+Country,Belarus,BY,2025,109
+Country,Belgium,BE,2025,678
+Country,Belize,BZ,2025,2
+Country,Benin,BJ,2025,0
+Country,Bhutan,BT,2025,0
+Country,Bolivia (Plurinational State of),BO,2025,1
+Country,"Bonaire, Sint Eustatius and Saba",BQ,2025,0
+Country,Bosnia and Herzegovina,BA,2025,49
+Country,Botswana,BW,2025,0
+Country,Brazil,BR,2025,194
+Country,Brunei Darussalam,BN,2025,1
+Country,Bulgaria,BG,2025,323
+Country,Cabo Verde,CV,2025,0
+Country,Cambodia,KH,2025,7
+Country,Cameroon,CM,2025,0
+Country,Canada,CA,2025,927
+Country,Chile,CL,2025,41
+Country,China,CN,2025,5882
+Country,"China, Hong Kong SAR",HK,2025,0
+Country,"China, Macao SAR",MO,2025,0
+Country,Colombia,CO,2025,90
+Country,Congo,CG,2025,0
+Country,Cook Islands,CK,2025,3
+Country,Costa Rica,CR,2025,0
+Country,Côte d'Ivoire,CI,2025,4
+Country,Croatia,HR,2025,187
+Country,Cuba,CU,2025,2
+Country,Curaçao,CW,2025,14
+Country,Cyprus,CY,2025,335
+Country,Czech Republic,CZ,2025,342
+Country,Democratic People's Republic of Korea,KP,2025,6
+Country,Democratic Republic of the Congo,CD,2025,0
+Country,Denmark,DK,2025,488
+Country,Dominica,DM,2025,0
+Country,Dominican Republic,DO,2025,1
+Country,Ecuador,EC,2025,0
+Country,Egypt,EG,2025,109
+Country,El Salvador,SV,2025,0
+Country,Equatorial Guinea,GQ,2025,0
+Country,Estonia,EE,2025,123
+Country,Ethiopia,ET,2025,0
+Region,Europe,R3,2025,32446
+Country,Fiji,FJ,2025,0
+Country,Finland,FI,2025,365
+Country,France,FR,2025,4026
+Country,Gabon,GA,2025,0
+Country,Gambia,GM,2025,0
+Country,Georgia,GE,2025,54
+Country,Germany,DE,2025,6151
+Country,Ghana,GH,2025,1
+Country,Greece,GR,2025,113
+Country,Guatemala,GT,2025,0
+Country,Guinea,GN,2025,1
+Country,Guyana,GY,2025,0
+Country,Holy See,VA,2025,0
+Country,Hungary,HU,2025,247
+Country,Iceland,IS,2025,29
+Country,India,IN,2025,479
+Country,Indonesia,ID,2025,131
+Country,Iran (Islamic Republic of),IR,2025,62
+Country,Iraq,IQ,2025,3
+Country,Ireland,IE,2025,312
+Country,Israel,IL,2025,300
+Country,Italy,IT,2025,2621
+Country,Jamaica,JM,2025,7
+Country,Japan,JP,2025,3127
+Country,Jordan,JO,2025,1
+Country,Kazakhstan,KZ,2025,124
+Country,Kenya,KE,2025,5
+Country,Kuwait,KW,2025,0
+Country,Kyrgyzstan,KG,2025,14
+Country,Lao People's Democratic Republic,LA,2025,5
+Region,Latin America and the Caribbean,R4,2025,479
+Country,Latvia,LV,2025,82
+Country,Lebanon,LB,2025,1
+Country,Liberia,LR,2025,0
+Country,Libya,LY,2025,0
+Country,Liechtenstein,LI,2025,40
+Country,Lithuania,LT,2025,117
+Country,Luxembourg,LU,2025,273
+Country,Madagascar,MG,2025,1
+Country,Malaysia,MY,2025,158
+Country,Mali,ML,2025,0
+Country,Malta,MT,2025,65
+Country,Marshall Islands,MH,2025,3
+Country,Mauritius,MU,2025,36
+Country,Mexico,MX,2025,111
+Country,Monaco,MC,2025,69
+Country,Mongolia,MN,2025,9
+Country,Montenegro,ME,2025,14
+Country,Morocco,MA,2025,86
+Country,Mozambique,MZ,2025,2
+Country,Myanmar,MM,2025,0
+Country,Namibia,NA,2025,0
+Country,Netherlands (Kingdom of the),NL,2025,1572
+Country,Netherlands Antilles,AN,2025,0
+Country,New Zealand,NZ,2025,431
+Country,Niger,NE,2025,0
+Country,Nigeria,NG,2025,0
+Region,Northern America,R5,2025,11920
+Country,North Macedonia,MK,2025,76
+Country,Norway,NO,2025,323
+Region,Oceania,R6,2025,2440
+Country,Oman,OM,2025,20
+Country,Pakistan,PK,2025,14
+Country,Panama,PA,2025,0
+Country,Papua New Guinea,PG,2025,0
+Country,Paraguay,PY,2025,0
+Country,Peru,PE,2025,2
+Country,Philippines,PH,2025,40
+Country,Poland,PL,2025,487
+Country,Portugal,PT,2025,287
+Country,Qatar,QA,2025,4
+Country,Republic of Korea,KR,2025,2471
+Country,Republic of Moldova,MD,2025,43
+Country,Romania,RO,2025,134
+Country,Russian Federation,RU,2025,1309
+Country,Rwanda,RW,2025,1
+Country,Saint Kitts and Nevis,KN,2025,0
+Country,Saint Lucia,LC,2025,0
+Country,Saint Vincent and the Grenadines,VC,2025,0
+Country,Samoa,WS,2025,7
+Country,San Marino,SM,2025,9
+Country,Sao Tome and Principe,ST,2025,0
+Country,Saudi Arabia,SA,2025,1
+Country,Senegal,SN,2025,21
+Country,Serbia,RS,2025,293
+Country,Seychelles,SC,2025,6
+Country,Sierra Leone,SL,2025,1
+Country,Singapore,SG,2025,1075
+Country,Sint Maarten (Dutch Part),SX,2025,0
+Country,Slovakia,SK,2025,125
+Country,Slovenia,SI,2025,259
+Country,South Africa,ZA,2025,1
+Country,Spain,ES,2025,1537
+Country,Sri Lanka,LK,2025,1
+Country,Sudan,SD,2025,1
+Country,Suriname,SR,2025,0
+Country,Sweden,SE,2025,864
+Country,Switzerland,CH,2025,3218
+Country,Syrian Arab Republic,SY,2025,5
+Country,Tajikistan,TJ,2025,9
+Country,Thailand,TH,2025,117
+Country,Togo,TG,2025,1
+Total,Total,ZZ,2025,64220
+Country,Trinidad and Tobago,TT,2025,2
+Country,Tunisia,TN,2025,22
+Country,Türkiye,TR,2025,1451
+Country,Turkmenistan,TM,2025,7
+Country,Uganda,UG,2025,1
+Country,Ukraine,UA,2025,432
+Country,United Arab Emirates,AE,2025,267
+Country,United Kingdom,GB,2025,3827
+Country,United Republic of Tanzania,TZ,2025,0
+Country,United States of America,US,2025,10993
+Unknown,Unknown,**,2025,10
+Country,Uruguay,UY,2025,3
+Country,Uzbekistan,UZ,2025,52
+Country,Vanuatu,VU,2025,1
+Country,Venezuela (Bolivarian Republic of),VE,2025,0
+Country,Viet Nam,VN,2025,284
+Country,Zambia,ZM,2025,5
+Country,Zimbabwe,ZW,2025,0
